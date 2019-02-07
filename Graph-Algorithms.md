@@ -218,7 +218,7 @@ Return F
 * **Thoughts**
 (1) Prim-Dijkstra-Jarnik algorithm inherits the thought of Dijkstra's algorithm and is the same as Uniform Cost Search (UCS).  
 (2) If the graph is dense, then adjacency matrix can be considered; otherwise, use adjacency list.  
-(3) Prim's algorithm has the limitation of connected graph comparing to [Boruvka's algorithm](#Boruvka) and [Kruskal's algorithm](#Kruskal) mentioned above. Base on Union-Find data structure, all three MST algorithms share very similar traits.
+(3) Prim's algorithm has the limitation of connected graph comparing to [Boruvka's algorithm](#Boruvka) and [Kruskal's algorithm](#Kruskal) mentioned above. Yet Prim's algorithm can reach linear time when applying to sufficiently dense graphs. Base on Union-Find data structure, all three MST algorithms share very similar traits.
 
 ***
 
