@@ -11,7 +11,7 @@
 ***
 
 <a name="BasicSearch"></a>
-## [Basic Search algorithms (BFS, DFS)
+## Basic Search algorithms (BFS, DFS)
 
 ***
 
