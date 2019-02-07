@@ -306,6 +306,7 @@ https://en.wikipedia.org/wiki/Prim%27s_algorithm
 
 * **Definition**  
 Eulerian Path is a trail in a finite graph which visits every edge exactly once.  
+Eulerian Cycle/Circuit is an Eulerian Path that starts and ends at the same vertex.  
 
 ***
 
