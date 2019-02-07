@@ -8,6 +8,7 @@
 (1) Naive: ```O(|E| + |V|^2)```  
 (2) Binary Heap Implementation: ```O(|E|log|V| + |V|log|V|)```  
 (3) Fibonacci Heap Implementation: ```O(|E| + |V|log|V|)```  
+  
 Explanation: Dijkstra's algorithm keeps extracting node that is closest to the source node. After each extraction, it updates the distances to the source node of all remaining nodes that are reachable from the extracted node.  
 
 * **Restrictions**  
@@ -48,7 +49,7 @@ Explanation: Dijkstra's algorithm keeps extracting node that is closest to the s
 
 ### 2. Bellman–Ford Algorithm
 
-* **Time Complexity: O(|V||E|)**
+* **Time Complexity: O(|V||E|)**  
 Explanation: Every shortest path should contain no more than |V| nodes, thus finding shortest paths should take no more than |V| relaxations. Bellman-Ford algorithm iterates |V| times. For each iteration (also called relaxation), it goes through all edges in the graph. For each edge ```u -> v``` with weight```w```, it performs update ```dist[v] = min(dist[v], dist[u] + w)```.
 
 * **Restrictions**  
