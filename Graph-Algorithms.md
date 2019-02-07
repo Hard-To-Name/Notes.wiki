@@ -1,3 +1,8 @@
+# Introduction
+**This note is written by Hard-To-Name and references to several online sources which are mentioned below.**
+
+***
+
 # Table of Contents
 * [Single Source Shortest Path (SSSP) algorithms](#SSSP)
 * [Minimum Spanning Tree (MST) algorithms](#MST)
