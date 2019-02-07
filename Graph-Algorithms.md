@@ -7,6 +7,7 @@
 * [Basic Search algorithms (BFS, DFS)](#BasicSearch)
 * [Single Source Shortest Path (SSSP) algorithms](#SSSP)
 * [Minimum Spanning Tree (MST) algorithms](#MST)
+* [Graph Traversal (Eulerian Path, TSP)](#GraphTraversal)
 
 ***
 
@@ -293,3 +294,28 @@ https://en.wikipedia.org/wiki/Borůvka%27s_algorithm
 https://en.wikipedia.org/wiki/Disjoint-set_data_structure  
 https://en.wikipedia.org/wiki/Kruskal%27s_algorithm  
 https://en.wikipedia.org/wiki/Prim%27s_algorithm  
+
+***
+
+<a name="GraphTraversal"></a>
+## Graph Traversal (Eulerian Path, TSP)
+
+***
+
+### 1. Eulerian Path
+
+* **Definition**  
+Eulerian Path is a trail in a finite graph which visits every edge exactly once.  
+
+***
+
+### 2. Travelling Salesman Problem (TSP)
+
+* **Definition**  
+Travelling Salesman Problem aims to find the shortest route that visits every node in the graph.  
+
+***
+
+Credit to:  
+https://en.wikipedia.org/wiki/Eulerian_path  
+https://en.wikipedia.org/wiki/Travelling_salesman_problem  
