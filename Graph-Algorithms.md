@@ -149,7 +149,7 @@ Output: F is the minimum spanning forest of G.
 ```
 
 * **Thoughts**  
-(1) Boruvka's algorithm implements Union-Find (also called Disjoint-Set) data structure. Thus, both can be optimized by reducing O(log|V|) to O(α(|V|)) in which α() is inverse Ackermann function.  
+(1) Boruvka's algorithm implements Union-Find (also called Disjoint-Set) data structure. Thus, both can be optimized by reducing ```O(log|V|)``` to ```O(α(|V|))``` in which α() is inverse Ackermann function.  
 (2) Restriction of connected graph can be eliminated by modifying the code (e.g. to break when no edge are found by all elements).  
 
 ### 2. Kruskal's algorithm
@@ -174,7 +174,7 @@ KRUSKAL(G):
 ```
 
 * **Thoughts**  
-(1) Based on Union-Find data structure, Kruskal's algorithm can be optimized to O(α(|V|)) as well (see [Boruvka's algorithm](#Boruvka)).  
+(1) Based on Union-Find data structure, Kruskal's algorithm can be optimized to ```O(α(|V|))``` as well (see [Boruvka's algorithm](#Boruvka)).  
 (2) Kruskal's algorithm have many things in common with Boruvka's algorithm. The only difference is that Kruskal's algorithm iterates over edges, whereas Boruvka's algorithm iterates over groups of vertices.  
 
 ### 3. Prim-Dijkstra-Jarnik algorithm
