@@ -1,3 +1,8 @@
+# Table of Contents
+* [Single Source Shortest Path (SSSP) algorithms](#Single Source Shortest Path (SSSP) algorithms)
+
+***
+
 ## Single Source Shortest Path (SSSP) algorithms
 
 ***
