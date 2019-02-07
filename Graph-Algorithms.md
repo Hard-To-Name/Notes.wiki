@@ -309,9 +309,17 @@ Eulerian Cycle/Circuit is an Eulerian Path that starts and ends at the same vert
 
 ### 1. Fleury's algorithm
 
+* **Time Complexity: O(|E|^2)**  
+Explanation: 
+
 ***
 
 ### 2. 
+
+***
+
+Credit to:  
+https://en.wikipedia.org/wiki/Eulerian_path  
 
 ***
 
