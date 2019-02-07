@@ -2,14 +2,14 @@
 
 ***
 
-### Dijkstra's Algorithm
+### 1. Dijkstra's Algorithm
 
-**Time Complexity: O(|E| |decrease-key(Q)| + |V| |extract-min(Q)|)**  
+* **Time Complexity: O(|E| |decrease-key(Q)| + |V| |extract-min(Q)|)**  
 (1) Naive: ```O(|E| + |V|^2)```  
 (2) Binary Heap Implementation: ```O(|E|log|V| + |V|log|V|)```  
 (3) Fibonacci Heap Implementation: ```O(|E| + |V|log|V|)```  
   
-**Pseudo-code (from Wikipedia)**  
+* **Pseudo-code (from Wikipedia)**  
 ```
  1  function Dijkstra(Graph, source):
  2
