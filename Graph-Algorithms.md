@@ -124,7 +124,7 @@ https://stackoverflow.com/questions/21065855/the-big-o-on-the-dijkstra-fibonacci
 * **Time Complexity: O(|E|log|V|)**  
 Explanation: At beginning Boruvka's algorithm initializes a set in which every node itself is a "minimum spanning tree". While the set has more than one element (or "minimum spanning tree"), each element finds the edge that has the cheapest weight and connects to a different element, then the two elements merge to one. For each iteration, the number of elements is thus guaranteed to decrease at least by half.  
 
-* **Restrictions**
+* **Restrictions**  
 (1) Graph is Connected
 
 * **Pseudo-code (from Wikipedia)**
@@ -148,11 +148,17 @@ Output: F is the minimum spanning forest of G.
 ```
 
 * **Thoughts**  
-(1) Boruvka's algorithm implements Union-Find (also called Disjoint-Set) data structure. Thus, both can be optimized by reducing O(log|V|) to O(α(|V|)) in which α() is inverse Ackermann function.
+(1) Boruvka's algorithm implements Union-Find (also called Disjoint-Set) data structure. Thus, both can be optimized by reducing O(log|V|) to O(α(|V|)) in which α() is inverse Ackermann function.  
+(2) Restriction of connected graph can be eliminated by modifying the code (e.g. to break when no edge are found by all elements).  
 
 ### 2. Kruskal's algorithm
 
-* **Time Complexity: O(|E|log|V|)**
+* **Time Complexity: O(|E|log|V|)**  
+Explanation: 
+
+* **Restrictions**  
+
+* **Pseudo-code**
 
 ### 3. Prim-Dijkstra-Jarnik algorithm
 
