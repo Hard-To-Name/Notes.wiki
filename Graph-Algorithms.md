@@ -91,9 +91,11 @@ function BellmanFord(list vertices, list edges, vertex source)
 
 * **Thoughts**  
 (1) The update process of Bellman-Ford algorithm is similar to the transition formula of Dynamic Programming. And Bellman-Ford algorithm itself is like 2-Dimensional Dynamic Programming in which dp[i][j] denotes the shortest length of path that includes i vertices and terminates at vertex j.  
+(2) There are several variants of Bellman-Ford algorithm to increase its speed, such as Shortest Path Faster Algorithm (SFPA). But all of them still have ```O(|V||E|)``` as their worst case complexity.  
 
 ***
 
 Credit to:  
 https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm  
+https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm  
 https://stackoverflow.com/questions/21065855/the-big-o-on-the-dijkstra-fibonacci-heap-solution  
