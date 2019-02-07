@@ -8,6 +8,10 @@
 (1) Naive: ```O(|E| + |V|^2)```  
 (2) Binary Heap Implementation: ```O(|E|log|V| + |V|log|V|)```  
 (3) Fibonacci Heap Implementation: ```O(|E| + |V|log|V|)```  
+
+* **Restrictions**
+(1) Non-negative Edges
+(2) No Cycles
   
 * **Pseudo-code (from Wikipedia)**  
 ```
@@ -35,6 +39,11 @@
 22
 23      return dist[], prev[]
 ```
+
+***
+
+### 2. Kruskal
+
 ***
 
 Credit to:  
