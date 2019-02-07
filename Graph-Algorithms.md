@@ -153,6 +153,7 @@ Output: F is the minimum spanning forest of G.
 (1) Boruvka's algorithm implements Union-Find (also called Disjoint-Set) data structure. Thus, both can be optimized by reducing ```O(log|V|)``` to ```O(α(|V|))``` in which α() is inverse Ackermann function.  
 (2) Restriction of connected graph can be eliminated by modifying the code (e.g. to break when no edge are found by all elements).  
 
+<a name="Kruskal"></a>
 ### 2. Kruskal's algorithm
 
 * **Time Complexity: O(|E|log|V|)**  
@@ -178,7 +179,7 @@ KRUSKAL(G):
 (1) Based on Union-Find data structure, Kruskal's algorithm can be optimized to ```O(α(|V|))``` as well (see [Boruvka's algorithm](#Boruvka)).  
 (2) Kruskal's algorithm have many things in common with Boruvka's algorithm. The only difference is that Kruskal's algorithm iterates over edges, whereas Boruvka's algorithm iterates over groups of vertices.  
 
-### 3. Prim-Dijkstra-Jarnik algorithm
+### 3. Prim-Dijkstra-Jarnik algorithm (shown as Prim's algorithm below)
 
 * **Time Complexity: O(|E| |decrease-key(Q)| + |V| |extract-min(Q)|)**  
 (1) Adjacency Matrix Implementation: ```O(|E| + |V|^2)```  
@@ -216,7 +217,8 @@ Return F
 
 * **Thoughts**
 (1) Prim-Dijkstra-Jarnik algorithm inherits the thought of Dijkstra's algorithm and is the same as Uniform Cost Search (UCS).  
-(2) If the graph is dense, then adjacency matrix can be considered; otherwise, use adjacency list.
+(2) If the graph is dense, then adjacency matrix can be considered; otherwise, use adjacency list.  
+(3) Prim's algorithm has the limitation of connected graph comparing to [Boruvka's algorithm](#Boruvka) and [Kruskal's algorithm](#Kruskal) mentioned above. Base on Union-Find data structure, all three MST algorithms share very similar traits.
 
 ***
 
