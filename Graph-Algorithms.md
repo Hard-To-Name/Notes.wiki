@@ -154,11 +154,27 @@ Output: F is the minimum spanning forest of G.
 ### 2. Kruskal's algorithm
 
 * **Time Complexity: O(|E|log|V|)**  
-Explanation: 
+Explanation: At beginning Kruskal's algorithm sorts all edges by weights from cheapest to the most expensive. Then it iterates through the sorted array of edges. For each iteration, if the edge can connect two vertices from different group, then add the edge to minimum spanning tree.  
 
 * **Restrictions**  
+No Restrictions  
 
 * **Pseudo-code**
+```
+KRUSKAL(G):
+    A = ∅
+    foreach v ∈ G.V:
+        MAKE-SET(v)
+    foreach (u, v) in G.E ordered by weight(u, v), increasing:
+        if FIND-SET(u) ≠ FIND-SET(v):
+            A = A ∪ {(u, v)}
+            UNION(u, v)
+    return A
+```
+
+* **Thoughts**
+(1) Based on Union-Find data structure, Kruskal's algorithm can be optimized to O(α(|V|)) as well (see Boruvka's algorithm).  
+(2) Kruskal's algorithm have many things in common with Boruvka's algorithm. The only difference is that Kruskal's algorithm iterates over edges, whereas Boruvka's algorithm iterates over groups of vertices.  
 
 ### 3. Prim-Dijkstra-Jarnik algorithm
 
