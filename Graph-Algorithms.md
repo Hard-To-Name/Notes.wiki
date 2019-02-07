@@ -4,8 +4,22 @@
 ***
 
 # Table of Contents
+* [Basic Search algorithms (BFS, DFS)](#BasicSearch)
 * [Single Source Shortest Path (SSSP) algorithms](#SSSP)
 * [Minimum Spanning Tree (MST) algorithms](#MST)
+
+***
+
+<a name="BasicSearch"></a>
+## [Basic Search algorithms (BFS, DFS)
+
+***
+
+### 1. Breadth-first search (BFS)
+
+***
+
+### 2. Depth-first search (DFS)
 
 ***
 
