@@ -121,7 +121,7 @@ https://stackoverflow.com/questions/21065855/the-big-o-on-the-dijkstra-fibonacci
 
 ### 1. Boruvka's algorithm
 
-* **Time Complexity: O(|E|log|V|)**
+* **Time Complexity: O(|E|log|V|)**  
 Explanation: At beginning Boruvka's algorithm initializes a set in which every node itself is a "minimum spanning tree". While the set has more than one element (or "minimum spanning tree"), each element finds the edge that has the cheapest weight and connects to a different element, then the two elements merge to one. For each iteration, the number of elements is thus guaranteed to decrease at least by half.  
 
 * **Restrictions**
