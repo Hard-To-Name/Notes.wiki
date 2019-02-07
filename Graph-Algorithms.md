@@ -12,7 +12,7 @@
 Explanation: Dijkstra's algorithm keeps extracting node that is closest to the source node. After each extraction, it updates the distances to the source node of all remaining nodes that are reachable from the extracted node.  
 
 * **Restrictions**  
-(1) Non-negative Edges  
+(1) No Negative Edges  
 (2) No Cycles  
   
 * **Pseudo-code (from Wikipedia)**  
