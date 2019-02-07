@@ -127,7 +127,7 @@ https://stackoverflow.com/questions/21065855/the-big-o-on-the-dijkstra-fibonacci
 Explanation: At beginning Boruvka's algorithm initializes a set in which every node itself is a "minimum spanning tree". While the set has more than one element (or "minimum spanning tree"), each element finds the edge that has the cheapest weight and connects to a different element, then the two elements merge to one. For each iteration, the number of elements is thus guaranteed to decrease at least by half.  
 
 * **Restrictions**  
-(1) Graph is Connected
+(1) Graph is Connected (can be eliminated)
 
 * **Pseudo-code (from Wikipedia)**
 ```
@@ -180,11 +180,14 @@ KRUSKAL(G):
 
 ### 3. Prim-Dijkstra-Jarnik algorithm
 
-* **Time Complexity: O(|E|log|V|)**  
-(1)  
-(2)  
-(3)  
-Explanation: 
+* **Time Complexity: O(|E| |decrease-key(Q)| + |V| |extract-min(Q)|)**  
+(1) Adjacency Matrix Implementation: ```O(|E| + |V|^2)```  
+(2) Adjacency List & Binary Heap Implementation: ```O(|E|log|V| + |V|log|V|)```  
+(3) Adjacency List & Fibonacci Heap Implementation: ```O(|E| + |V|log|V|)```  
+Explanation: Time complexity is similar to Dijkstra's algorithm because the logic is pretty much the same. Prim's algorithm starts with a tree containing one arbitrary node. Until the tree contains all vertices, it keeps finding the cheapest edge that reaches the remaining nodes, then includes the edge and the new node in the tree.  
+
+* **Restrictions**  
+(1) Graph is Connected  
 
 * **Pseudo-code (from Wikipedia)**
 ```
