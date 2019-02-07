@@ -7,7 +7,8 @@
 * [Basic Search algorithms (BFS, DFS)](#BasicSearch)
 * [Single Source Shortest Path (SSSP) algorithms](#SSSP)
 * [Minimum Spanning Tree (MST) algorithms](#MST)
-* [Graph Traversal (Eulerian Path, TSP)](#GraphTraversal)
+* [Eulerian Path, Cycle/Circuit, Graph](#Eulerian)
+* [Travelling Salesperson Problem](#TSP)
 
 ***
 
@@ -297,12 +298,8 @@ https://en.wikipedia.org/wiki/Prim%27s_algorithm
 
 ***
 
-<a name="GraphTraversal"></a>
-## Graph Traversal (Eulerian Path, TSP)
-
-***
-
-### 1. Eulerian Path
+<a name="Eulerian"></a>
+## Eulerian Path, Cycle/Circuit, Graph
 
 * **Definition**  
 Eulerian Path is a trail in a finite graph which visits every edge exactly once.  
@@ -310,13 +307,29 @@ Eulerian Cycle/Circuit is an Eulerian Path that starts and ends at the same vert
 
 ***
 
-### 2. Travelling Salesman Problem (TSP)
+### 1. Fleury's algorithm
+
+***
+
+### 2. 
+
+***
+
+<a name="TSP"></a>
+## Travelling Salesman Problem (TSP)
 
 * **Definition**  
 Travelling Salesman Problem aims to find the shortest route that visits every node in the graph.  
 
 ***
 
+### 1. Exact algorithms
+
+***
+
+### 2. Approximation algorithms
+
+***
+
 Credit to:  
-https://en.wikipedia.org/wiki/Eulerian_path  
 https://en.wikipedia.org/wiki/Travelling_salesman_problem  
