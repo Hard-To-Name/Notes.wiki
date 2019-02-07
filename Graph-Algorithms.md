@@ -8,10 +8,11 @@
 (1) Naive: ```O(|E| + |V|^2)```  
 (2) Binary Heap Implementation: ```O(|E|log|V| + |V|log|V|)```  
 (3) Fibonacci Heap Implementation: ```O(|E| + |V|log|V|)```  
+Explanation: Dijkstra's algorithm keeps extracting node that is closest to the source node. After each extraction, it updates the distances to the source node of all remaining nodes that are reachable from the extracted node.  
 
-* **Restrictions**
-(1) Non-negative Edges
-(2) No Cycles
+* **Restrictions**  
+(1) Non-negative Edges  
+(2) No Cycles  
   
 * **Pseudo-code (from Wikipedia)**  
 ```
@@ -40,9 +41,53 @@
 23      return dist[], prev[]
 ```
 
+* **Thoughts**  
+(1) Dijkstra's algorithm can be viewed as a special variant of Bellman-Ford algorithm. Because it assumes all edges have positive weights, once a node is extracted, its distance to the source node should not decrease anymore. Thus Dijkstra's algorithm can remove unnecessary relaxations from Bellman-Ford algorithm.  
+
 ***
 
-### 2. Kruskal
+### 2. Bellman–Ford Algorithm
+
+* **Time Complexity: O(|V||E|)**
+Explanation: Every shortest path should contain no more than |V| nodes, thus finding shortest paths should take no more than |V| relaxations. Bellman-Ford algorithm iterates |V| times. For each iteration (also called relaxation), it goes through all edges in the graph. For each edge ```u -> v``` with weight```w```, it performs update ```dist[v] = min(dist[v], dist[u] + w)```.
+
+* **Restrictions**  
+No restrictions  
+
+* **Pseudo-code (from Wikipedia)**
+```
+function BellmanFord(list vertices, list edges, vertex source)
+   ::distance[],predecessor[]
+   
+   // This implementation takes in a graph, represented as
+   // lists of vertices and edges, and fills two arrays
+   // (distance and predecessor) about the shortest path
+   // from the source to each vertex
+   
+   // Step 1: initialize graph
+   for each vertex v in vertices:
+       distance[v] := inf             // Initialize the distance to all vertices to infinity
+       predecessor[v] := null         // And having a null predecessor
+   
+   distance[source] := 0              // The distance from the source to itself is, of course, zero
+   
+   // Step 2: relax edges repeatedly
+   for i from 1 to size(vertices)-1:
+       for each edge (u, v) with weight w in edges:
+           if distance[u] + w < distance[v]:
+               distance[v] := distance[u] + w
+               predecessor[v] := u
+   
+   // Step 3: check for negative-weight cycles
+   for each edge (u, v) with weight w in edges:
+       if distance[u] + w < distance[v]:
+           error "Graph contains a negative-weight cycle"
+   
+   return distance[], predecessor[]
+```
+
+* **Thoughts**  
+(1) The update process of Bellman-Ford algorithm is similar to the transition formula of Dynamic Programming. And Bellman-Ford algorithm itself is like 2-Dimensional Dynamic Programming in which dp[i][j] denotes the shortest length of path that includes i vertices and terminates at vertex j.  
 
 ***
 
