@@ -1,5 +1,6 @@
 # Table of Contents
 * [Single Source Shortest Path (SSSP) algorithms](#SSSP)
+* [Minimum Spanning Tree (MST) algorithms](#MST)
 
 ***
 
@@ -8,7 +9,7 @@
 
 ***
 
-### 1. Dijkstra's Algorithm
+### 1. Dijkstra's algorithm
 
 * **Time Complexity: O(|E| |decrease-key(Q)| + |V| |extract-min(Q)|)**  
 (1) Naive: ```O(|E| + |V|^2)```  
@@ -55,7 +56,7 @@ Explanation: Dijkstra's algorithm keeps extracting node that is closest to the s
 
 ***
 
-### 2. Bellman–Ford Algorithm
+### 2. Bellman–Ford algorithm
 
 * **Time Complexity: O(|V||E|)**  
 Explanation: Every shortest path should contain no more than |V| nodes, thus finding shortest paths should take no more than |V| relaxations. Bellman-Ford algorithm iterates |V| times. For each iteration (also called relaxation), it goes through all edges in the graph. For each edge ```u -> v``` with weight```w```, it performs update ```dist[v] = min(dist[v], dist[u] + w)```.
@@ -105,3 +106,16 @@ Credit to:
 https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm  
 https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm  
 https://stackoverflow.com/questions/21065855/the-big-o-on-the-dijkstra-fibonacci-heap-solution  
+
+
+
+<a name="MST"></a>
+## Minimum Spanning Tree (MST) algorithms
+
+***
+
+### 1. Boruvka's algorithm
+
+### 2. Kruskal's algorithm
+
+### 3. Prim-Dijkstra-Jarnik algorithm
