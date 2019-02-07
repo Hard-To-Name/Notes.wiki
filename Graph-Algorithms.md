@@ -215,7 +215,8 @@ Return F
 ```
 
 * **Thoughts**
-(1) Prim-Dijkstra-Jarnik algorithm inherits the thought of Dijkstra's algorithm and is the same as Uniform Cost Search (UCS).
+(1) Prim-Dijkstra-Jarnik algorithm inherits the thought of Dijkstra's algorithm and is the same as Uniform Cost Search (UCS).  
+(2) If the graph is dense, then adjacency matrix can be considered; otherwise, use adjacency list.
 
 ***
 
