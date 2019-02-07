@@ -181,9 +181,9 @@ KRUSKAL(G):
 ### 3. Prim-Dijkstra-Jarnik algorithm
 
 * **Time Complexity: O(|E|log|V|)**  
-(1) 
-(2) 
-(3) 
+(1)  
+(2)  
+(3)  
 Explanation: 
 
 * **Pseudo-code (from Wikipedia)**
