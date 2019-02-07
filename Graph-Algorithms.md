@@ -121,6 +121,19 @@ https://stackoverflow.com/questions/21065855/the-big-o-on-the-dijkstra-fibonacci
 
 ### 1. Boruvka's algorithm
 
+* **Time Complexity: O(|E|log|V|)**
+
 ### 2. Kruskal's algorithm
 
+* **Time Complexity: O(|E|log|V|)**
+
 ### 3. Prim-Dijkstra-Jarnik algorithm
+
+* **Time Complexity: O(|E|log|V|)**
+
+***
+
+Credit to:  
+https://en.wikipedia.org/wiki/Borůvka%27s_algorithm  
+https://en.wikipedia.org/wiki/Kruskal%27s_algorithm  
+https://en.wikipedia.org/wiki/Prim%27s_algorithm  
