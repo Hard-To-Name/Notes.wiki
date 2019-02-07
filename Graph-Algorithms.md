@@ -5,7 +5,7 @@
 ### Dijkstra's Algorithm
 
 **Time Complexity: O(|E| |decrease-key(Q)| + |V| |extract-min(Q)|)**  
-(1) Naive: ```O(|E| + |V|^2)  ```
+(1) Naive: ```O(|E| + |V|^2)```  
 (2) Binary Heap Implementation: ```O(|E|log|V| + |V|log|V|)```  
 (3) Fibonacci Heap Implementation: ```O(|E| + |V|log|V|)```  
   
