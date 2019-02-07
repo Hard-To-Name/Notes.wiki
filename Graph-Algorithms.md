@@ -148,7 +148,7 @@ Output: F is the minimum spanning forest of G.
 ```
 
 * **Thoughts**  
-(1) Boruvka's algorithm implements Union-Find (also called Disjoint-Set) data structure. Thus, both can be optimized by reducing O(log|V|) to O(\alpha(|V|)) in which \alpha() is inverse Ackermann function.
+(1) Boruvka's algorithm implements Union-Find (also called Disjoint-Set) data structure. Thus, both can be optimized by reducing O(log|V|) to O(α(|V|)) in which α() is inverse Ackermann function.
 
 ### 2. Kruskal's algorithm
 
