@@ -44,11 +44,35 @@ while ( q ≠ empty ) do
 
 ### 2. Depth-first search (DFS)
 
+* **Pseudo-code (from Emory)**
+```
+Set all nodes to "not visited";
+
+s = new Stack();    ******* Change to use a stack
+
+s.push(initial node);    ***** Push() stores a value in a stack
+
+while ( s ≠ empty ) do
+{
+    x = s.pop();         ****** Pop() remove a value from the stack
+
+    if ( x has not been visited )
+    {
+        visited[x] = true;         // Visit node x !
+
+        for ( every edge (x, y)  /* we are using all edges ! */ )    
+            if ( y has not been visited )   
+	        s.push(y);       ***** Use push() !
+    }
+}
+```
+
 ***
 Credit to:  
 https://en.wikipedia.org/wiki/Breadth-first_search
-http://www.mathcs.emory.edu/~cheung/Courses/171/Syllabus/11-Graph/bfs.html
-
+http://www.mathcs.emory.edu/~cheung/Courses/171/Syllabus/11-Graph/bfs.html  
+https://en.wikipedia.org/wiki/Depth-first_search
+http://www.mathcs.emory.edu/~cheung/Courses/171/Syllabus/11-Graph/dfs.html  
 ***
 
 <a name="SSSP"></a>
