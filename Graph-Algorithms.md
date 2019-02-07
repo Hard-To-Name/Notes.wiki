@@ -147,7 +147,7 @@ Explanation: At beginning Boruvka's algorithm initializes a set in which every n
 Output: F is the minimum spanning forest of G.
 ```
 
-* **Thoughts**
+* **Thoughts**  
 (1) Boruvka's algorithm implements Union-Find (also called Disjoint-Set) data structure. Thus, both can be optimized by reducing O(log|V|) to O(\alpha(|V|)) in which \alpha() is inverse Ackermann function.
 
 ### 2. Kruskal's algorithm
