@@ -122,10 +122,33 @@ https://stackoverflow.com/questions/21065855/the-big-o-on-the-dijkstra-fibonacci
 ### 1. Boruvka's algorithm
 
 * **Time Complexity: O(|E|log|V|)**
+Explanation: At beginning Boruvka's algorithm initializes a set in which every node itself is a "minimum spanning tree". While the set has more than one element (or "minimum spanning tree"), each element finds the edge that has the cheapest weight and connects to a different element, then the two elements merge to one. For each iteration, the number of elements is thus guaranteed to decrease at least by half.  
 
 * **Restrictions**
+(1) Graph is Connected
 
 * **Pseudo-code (from Wikipedia)**
+```
+ Input: A graph G whose edges have distinct weights
+ Initialize a forest F to be a set of one-vertex trees, one for each vertex of the graph.
+
+ While F has more than one component:
+     Find the connected components of F and label each vertex of G by its component
+     Initialize the cheapest edge for each component to "None"
+     For each edge uv of G:
+         If u and v have different component labels:
+             If uv is cheaper than the cheapest edge for the component of u:
+                 Set uv as the cheapest edge for the component of u
+             If uv is cheaper than the cheapest edge for the component of v:
+                 Set uv as the cheapest edge for the component of v
+     For each component whose cheapest edge is not "None":
+         Add its cheapest edge to F
+
+Output: F is the minimum spanning forest of G.
+```
+
+* **Thoughts**
+(1) Boruvka's algorithm implements Union-Find (also called Disjoint-Set) data structure. Thus, both can be optimized by reducing O(log|V|) to O(\alpha(|V|)) in which \alpha() is inverse Ackermann function.
 
 ### 2. Kruskal's algorithm
 
@@ -139,5 +162,6 @@ https://stackoverflow.com/questions/21065855/the-big-o-on-the-dijkstra-fibonacci
 
 Credit to:  
 https://en.wikipedia.org/wiki/Borůvka%27s_algorithm  
+https://en.wikipedia.org/wiki/Disjoint-set_data_structure  
 https://en.wikipedia.org/wiki/Kruskal%27s_algorithm  
 https://en.wikipedia.org/wiki/Prim%27s_algorithm  
