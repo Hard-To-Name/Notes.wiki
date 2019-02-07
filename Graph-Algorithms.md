@@ -4,12 +4,12 @@
 
 ### Dijkstra's Algorithm
 
-**Time Complexity: O(|E| |decrease-key(Q)| + |V| |extract-min(Q)|)**
-(1) Naive: O(|E| + |V|^2)
-(2) Binary Heap Implementation: O(|E|log|V| + |V|log|V|)
-(3) Fibonacci Heap Implementation: O(|E| + |V|log|V|)
-
-**Pseudo-code**
+**Time Complexity: O(|E| |decrease-key(Q)| + |V| |extract-min(Q)|)**  
+(1) Naive: O(|E| + |V|^2)  
+(2) Binary Heap Implementation: O(|E|log|V| + |V|log|V|)  
+(3) Fibonacci Heap Implementation: O(|E| + |V|log|V|)  
+  
+**Pseudo-code**  
 ```
  1  function Dijkstra(Graph, source):
  2
@@ -37,6 +37,6 @@
 ```
 ***
 
-Credit to:
-https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
-https://stackoverflow.com/questions/21065855/the-big-o-on-the-dijkstra-fibonacci-heap-solution
+Credit to:  
+https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm  
+https://stackoverflow.com/questions/21065855/the-big-o-on-the-dijkstra-fibonacci-heap-solution  
