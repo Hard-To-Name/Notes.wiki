@@ -1,9 +1,9 @@
 # Table of Contents
-* [Single Source Shortest Path (SSSP) algorithms](#Single Source Shortest Path (SSSP) algorithms)
+* [Single Source Shortest Path (SSSP) algorithms](#SSSP)
 
 ***
 
-## Single Source Shortest Path (SSSP) algorithms
+## Single Source Shortest Path (SSSP) algorithms<a name="SSSP"></a>
 
 ***
 
