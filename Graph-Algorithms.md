@@ -119,6 +119,7 @@ https://stackoverflow.com/questions/21065855/the-big-o-on-the-dijkstra-fibonacci
 
 ***
 
+<a name="Boruvka"></a>
 ### 1. Boruvka's algorithm
 
 * **Time Complexity: O(|E|log|V|)**  
@@ -172,8 +173,8 @@ KRUSKAL(G):
     return A
 ```
 
-* **Thoughts**
-(1) Based on Union-Find data structure, Kruskal's algorithm can be optimized to O(α(|V|)) as well (see Boruvka's algorithm).  
+* **Thoughts**  
+(1) Based on Union-Find data structure, Kruskal's algorithm can be optimized to O(α(|V|)) as well (see [Boruvka's algorithm](#Boruvka)).  
 (2) Kruskal's algorithm have many things in common with Boruvka's algorithm. The only difference is that Kruskal's algorithm iterates over edges, whereas Boruvka's algorithm iterates over groups of vertices.  
 
 ### 3. Prim-Dijkstra-Jarnik algorithm
