@@ -371,7 +371,7 @@ Explanation: Nearest Neighbor algorithm first picks an arbitrary vertex as curre
 **(2) Christofides algorithm**  
 
 * Time Complexity: ```O(|V|^4)```; Approximation Ratio: ```At most 1.5 times than the optimal solution```  
-Explanation: Christofides algorithm first finds the Minimum Spanning Tree in the graph. Second, it forms a sub-graph with all vertices of odd degree (the number of odd-degree vertices is even because of handshaking lemma), finds minimum weight paths between pairs of odd-degree vertices, and combine the paths with the original MST to form a new graph. Third, it finds an Euler Cycle in the new graph and performs short-cutting.  
+Explanation: Christofides algorithm first finds the Minimum Spanning Tree in the graph. Second, it forms a sub-graph with all vertices of odd degree (the number of odd-degree vertices is even because of handshaking lemma), finds minimum weight paths between pairs of odd-degree vertices, and combines the paths with the original MST to form a new graph. Third, it finds an Euler Cycle in the new graph and performs short-cutting.  
 
 * Pseudo-code (from Wikipedia)
 ```
