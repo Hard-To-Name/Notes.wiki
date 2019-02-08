@@ -125,7 +125,7 @@ function Dijkstra(Graph, source):
 * **Thoughts**  
 (1) Dijkstra's algorithm can be viewed as a special variant of Bellman-Ford algorithm. Because it assumes all edges have positive weights, once a node is extracted, its distance to the source node should not decrease anymore. Thus Dijkstra's algorithm can remove unnecessary relaxations from Bellman-Ford algorithm.  
 (2) Dijkstra's algorithm is similar to A* algorithm except that A* considers heuristics in order to restrict the expansion of nodes and to reach the goal earlier.  
-(3) Dijkstra's algorithm can be executed |V| times to find the shortest paths between every pair of nodes. When there are negative edges or cycles, Bellman-Ford Algorithm can be executed first to change all weights to positive, which leads to Johnson's algorithm.  
+(3) Dijkstra's algorithm can be executed |V| times to find the shortest paths between every pair of nodes. When there are negative edges or cycles, Bellman-Ford Algorithm can be executed first to adjust all weights to be positive, which leads to Johnson's algorithm.  
 (4) Dijkstra's algorithm can also be changed to find top K shortest paths by keeping a fixed size priority queue of shortest distances of each node. To further optimize the time complexity, see Eppstein's algorithm.  
 
 ***
@@ -244,7 +244,7 @@ KRUSKAL(G):
 ```
 
 * **Thoughts**  
-(1) Based on Union-Find data structure, Kruskal's algorithm can be optimized to ```O(α(|V|))``` as well (see [Boruvka's algorithm](#Boruvka)).  
+(1) Based on Union-Find data structure, Kruskal's algorithm can be optimized to ```O(|E|α(|V|))``` as well (see [Boruvka's algorithm](#Boruvka)).  
 (2) Kruskal's algorithm have many things in common with Boruvka's algorithm. The only difference is that Kruskal's algorithm iterates over edges, whereas Boruvka's algorithm iterates over groups of vertices.  
 
 ### 3. Prim-Dijkstra-Jarnik algorithm (shown as Prim's algorithm below)
@@ -324,7 +324,7 @@ https://en.wikipedia.org/wiki/Eulerian_path
 ***
 
 <a name="TSP"></a>
-## Travelling Salesman Problem (TSP)
+## Travelling Salesperson Problem (TSP)
 
 * **Definition**  
 Travelling Salesman Problem aims to find the shortest route that visits every node in the graph.  
