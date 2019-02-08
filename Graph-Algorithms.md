@@ -457,3 +457,33 @@ https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 
 <a name="WidestPath"></a>
 ## Widest Path Problem
+
+* **Definition**  
+<1> Widest Path Problem is the problem of finding a path between two designated vertices in a weighted graph, maximizing the weight of the minimum-weight edge in the path.  
+<2> Widest Path Problem can be solved by finding Maximum Spanning Tree in undirected graphs but not directed graphs. Hence algorithms for directed graphs are discussed below.  
+<3> Widest Path Problem includes Maximum Flow Problem.  
+
+***
+
+### 1. Schulze method
+
+***
+
+### 2. Floyd–Warshall algorithm
+
+***
+
+### 3. Dijkstra's algorithm
+
+***
+
+### 4. Ford–Fulkerson algorithm
+
+***
+
+### 5. Edmonds–Karp algorithm
+
+***
+
+Credit to:  
+https://en.wikipedia.org/wiki/Widest_path_problem  
