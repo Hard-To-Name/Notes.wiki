@@ -8,7 +8,7 @@
 * [Single Source Shortest Path (SSSP) algorithms](#SSSP)
 * [Minimum Spanning Tree (MST) algorithms](#MST)
 * [Eulerian Path, Cycle/Circuit, Graph](#Eulerian)
-* [Travelling Salesperson Problem](#TSP)
+* [Travelling Salesperson Problem (TSP)](#TSP)
 
 ***
 
