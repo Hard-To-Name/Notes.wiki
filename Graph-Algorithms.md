@@ -397,7 +397,7 @@ Form an Eulerian circuit in H.
 Make the circuit found in previous step into a Hamiltonian circuit by 
 skipping repeated vertices (shortcutting).
 ```
-[A Pretty Good Visualization](https://personal.vu.nl/r.a.sitters/AdvancedAlgorithms/2016/SlidesChapter2-2016.pdf)
+[A Beautiful Visualization and Explanation](http://www.cs.princeton.edu/~wayne/cs423/lectures/approx-alg-4up.pdf)
 
 ***
 
@@ -406,7 +406,7 @@ https://en.wikipedia.org/wiki/Travelling_salesman_problem
 https://en.wikipedia.org/wiki/Christofides_algorithm  
 https://cse442-17f.github.io/Traveling-Salesman-Algorithms  
 https://en.wikipedia.org/wiki/Hamiltonian_path_problem
-https://personal.vu.nl/r.a.sitters/AdvancedAlgorithms/2016/SlidesChapter2-2016.pdf  
+http://www.cs.princeton.edu/~wayne/cs423/lectures/approx-alg-4up.pdf  
 https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 
 ***
