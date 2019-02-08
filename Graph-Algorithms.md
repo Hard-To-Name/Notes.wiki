@@ -338,6 +338,7 @@ https://en.wikipedia.org/wiki/Eulerian_path
 
 * **Definition**  
 Travelling Salesman Problem aims to find the shortest route that visits every node in the graph.  
+Travelling Salesman Problem is the same as finding the shortest Hamiltonian cycle.  
 
 ***
 
@@ -370,7 +371,27 @@ Explanation: Nearest Neighbor algorithm first picks an arbitrary vertex as curre
 **(2) Christofides algorithm**  
 
 * Time Complexity: ```O(|V|^4)```; Approximation Ratio: ```At most 1.5 times than the optimal solution```  
-Explanation: 
+Explanation: Christofides algorithm first finds the Minimum Spanning Tree in the graph. Second, it forms a sub-graph with all vertices of odd degree (the number of odd-degree vertices is even because of handshaking lemma), finds minimum weight paths between pairs of odd-degree vertices, and combine the paths with the original MST to form a new graph. Third, it finds an Euler Cycle in the new graph and performs short-cutting.  
+
+* Pseudo-code (from Wikipedia)
+```
+Create a minimum spanning tree T of G.
+
+Let O be the set of vertices with odd degree in T. By the handshaking lemma, 
+O has an even number of vertices.
+
+Find a minimum-weight perfect matching M in the induced subgraph given by 
+the vertices from O.
+
+Combine the edges of M and T to form a connected multigraph H in which each 
+vertex has even degree.
+
+Form an Eulerian circuit in H.
+
+Make the circuit found in previous step into a Hamiltonian circuit by 
+skipping repeated vertices (shortcutting).
+```
+[A Pretty Good Visualization](https://personal.vu.nl/r.a.sitters/AdvancedAlgorithms/2016/SlidesChapter2-2016.pdf)
 
 ***
 
@@ -378,3 +399,5 @@ Credit to:
 https://en.wikipedia.org/wiki/Travelling_salesman_problem  
 https://en.wikipedia.org/wiki/Christofides_algorithm  
 https://cse442-17f.github.io/Traveling-Salesman-Algorithms  
+https://en.wikipedia.org/wiki/Hamiltonian_path_problem
+https://personal.vu.nl/r.a.sitters/AdvancedAlgorithms/2016/SlidesChapter2-2016.pdf
