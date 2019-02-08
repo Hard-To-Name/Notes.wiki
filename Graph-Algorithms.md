@@ -372,12 +372,12 @@ Explanation: Nearest Neighbor algorithm first picks an arbitrary vertex as curre
 **(2) Double Minimum Spanning Tree algorithm**  
 
 * Time Complexity: ```O(|V|^2 α(|V|))```; Approximation Ratio: ```At most 2 times than the optimal solution```  
-Explanation: Double Minimum Spanning Tree algorithm first finds a Minimum Spanning Tree and doubles the paths. Then it finds an Euler Cycle in the result paths and performs short-cutting.  
+Explanation: Double Minimum Spanning Tree algorithm first finds a Minimum Spanning Tree and doubles the paths. Then it finds an Euler Cycle in the result paths and performs short-cutting (```O(|V|^3)```, e.g. for every node remove all but one of its occurrences in the Eulerian trail).  
 
 **(3) Christofides algorithm**  
 
-* Time Complexity: ```O(|V|^4)```; Approximation Ratio: ```At most 1.5 times than the optimal solution```  
-Explanation: Christofides algorithm first finds the Minimum Spanning Tree in the graph. Second, it forms a sub-graph with all vertices of odd degree (the number of odd-degree vertices is even because of handshaking lemma), finds minimum weight paths between pairs of odd-degree vertices, and combines the paths with the original MST to form a new graph. Third, it finds an Euler Cycle in the new graph and performs short-cutting.  
+* Time Complexity: ```O(|V|^3)``` (PQ-tree Implementation); Approximation Ratio: ```At most 1.5 times than the optimal solution```  
+Explanation: Christofides algorithm first finds the Minimum Spanning Tree in the graph. Second, it forms a sub-graph with all vertices of odd degree (the number of odd-degree vertices is even because of handshaking lemma), finds minimum weight paths between pairs of odd-degree vertices (```O(|V|^3)```), and combines the paths with the original MST to form a new graph. Third, it finds an Euler Cycle in the new graph and performs short-cutting (```O(|V|^3)```, e.g. for every node remove all but one of its occurrences in the Eulerian trail).  
 
 * Pseudo-code (from Wikipedia)
 ```
@@ -407,6 +407,7 @@ https://en.wikipedia.org/wiki/Christofides_algorithm
 https://cse442-17f.github.io/Traveling-Salesman-Algorithms  
 https://en.wikipedia.org/wiki/Hamiltonian_path_problem
 https://personal.vu.nl/r.a.sitters/AdvancedAlgorithms/2016/SlidesChapter2-2016.pdf  
+https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 
 ***
 
