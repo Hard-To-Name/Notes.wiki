@@ -310,11 +310,21 @@ Eulerian Cycle/Circuit is an Eulerian Path that starts and ends at the same vert
 ### 1. Fleury's algorithm
 
 * **Time Complexity: O(|E|^2)**  
-Explanation: 
+Explanation: Fleury's algorithm first picks an arbitrary vertex as current node (vertices of odd degree are of prior choice). Until every edge is selected, it repeatedly selects an edge that will not disconnect the graph, then moves current node forward. Determining if the removal of edge disconnects the graph normally takes ```O(|E|)```.  
+
+* **Restriction**  
+No restriction but significantly slower than Hierholzer's algorithm.  
 
 ***
 
-### 2. 
+### 2. Hierholzer's algorithm
+
+* **Time Complexity: O(|E|)**  
+Explanation: Hierholzer's algorithm first picks an arbitrary vertex as current node. Until an Euler Cycle is formed (e.g. every edge is visited), it repeatedly expands an unvisited edge and moves current node forward.  
+
+* **Restriction**  
+(1) All nodes are even degree (assume there is an Euler cycle)  
+(2) Cannot find Euler Path that is not an Euler Cycle, comparing to Fleury's algorithm.  
 
 ***
 
