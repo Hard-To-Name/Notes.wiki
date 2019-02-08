@@ -369,7 +369,12 @@ https://en.wikipedia.org/wiki/Eulerian_path
 * Time Complexity: ```O(|V|^2)```; Approximation Ratio: ```Θ(log|V|)``` (can be the worst for special cases)  
 Explanation: Nearest Neighbor algorithm first picks an arbitrary vertex as current node. Until reaching the initial node, it repeatedly expands the cheapest edge and moves current node forward.  
 
-**(2) Christofides algorithm**  
+**(2) Double Minimum Spanning Tree algorithm**  
+
+* Time Complexity: ```O(|V|^2 α(|V|))```; Approximation Ratio: ```At most 2 times than the optimal solution```  
+Explanation: Double Minimum Spanning Tree algorithm first finds a Minimum Spanning Tree and doubles the paths. Then it finds an Euler Cycle in the result paths and performs short-cutting.  
+
+**(3) Christofides algorithm**  
 
 * Time Complexity: ```O(|V|^4)```; Approximation Ratio: ```At most 1.5 times than the optimal solution```  
 Explanation: Christofides algorithm first finds the Minimum Spanning Tree in the graph. Second, it forms a sub-graph with all vertices of odd degree (the number of odd-degree vertices is even because of handshaking lemma), finds minimum weight paths between pairs of odd-degree vertices, and combines the paths with the original MST to form a new graph. Third, it finds an Euler Cycle in the new graph and performs short-cutting.  
