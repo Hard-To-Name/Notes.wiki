@@ -20,6 +20,8 @@
 
 ### 1. Breadth-first search (BFS)
 
+* **Time Complexity: O(|V| + |E|)**  
+
 * **Pseudocode (from Emory)**
 ```
 Set all nodes to "not visited";
@@ -46,6 +48,8 @@ while ( q ≠ empty ) do
 ***
 
 ### 2. Depth-first search (DFS)
+
+* **Time Complexity: O(|V| + |E|)**  
 
 * **Pseudo-code (from Emory)**
 ```
