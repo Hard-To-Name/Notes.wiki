@@ -93,6 +93,23 @@ https://en.wikipedia.org/wiki/Depth-first_search
 http://www.mathcs.emory.edu/~cheung/Courses/171/Syllabus/11-Graph/dfs.html  
 ***
 
+
+
+<a name="TopoSort"></a>
+## Topological Sorting
+
+***
+
+### 1. Kahn's algorithm
+
+***
+
+### 2. Depth-first search
+
+***
+
+
+
 <a name="SSSP"></a>
 ## Single Source Shortest Path (SSSP) algorithms
 
@@ -232,21 +249,6 @@ https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
 https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm  
 https://stackoverflow.com/questions/21065855/the-big-o-on-the-dijkstra-fibonacci-heap-solution  
 https://brilliant.org/wiki/johnsons-algorithm
-
-***
-
-
-
-<a name="TopoSort"></a>
-## Topological Sorting
-
-***
-
-### 1. Kahn's algorithm
-
-***
-
-### 2. Depth-first search
 
 ***
 
