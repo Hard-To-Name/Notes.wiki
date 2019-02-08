@@ -9,6 +9,7 @@
 * [Minimum Spanning Tree (MST) algorithms](#MST)
 * [Eulerian Path, Cycle/Circuit, Graph](#Eulerian)
 * [Travelling Salesperson Problem (TSP)](#TSP)
+* [Widest Path Problem](#WidestPath)
 
 ***
 
@@ -400,4 +401,9 @@ https://en.wikipedia.org/wiki/Travelling_salesman_problem
 https://en.wikipedia.org/wiki/Christofides_algorithm  
 https://cse442-17f.github.io/Traveling-Salesman-Algorithms  
 https://en.wikipedia.org/wiki/Hamiltonian_path_problem
-https://personal.vu.nl/r.a.sitters/AdvancedAlgorithms/2016/SlidesChapter2-2016.pdf
+https://personal.vu.nl/r.a.sitters/AdvancedAlgorithms/2016/SlidesChapter2-2016.pdf  
+
+***
+
+<a name="WidestPath"></a>
+## Widest Path Problem
