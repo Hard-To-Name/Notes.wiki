@@ -302,8 +302,8 @@ https://en.wikipedia.org/wiki/Prim%27s_algorithm
 ## Eulerian Path, Cycle/Circuit, Graph
 
 * **Definition**  
-Eulerian Path is a trail in a finite graph which visits every edge exactly once.  
-Eulerian Cycle/Circuit is an Eulerian Path that starts and ends at the same vertex.  
+<1> Eulerian Path is a trail in a finite graph which visits every edge exactly once.  
+<2> Eulerian Cycle/Circuit is an Eulerian Path that starts and ends at the same vertex.  
 
 ***
 
@@ -345,17 +345,36 @@ Travelling Salesman Problem aims to find the shortest route that visits every no
 
 **(1) Brute-force search**  
 
-* Time Complexity: ```O(N!)```  
+* Time Complexity: ```O(|V|!)```  
 
 **(2) Held–Karp algorithm**  
 
-* Time Complexity: ```O(N^2 2^N)```
+* Time Complexity: ```O(|V|^2 2^|V|)```
 
 ***
 
 ### 2. Approximation algorithms
 
+* **Definition**  
+<1> Approximation algorithms find sub-optimal solutions for TSP problems (especially large ones) in a reasonable amount of time (e.g. polynomial time complexity).  
+<2> The performance of approximation algorithms is usually measured by both time complexity and approximation ratio.  
+<3> Approximation ratio/factor = [quality of approximation algorithm] / [quality of optimal solution] in the worst case.  
+<4> Quality is usually measured by the length of the route found.  
+<5> The goal is to make approximation ratio close to 1.
+
+**(1) Nearest Neighbor algorithm (also called Greedy algorithm)**  
+
+* Time Complexity: ```O(|V|^2)```; Approximation Ratio: ```Θ(log|V|)``` (can be the worst for special cases)  
+Explanation: Nearest Neighbor algorithm first picks an arbitrary vertex as current node. Until reaching the initial node, it repeatedly expands the cheapest edge and moves current node forward.  
+
+**(2) Christofides algorithm**  
+
+* Time Complexity: ```O(|V|^4)```; Approximation Ratio: ```At most 1.5 times than the optimal solution```  
+Explanation: 
+
 ***
 
 Credit to:  
 https://en.wikipedia.org/wiki/Travelling_salesman_problem  
+https://en.wikipedia.org/wiki/Christofides_algorithm  
+https://cse442-17f.github.io/Traveling-Salesman-Algorithms  
