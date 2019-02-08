@@ -5,6 +5,7 @@
 
 # Table of Contents
 * [Basic Search algorithms (BFS, DFS)](#BasicSearch)
+* [Topological Sorting](#TopoSort)
 * [Single Source Shortest Path (SSSP) algorithms](#SSSP)
 * [Minimum Spanning Tree (MST) algorithms](#MST)
 * [Eulerian Path, Cycle/Circuit, Graph](#Eulerian)
@@ -45,6 +46,11 @@ while ( q ≠ empty ) do
 }
 ```
 
+* **Thoughts**  
+(1) Breadth-first search is guaranteed to get optimal result, comparing to Depth-first search.  
+(2) Breadth-first search consumes more memory than Depth-first search, in that Depth-first search only remembers one branch at a time.  
+(3) Breadth-first search can be combined with Depth-first search to get Iterative Deepening Search to secure optimization as well as reduce memory usage.  
+
 ***
 
 ### 2. Depth-first search (DFS)
@@ -73,6 +79,11 @@ while ( s ≠ empty ) do
     }
 }
 ```
+
+* **Thoughts**  
+(1) Depth-first search is NOT guaranteed to get optimal result, because it can get stuck in loops (may set an extra list to keep track of visited nodes).  
+(2) Depth-first search consumes less memory than Breadth-first search, because it only remembers one branch at a time while Breadth-first search remembers all branches until reaching the result.  
+(3) Depth-first search can be combined with Breadth-first search to get Iterative Deepening Search to secure optimization as well as reduce memory usage.  
 
 ***
 Credit to:  
@@ -221,6 +232,23 @@ https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm
 https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm  
 https://stackoverflow.com/questions/21065855/the-big-o-on-the-dijkstra-fibonacci-heap-solution  
 https://brilliant.org/wiki/johnsons-algorithm
+
+***
+
+
+
+<a name="TopoSort"></a>
+## Topological Sorting
+
+***
+
+### 1. Kahn's algorithm
+
+***
+
+### 2. Depth-first search
+
+***
 
 
 
