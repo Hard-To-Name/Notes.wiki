@@ -184,7 +184,7 @@ function BellmanFord(list vertices, list edges, vertex source)
 <a name="Johnson"></a>
 ### 3. Johnson's algorithm
 
-* **Time Complexity: O(|V|^2 log|V| |V||E|)**  
+* **Time Complexity: O(|V|^2 log|V| + |V||E|)**  
 Explanation: Johnson's algorithm first executes Bellman-Ford algorithm. Then it updates the weights of all edges by [new weight of edge A->B] = [old weight of edge A->B] + dist[A] - dist[B]. After the update process, it executes Dijkstra's algorithm |V| times to find the shortest paths between every pair of vertices.  
 
 * **Restrictions**  
@@ -220,6 +220,7 @@ Credit to:
 https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm  
 https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm  
 https://stackoverflow.com/questions/21065855/the-big-o-on-the-dijkstra-fibonacci-heap-solution  
+https://brilliant.org/wiki/johnsons-algorithm
 
 
 
@@ -338,6 +339,8 @@ https://en.wikipedia.org/wiki/Prim%27s_algorithm
 
 ***
 
+
+
 <a name="Eulerian"></a>
 ## Eulerian Path, Cycle/Circuit, Graph
 
@@ -372,6 +375,8 @@ Credit to:
 https://en.wikipedia.org/wiki/Eulerian_path  
 
 ***
+
+
 
 <a name="TSP"></a>
 ## Travelling Salesperson Problem (TSP)
