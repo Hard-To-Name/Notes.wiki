@@ -130,7 +130,7 @@ function Dijkstra(Graph, source):
 * **Thoughts**  
 (1) Dijkstra's algorithm can be viewed as a special variant of Bellman-Ford algorithm. Because it assumes all edges have positive weights, once a node is extracted, its distance to the source node should not decrease anymore. Thus Dijkstra's algorithm can remove unnecessary relaxations from Bellman-Ford algorithm.  
 (2) Dijkstra's algorithm is similar to A* algorithm except that A* considers heuristics in order to restrict the expansion of nodes and to reach the goal earlier.  
-(3) Dijkstra's algorithm can be executed |V| times to find the shortest paths between every pair of nodes. When there are negative edges or cycles, Bellman-Ford Algorithm can be executed first to adjust all weights to be positive, which leads to Johnson's algorithm.  
+(3) Dijkstra's algorithm can be executed |V| times to find the shortest paths between every pair of nodes. When there are negative edges or cycles, Bellman-Ford Algorithm can be executed first to adjust all weights to be positive, which leads to [Johnson's algorithm](#Johnson).  
 (4) Dijkstra's algorithm can also be changed to find top K shortest paths by keeping a fixed size priority queue of shortest distances of each node. To further optimize the time complexity, see Eppstein's algorithm.  
 
 ***
@@ -178,6 +178,41 @@ function BellmanFord(list vertices, list edges, vertex source)
 * **Thoughts**  
 (1) The update process of Bellman-Ford algorithm is similar to the transition formula of Dynamic Programming. And Bellman-Ford algorithm itself is like 2-Dimensional Dynamic Programming in which dp[i][j] denotes the shortest length of path that includes i vertices and terminates at vertex j.  
 (2) There are several variants of Bellman-Ford algorithm to increase its speed, such as Shortest Path Faster Algorithm (SFPA). But all of them still have ```O(|V||E|)``` as their worst case complexity.  
+
+***
+
+<a name="Johnson"></a>
+### 3. Johnson's algorithm
+
+* **Time Complexity: O(|V|^2 log|V| |V||E|)**  
+Explanation: Johnson's algorithm first executes Bellman-Ford algorithm. Then it updates the weights of all edges by [new weight of edge A->B] = [old weight of edge A->B] + dist[A] - dist[B]. After the update process, it executes Dijkstra's algorithm |V| times to find the shortest paths between every pair of vertices.  
+
+* **Restrictions**  
+No Restrictions
+
+* **Pseudo-code (from brilliant.org)**
+```
+Johnson(G)
+
+    create G` where G`.V = G.V + {s},
+        G`.E = G.E + ((s, u) for u in G.V), and 
+        weight(s, u) = 0 for u in G.V
+
+    if Bellman-Ford(s) == False
+        return "The input graph has a negative weight cycle"
+    else:
+        for vertex v in G`.V:
+            h(v) = distance(s, v) computed by Bellman-Ford
+        for edge (u, v) in G`.E:
+            weight`(u, v) = weight(u, v) + h(u) - h(v)
+
+    D = new matrix of distances initialized to infinity
+    for vertex u in G.V:
+        run Dijkstra(G, weight`, u) to compute distance`(u, v) for all v in G.V
+        for each vertex v in G.V:
+            D_(u, v) = distance`(u, v) + h(v) - h(u)
+    return D
+```
 
 ***
 
