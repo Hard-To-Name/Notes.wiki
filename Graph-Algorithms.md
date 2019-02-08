@@ -343,9 +343,13 @@ Travelling Salesman Problem aims to find the shortest route that visits every no
 
 ### 1. Exact algorithms
 
-* **(1) Brute-force search**  
+**(1) Brute-force search**  
 
-* **(2) Held–Karp algorithm**
+* Time Complexity: ```O(N!)```  
+
+**(2) Held–Karp algorithm**  
+
+* Time Complexity: ```O(N^2 2^N)```
 
 ***
 
