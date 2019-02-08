@@ -3,3 +3,5 @@
 ## 2. Inverse Ackermann function
 
 ## 3. Binary Heap vs. Fibonacci Heap
+
+## 4. Hashing Algorithms
