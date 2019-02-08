@@ -337,8 +337,8 @@ https://en.wikipedia.org/wiki/Eulerian_path
 ## Travelling Salesperson Problem (TSP)
 
 * **Definition**  
-Travelling Salesman Problem aims to find the shortest route that visits every node in the graph.  
-Travelling Salesman Problem is the same as finding the shortest Hamiltonian cycle.  
+<1> Travelling Salesman Problem aims to find the shortest route that visits every node in the graph.  
+<2> Travelling Salesman Problem is the same as finding the shortest Hamiltonian cycle.  
 
 ***
 
