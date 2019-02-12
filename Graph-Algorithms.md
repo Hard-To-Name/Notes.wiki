@@ -422,10 +422,12 @@ https://en.wikipedia.org/wiki/Eulerian_path
 **(1) Brute-force search**  
 
 * Time Complexity: ```O(|V|!)```  
+Explanation: Brute-force search simply tries all permutations of vertices in order to get the shortest path.  
 
 **(2) Held–Karp algorithm**  
 
-* Time Complexity: ```O(|V|^2 2^|V|)```
+* Time Complexity: ```O(|V|^2 2^|V|)```  
+Explanation: Held-Karp algorithm implements Dynamic Programming thoughts. It keeps a set of length ```O(2^|V|)``` to store the shortest path of all combinations of vertices. Then it updates the shortest path of each combination in the order of increasing sizes (e.g. combination that contains 1 vertex, combination that contains 2 vertices, ...) by the formula path_length[set[v]] = min(path_length[set[v]], path_length[set[u]] + the_shortest_edge_from_u_to_v), which is executed ```O(|V|^2)``` times because there are ```O(|V|^2)``` sets which contains 1 element less than set[v] that can lead to set[v].  
 
 ***
 
