@@ -18,6 +18,25 @@
 <a name="Array"></a>
 ## Array
 
+* **Definition**  
+<1> Array -- a data structure in which the position of each element can be computed from its index tuple by a mathematical formula.  
+<2> First/Foundation Address -- The memory address of the first element of an array.  
+
+* **Features**  
+(1) Random access to elements are available.  
+(2) Store in continuous addresses on disk.  
+(3) Static arrays cannot change their sizes after their space are claimed on disk.  
+(4) Dynamic arrays can be implemented by allocating a new array and copying the contents of the old array to it.  
+
+* **Operations**  
+(1) Indexing  
+(2) Insertion/Deletion  
+
+***
+
+Credit to:  
+https://en.wikipedia.org/wiki/Array_data_structure  
+
 ***
 
 <a name="LinkedList"></a>
