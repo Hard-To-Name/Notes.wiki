@@ -8,6 +8,7 @@
 * [Linked List](#LinkedList)
 * [Stack](#Stack)
 * [Queue](#Queue)
+* [Union-Find (Disjoint-Set)](#UnionFind)
 * [Heap (Binary Heap, Fibonacci Heap)](#Heap)
 * [Binary Trees (Binary Search Tree, AVL Tree, Red-Black Tree)](#BinaryTree)
 * [Slicing Trees (Prefix Tree, Suffix Tree)](#SlicingTree)
@@ -51,6 +52,11 @@ https://en.wikipedia.org/wiki/Array_data_structure
 
 <a name="Queue"></a>
 ## Queue
+
+***
+
+<a name="UnionFind"></a>
+## Union-Find (Disjoint-Set)
 
 ***
 
