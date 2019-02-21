@@ -503,9 +503,9 @@ https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 Maximum Flow Problem is the problem of finding a feasible flow through a single-source, single-sink flow network that is maximum (imagine each edge is a pipe which has a fixed capability, with source node releasing water, and sink node receiving water; try to route as much flow as possible from source node to sink node)  
 
 * **Property**  
-(1) Capacity constraints: flow(u, v) <= capacity(u, v)  
-(2) Skew symmetry: flow(u, v) = -flow(v, u)  
-(3) Flow conservation: for every node u in flow network except source node s and sink node t, the total flow from it to its neighbors is 0  
+(1) Capacity constraints: ```flow(u, v) <= capacity(u, v)```  
+(2) Skew symmetry: ```flow(u, v) = -flow(v, u)```  
+(3) Flow conservation: for every node ```u``` in flow network except source node ```s``` and sink node ```t```, the total flow from it to all its neighbors is **0**  
 
 * **Theorem & Lemma**  
 ***Integral flow theorem:*** If each edge in a flow network has integral capacity, then there exists an integral maximal flow.  
@@ -523,10 +523,10 @@ Maximum Flow Problem is the problem of finding a feasible flow through a single-
 Minimum Flow Problem is the problem of finding the cheapest possible way to send a certain amount of flow from source node s to sink node t with each edge assigned a cost of sending flow (proportional to the amount).  
 
 * **Property**  
-(1) Capacity constraints: flow(u, v) <= capacity(u, v)  
-(2) Skew symmetry: flow(u, v) = -flow(v, u)  
-(3) Flow conservation: for every node u in flow network except source node s and sink node t, the total flow from it to its neighbors is 0  
-(4) Requirement: Amount of flow d need to be sent from source node s to sink node t  
+(1) Capacity constraints: ```flow(u, v) <= capacity(u, v)```  
+(2) Skew symmetry: ```flow(u, v) = -flow(v, u)```  
+(3) Flow conservation: for every node ```u``` in flow network except source node ```s``` and sink node ```t```, the total flow from it to its neighbors is **0**  
+(4) Requirement: Amount of flow ```d``` need to be sent from source node ```s``` to sink node ```t```  
 
 ***
 
