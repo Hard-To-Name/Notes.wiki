@@ -500,10 +500,16 @@ https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 ### 1. Maximum Flow Problem
 
 * **Definition**  
-Maximum Flow Problem is the problem of finding a feasible flow through a single-source, single-sink flow network that is maximum (imagine each edge is a pipe which has a fixed capability, with source node releasing water, and sink node receiving water; try to route as much flow as possible from source node to sink node)
+Maximum Flow Problem is the problem of finding a feasible flow through a single-source, single-sink flow network that is maximum (imagine each edge is a pipe which has a fixed capability, with source node releasing water, and sink node receiving water; try to route as much flow as possible from source node to sink node)  
+
+* **Property**  
+(1) Capacity constraints: flow(u, v) <= capacity(u, v)  
+(2) Skew symmetry: flow(u, v) = -flow(v, u)  
+(3) Flow conservation: for every node u in flow network except source node s and sink node t, \sum{w \in V} flow(u, w) = 0  
 
 * **Theorem & Lemma**  
 ***Integral flow theorem:*** If each edge in a flow network has integral capacity, then there exists an integral maximal flow.  
+***Max-flow min-cut theorem:*** In a flow network, the maximum amount of flow passing from the source to the sink is equal to the total weight of the edges in the minimum cut.  
 
 * **Algorithm**  
 
