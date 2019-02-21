@@ -505,7 +505,7 @@ Maximum Flow Problem is the problem of finding a feasible flow through a single-
 * **Property**  
 (1) Capacity constraints: flow(u, v) <= capacity(u, v)  
 (2) Skew symmetry: flow(u, v) = -flow(v, u)  
-(3) Flow conservation: for every node u in flow network except source node s and sink node t, \sum{w \in V} flow(u, w) = 0  
+(3) Flow conservation: for every node u in flow network except source node s and sink node t, $\sum{w \in V} flow(u, w) = 0$  
 
 * **Theorem & Lemma**  
 ***Integral flow theorem:*** If each edge in a flow network has integral capacity, then there exists an integral maximal flow.  
