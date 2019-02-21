@@ -528,6 +528,11 @@ Minimum Flow Problem is the problem of finding the cheapest possible way to send
 (3) Flow conservation: for every node ```u``` in flow network except source node ```s``` and sink node ```t```, the total flow from it to its neighbors is **0**  
 (4) Requirement: Amount of flow ```d``` need to be sent from source node ```s``` to sink node ```t```  
 
+* **Algorithm**  
+(1) (Minimum mean) Cycle canceling  
+(2) Successive shortest path and capacity scaling  
+(3) Network simplex algorithm  
+
 ***
 
 ### 3. Bipartite Maximum Matching Problem
