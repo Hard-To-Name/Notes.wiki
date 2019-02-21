@@ -10,7 +10,7 @@
 * [Minimum Spanning Tree (MST) algorithms](#MST)
 * [Eulerian Path, Cycle/Circuit, Graph](#Eulerian)
 * [Travelling Salesperson Problem (TSP)](#TSP)
-* [Widest Path Problem](#WidestPath)
+* [Widest Path Problem (Maximum Flow, Minimum Cut, Bipartite Maximum Matching, 2-SAT)](#WidestPath)
 
 ***
 
@@ -488,34 +488,33 @@ https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 ***
 
 <a name="WidestPath"></a>
-## Widest Path Problem
+## Widest Path Problem (Maximum Flow, Minimum Cut, Bipartite Maximum Matching, 2-SAT)
 
 * **Definition**  
 <1> Widest Path Problem is the problem of finding a path between two designated vertices in a weighted graph, maximizing the weight of the minimum-weight edge in the path.  
 <2> Widest Path Problem can be solved by finding Maximum Spanning Tree in undirected graphs but not directed graphs. Hence algorithms for directed graphs are discussed below.  
-<3> Widest Path Problem includes Maximum Flow Problem.  
+<3> Famous cases include [Baseball Elimination](http://www.cs.princeton.edu/courses/archive/spr03/cs226/assignments/baseball.html), [Stable Marriage](https://en.wikipedia.org/wiki/Stable_marriage_problem)  
 
 ***
 
-### 1. Schulze method
+### 1. Maximum Flow Problem
+
+* **Definition**
 
 ***
 
-### 2. Floyd–Warshall algorithm
+### 2. Minimum Cut Problem
 
 ***
 
-### 3. Dijkstra's algorithm
+### 3. Bipartite Maximum Matching Problem
 
 ***
 
-### 4. Ford–Fulkerson algorithm
-
-***
-
-### 5. Edmonds–Karp algorithm
+### 4. 2-SAT Problem
 
 ***
 
 Credit to:  
 https://en.wikipedia.org/wiki/Widest_path_problem  
+http://www.cs.princeton.edu/courses/archive/spr03/cs226/assignments/baseball.html  
