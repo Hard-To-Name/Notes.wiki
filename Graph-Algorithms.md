@@ -492,7 +492,7 @@ https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 
 * **Definition**  
 <1> Widest Path Problem is the problem of finding a path between two designated vertices in a weighted graph, maximizing the weight of the minimum-weight edge in the path.  
-<2> Widest Path Problem can be solved by finding Maximum Spanning Tree in undirected graphs but not directed graphs. Hence algorithms for directed graphs are discussed below.  
+<2> Widest Path Problem can be solved by finding Maximum Spanning Tree in undirected graphs but not directed graphs.   
 <3> Famous cases include [Baseball Elimination](http://www.cs.princeton.edu/courses/archive/spr03/cs226/assignments/baseball.html), [Stable Marriage](https://en.wikipedia.org/wiki/Stable_marriage_problem)  
 
 ***
@@ -500,6 +500,12 @@ https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 ### 1. Maximum Flow Problem
 
 * **Definition**
+<1> Maximum Flow Problem is the problem of finding a feasible flow through a single-source, single-sink flow network that is maximum (imagine each edge is a pipe which has a fixed capability, with source node releasing water, and sink node receiving water; try to route as much flow as possible from source node to sink node)
+
+* **Theorem & Lemma**  
+<1> **Integral flow theorem:** If each edge in a flow network has integral capacity, then there exists an integral maximal flow.  
+
+* **Algorithm**  
 
 ***
 
@@ -517,4 +523,5 @@ https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 
 Credit to:  
 https://en.wikipedia.org/wiki/Widest_path_problem  
+https://en.wikipedia.org/wiki/Maximum_flow_problem  
 http://www.cs.princeton.edu/courses/archive/spr03/cs226/assignments/baseball.html  
