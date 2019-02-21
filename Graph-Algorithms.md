@@ -505,17 +505,28 @@ Maximum Flow Problem is the problem of finding a feasible flow through a single-
 * **Property**  
 (1) Capacity constraints: flow(u, v) <= capacity(u, v)  
 (2) Skew symmetry: flow(u, v) = -flow(v, u)  
-(3) Flow conservation: for every node u in flow network except source node s and sink node t, $$\sum{w \in V} flow(u, w) = 0$$  
+(3) Flow conservation: for every node u in flow network except source node s and sink node t, the total flow from it to its neighbors is 0  
 
 * **Theorem & Lemma**  
 ***Integral flow theorem:*** If each edge in a flow network has integral capacity, then there exists an integral maximal flow.  
 ***Max-flow min-cut theorem:*** In a flow network, the maximum amount of flow passing from the source to the sink is equal to the total weight of the edges in the minimum cut.  
 
 * **Algorithm**  
+(1) Ford–Fulkerson algorithm (also called Augmenting Path algorithm)  
+(2) Edmonds–Karp algorithm  
 
 ***
 
 ### 2. Minimum Cut Problem
+
+* **Definition**  
+Minimum Flow Problem is the problem of finding the cheapest possible way to send a certain amount of flow from source node s to sink node t with each edge assigned a cost of sending flow (proportional to the amount).  
+
+* **Property**  
+(1) Capacity constraints: flow(u, v) <= capacity(u, v)  
+(2) Skew symmetry: flow(u, v) = -flow(v, u)  
+(3) Flow conservation: for every node u in flow network except source node s and sink node t, the total flow from it to its neighbors is 0  
+(4) Requirement: Amount of flow d need to be sent from source node s to sink node t  
 
 ***
 
@@ -530,4 +541,6 @@ Maximum Flow Problem is the problem of finding a feasible flow through a single-
 Credit to:  
 https://en.wikipedia.org/wiki/Widest_path_problem  
 https://en.wikipedia.org/wiki/Maximum_flow_problem  
+https://en.wikipedia.org/wiki/Minimum-cost_flow_problem  
 http://www.cs.princeton.edu/courses/archive/spr03/cs226/assignments/baseball.html  
+http://www.cs.princeton.edu/courses/archive/spr04/cos226/lectures/maxflow.4up.pdf  
