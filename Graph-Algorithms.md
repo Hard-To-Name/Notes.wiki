@@ -503,7 +503,7 @@ https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 Maximum Flow Problem is the problem of finding a feasible flow through a single-source, single-sink flow network that is maximum (imagine each edge is a pipe which has a fixed capability, with source node releasing water, and sink node receiving water; try to route as much flow as possible from source node to sink node)
 
 * **Theorem & Lemma**  
-**Integral flow theorem:** If each edge in a flow network has integral capacity, then there exists an integral maximal flow.  
+***Integral flow theorem:*** If each edge in a flow network has integral capacity, then there exists an integral maximal flow.  
 
 * **Algorithm**  
 
