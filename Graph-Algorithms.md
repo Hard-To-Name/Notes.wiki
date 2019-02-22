@@ -543,16 +543,16 @@ When change Depth-first Search to Breadth-first Search, Ford–Fulkerson algorit
 
 ### 2. Minimum Cut Problem
 
-* **Definition**  
+#### Definition
 Minimum Flow Problem is the problem of finding the cheapest possible way to send a certain amount of flow from source node s to sink node t with each edge assigned a cost of sending flow (proportional to the amount).  
 
-* **Property**  
+#### Property
 (1) Capacity constraints: ```flow(u, v) <= capacity(u, v)```  
 (2) Skew symmetry: ```flow(u, v) = -flow(v, u)```  
 (3) Flow conservation: for every node ```u``` in flow network except source node ```s``` and sink node ```t```, the total flow from it to its neighbors is **0**  
 (4) Requirement: Amount of flow ```d``` need to be sent from source node ```s``` to sink node ```t```  
 
-* **Algorithm**  
+#### Algorithm
 (1) (Minimum mean) Cycle canceling  
 (2) Successive shortest path and capacity scaling  
 (3) Network simplex algorithm  
@@ -571,5 +571,6 @@ Credit to:
 https://en.wikipedia.org/wiki/Widest_path_problem  
 https://en.wikipedia.org/wiki/Maximum_flow_problem  
 https://en.wikipedia.org/wiki/Minimum-cost_flow_problem  
+https://en.wikipedia.org/wiki/Stable_marriage_problem  
 http://www.cs.princeton.edu/courses/archive/spr03/cs226/assignments/baseball.html  
 http://www.cs.princeton.edu/courses/archive/spr04/cos226/lectures/maxflow.4up.pdf  
