@@ -53,6 +53,7 @@ while ( q ≠ empty ) do
 
 ***
 
+<a name="DFS"></a>
 ### 2. Depth-first search (DFS)
 
 * **Time Complexity: O(|V| + |E|)**  
@@ -301,7 +302,7 @@ Explanation: At beginning Kruskal's algorithm sorts all edges by weights from ch
 * **Restrictions**  
 No Restrictions  
 
-* **Pseudo-code**
+* **Pseudo-code (from Wikipedia)**
 ```
 KRUSKAL(G):
     A = ∅
@@ -513,6 +514,29 @@ Maximum Flow Problem is the problem of finding a feasible flow through a single-
 
 * **Algorithm**  
 (1) Ford–Fulkerson algorithm (also called Augmenting Path algorithm)  
+
+- Time Complexity: ```O(Ef)``` (where ```f``` is the maximum flow)  
+Explanation: Ford-Fulkerson algorithm implements [Depth-first Search](#DFS). While there is a path from s to t with the remaining capacity of all nodes along the path greater than 0, it updates the flow at each node by adding the minimum capacity along the path. In the worst case the flow at t increases 1 by each update (```O(f)```), which has the time complexity of ```O(E)```.  
+  
+- Pseudocode (from Wikipedia)  
+```
+Algorithm Ford-Fulkerson
+
+    Input: Given a Network F = (V, E) with flow capacity c, a source node s, and a sink node t
+    Output: Compute a flow f from s to t of maximum value
+
+    f(u, v) <- 0 for all edges (u, v)
+    While there is a path p from s to t in G, such that cost(u, v) > 0 for all edges
+        Find cost(p) = min{cost(u, v) : all (u, v) in p}
+        For each edge (u, v) in p
+            f(u, v) <- f(u, v) + cost(p)  // Send flow along the path
+            f(v, u) <- f(v, u) - cost(p)  // The flow might be returned later
+    return total flow at t
+```
+
+- Thoughts  
+When change Depth-first Search to Breadth-first Search, Ford–Fulkerson algorithm can be transformed to Edmonds-Karp algorithm, in which the searching order is defined.  
+
 (2) Edmonds–Karp algorithm  
 
 ***
