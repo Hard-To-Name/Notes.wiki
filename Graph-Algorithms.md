@@ -516,7 +516,7 @@ Maximum Flow Problem is the problem of finding a feasible flow through a single-
 #### Algorithm
 ##### (1) Ford–Fulkerson algorithm (also called Augmenting Path algorithm)
 
-* **Time Complexity: ```O(Ef)``` (where ```f``` is the maximum flow)**  
+* **Time Complexity: O(Ef) (where f is the maximum flow)**  
     Explanation: Ford-Fulkerson algorithm implements [Depth-first Search](#DFS). While there is a path from s to t with the remaining capacity of all nodes along the path greater than 0, it updates the flow at each node by adding the minimum capacity along the path. In the worst case the flow at t increases 1 by each update (```O(f)```), which has the time complexity of ```O(E)```.  
   
 * **Pseudocode (from Wikipedia)**  
