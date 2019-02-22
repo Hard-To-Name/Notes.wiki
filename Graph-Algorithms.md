@@ -498,10 +498,11 @@ https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 
 ***
 
+<a name="MaximumFlowProblem"></a>
 ### 1. Maximum Flow Problem
 
 #### Definition  
-Maximum Flow Problem is the problem of finding a feasible flow through a single-source, single-sink flow network that is maximum (imagine each edge is a pipe which has a fixed capability, with source node releasing water, and sink node receiving water; try to route as much flow as possible from source node to sink node)  
+Maximum Flow Problem is the problem of finding a feasible flow through a single-source, single-sink flow network that is maximum (imagine each edge is a pipe which has a fixed capability, with source node releasing water, and sink node receiving water; try to route as much flow as possible from source node to sink node).
 
 #### Property
 (1) Capacity constraints: ```flow(u, v) <= capacity(u, v)```  
@@ -544,7 +545,7 @@ When change Depth-first Search to Breadth-first Search, Ford–Fulkerson algorit
 ### 2. Minimum Cut Problem
 
 #### Definition
-Minimum Flow Problem is the problem of finding the cheapest possible way to send a certain amount of flow from source node s to sink node t with each edge assigned a cost of sending flow (proportional to the amount).  
+Minimum Flow Problem is the problem of finding the cheapest possible way to send a certain amount of flow from source node s to sink node t with each edge assigned a cost of sending flow (proportional to the amount).
 
 #### Property
 (1) Capacity constraints: ```flow(u, v) <= capacity(u, v)```  
@@ -561,6 +562,15 @@ Minimum Flow Problem is the problem of finding the cheapest possible way to send
 
 ### 3. Bipartite Maximum Matching Problem
 
+#### Definition
+Bipartite Maximum Matching Problem is the problem of maximizing the number of edges selected in a graph such that no two edges share the same node.  
+Bipartite Maximum Matching Problem is a special case of (Maximum Flow Problem)[#MaximumFlowProblem] in which the capacity of all edges is set to 1. The goal is to find a maximum matching that contains as many edges as possible.
+
+#### Property
+(1) The capacity of all edges is 1  
+(2) If there is a matching of k edges, there is a flow f of value k (vice versa)  
+(3) Create source node and sink node artificially that connect two partitions which contain all nodes  
+
 ***
 
 ### 4. 2-SAT Problem
@@ -574,3 +584,4 @@ https://en.wikipedia.org/wiki/Minimum-cost_flow_problem
 https://en.wikipedia.org/wiki/Stable_marriage_problem  
 http://www.cs.princeton.edu/courses/archive/spr03/cs226/assignments/baseball.html  
 http://www.cs.princeton.edu/courses/archive/spr04/cos226/lectures/maxflow.4up.pdf  
+https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/matching.pdf
