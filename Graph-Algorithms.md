@@ -564,7 +564,7 @@ Minimum Flow Problem is the problem of finding the cheapest possible way to send
 
 #### Definition
 Bipartite Maximum Matching Problem is the problem of maximizing the number of edges selected in a graph such that no two edges share the same node.  
-Bipartite Maximum Matching Problem is a special case of (Maximum Flow Problem)[#MaximumFlowProblem] in which the capacity of all edges is set to 1. The goal is to find a maximum matching that contains as many edges as possible.
+Bipartite Maximum Matching Problem is a special case of [Maximum Flow Problem](#MaximumFlowProblem) in which the capacity of all edges is set to 1. The goal is to find a maximum matching that contains as many edges as possible.
 
 #### Property
 (1) The capacity of all edges is 1  
