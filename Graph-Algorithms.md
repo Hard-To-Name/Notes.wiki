@@ -500,25 +500,25 @@ https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 
 ### 1. Maximum Flow Problem
 
-* **Definition**  
+#### Definition  
 Maximum Flow Problem is the problem of finding a feasible flow through a single-source, single-sink flow network that is maximum (imagine each edge is a pipe which has a fixed capability, with source node releasing water, and sink node receiving water; try to route as much flow as possible from source node to sink node)  
 
-* **Property**  
+#### Property
 (1) Capacity constraints: ```flow(u, v) <= capacity(u, v)```  
 (2) Skew symmetry: ```flow(u, v) = -flow(v, u)```  
 (3) Flow conservation: for every node ```u``` in flow network except source node ```s``` and sink node ```t```, the total flow from it to all its neighbors is **0**  
 
-* **Theorem & Lemma**  
+#### Theorem & Lemma
 ***Integral flow theorem:*** If each edge in a flow network has integral capacity, then there exists an integral maximal flow.  
 ***Max-flow min-cut theorem:*** In a flow network, the maximum amount of flow passing from the source to the sink is equal to the total weight of the edges in the minimum cut.  
 
-* **Algorithm**  
-(1) Ford–Fulkerson algorithm (also called Augmenting Path algorithm)  
+#### Algorithm
+##### (1) Ford–Fulkerson algorithm (also called Augmenting Path algorithm)
 
-- Time Complexity: ```O(Ef)``` (where ```f``` is the maximum flow)  
-Explanation: Ford-Fulkerson algorithm implements [Depth-first Search](#DFS). While there is a path from s to t with the remaining capacity of all nodes along the path greater than 0, it updates the flow at each node by adding the minimum capacity along the path. In the worst case the flow at t increases 1 by each update (```O(f)```), which has the time complexity of ```O(E)```.  
+* **Time Complexity: ```O(Ef)``` (where ```f``` is the maximum flow)**  
+    Explanation: Ford-Fulkerson algorithm implements [Depth-first Search](#DFS). While there is a path from s to t with the remaining capacity of all nodes along the path greater than 0, it updates the flow at each node by adding the minimum capacity along the path. In the worst case the flow at t increases 1 by each update (```O(f)```), which has the time complexity of ```O(E)```.  
   
-- Pseudocode (from Wikipedia)  
+* **Pseudocode (from Wikipedia)**  
 ```
 Algorithm Ford-Fulkerson
 
@@ -534,10 +534,10 @@ Algorithm Ford-Fulkerson
     return total flow at t
 ```
 
-- Thoughts  
+* **Thoughts**  
 When change Depth-first Search to Breadth-first Search, Ford–Fulkerson algorithm can be transformed to Edmonds-Karp algorithm, in which the searching order is defined.  
 
-(2) Edmonds–Karp algorithm  
+##### Edmonds–Karp algorithm  
 
 ***
 
