@@ -538,7 +538,7 @@ Algorithm Ford-Fulkerson
 * **Thoughts**  
 When change Depth-first Search to Breadth-first Search, Ford–Fulkerson algorithm can be transformed to Edmonds-Karp algorithm, in which the searching order is defined.  
 
-##### Edmonds–Karp algorithm  
+##### (2) Edmonds–Karp algorithm  
 
 ***
 
