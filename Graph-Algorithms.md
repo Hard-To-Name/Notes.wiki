@@ -575,7 +575,7 @@ Bipartite Maximum Matching Problem is a special case of [Maximum Flow Problem](#
 ##### (1) Gale-Shapley algorithm / Deferred Acceptance algorithm (for Stable Matching/Marriage)  
 
 * **Time Complexity: O(N^2)**  
-Explanation: Gale-Shapley algorithm continuously selects a free man and makes him send match requests to woman one by one in the order of his preference until his being accepted. From the perspective of a woman, she accepts a request only if she is currently free or she prefers the man who sends the request to her current match. For every pair of man and woman, there is at most one request sent between them, thus the time complexity is equal to the maximum number of edges (fully connected), which is ```O(N^2)```.
+Explanation: Gale-Shapley algorithm continuously selects a free man and makes him send match requests to woman one by one in the order of his preference until his being accepted. From the perspective of a woman, she accepts a request only if she is currently free or she prefers the man who sends the request to her current match. For every pair of man and woman, there is at most one request sent between them, thus the worst time complexity is equal to the maximum number of edges (fully connected), which is ```O(N^2)```.
 
 * **Pseudocode (from Wikipedia)**  
 ```
@@ -599,7 +599,7 @@ function stableMatching {
 (1) **2-SAT Problem** is Bipartite Maximum Matching Problem: Bipartite Maximum Matching Problem specifies edges (which pair of nodes can be connected); while 2-SAT Problem specifies constraints (which pair of nodes can NOT be connected)  
 (2) **Stable Matching Problem** (e.g. stable marriage) is a variant of Bipartite Maximum Matching Problem: Stable Matching Problem has edges with weights whose values are not restricted to 1, and was given all nodes can be matched.  
 (3) **Baseball Elimination Problem** is another variant of Bipartite Maximum Matching Problem: Baseball Elimination Problem focuses on saturating all edges from start node (note that it is different from matching all nodes), instead of merely maximizing the total flow.  
-(4) All of these problems can be reduced to **Maximum Flow Problem**.
+(4) All of these problems can be reduced to [Maximum Flow Problem](#MaximumFlowProblem).
 
 ***
 
