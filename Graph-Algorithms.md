@@ -502,7 +502,7 @@ https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 ### 1. Maximum Flow Problem
 
 #### Definition  
-Maximum Flow Problem is the problem of finding a feasible flow through a single-source, single-sink flow network that is maximum (imagine each edge is a pipe which has a fixed capability, with source node releasing water, and sink node receiving water; try to route as much flow as possible from source node to sink node).
+<1> Maximum Flow Problem is the problem of finding a feasible flow through a single-source, single-sink flow network that is maximum (imagine each edge is a pipe which has a fixed capability, with source node releasing water, and sink node receiving water; try to route as much flow as possible from source node to sink node).
 
 #### Property
 (1) Capacity constraints: ```flow(u, v) <= capacity(u, v)```  
@@ -545,7 +545,7 @@ When change Depth-first Search to Breadth-first Search, Ford–Fulkerson algorit
 ### 2. Minimum Cut Problem
 
 #### Definition
-Minimum Flow Problem is the problem of finding the cheapest possible way to send a certain amount of flow from source node s to sink node t with each edge assigned a cost of sending flow (proportional to the amount).
+<1> Minimum Flow Problem is the problem of finding the cheapest possible way to send a certain amount of flow from source node s to sink node t with each edge assigned a cost of sending flow (proportional to the amount).
 
 #### Property
 (1) Capacity constraints: ```flow(u, v) <= capacity(u, v)```  
@@ -563,13 +563,18 @@ Minimum Flow Problem is the problem of finding the cheapest possible way to send
 ### 3. Bipartite Maximum Matching Problem
 
 #### Definition
-Bipartite Maximum Matching Problem is the problem of maximizing the number of edges selected in a graph such that no two edges share the same node.  
-Bipartite Maximum Matching Problem is a special case of [Maximum Flow Problem](#MaximumFlowProblem) in which the capacity of all edges is set to 1. The goal is to find a maximum matching that contains as many edges as possible.
+<1> Bipartite Maximum Matching Problem is the problem of maximizing the number of edges selected in a graph such that no two edges share the same node.  
+<2> Bipartite Maximum Matching Problem is a special case of [Maximum Flow Problem](#MaximumFlowProblem) in which the capacity of all edges is set to 1. The goal is to find a maximum matching that contains as many edges as possible.  
+<3> **Vertex Cover**: set of vertices that touches all edges.  
+<4> **Minimum Vertex Cover**: the vertex cover with minimum number of vertices.  
+<5> **Independent Set**: set of vertices in which each vertex does not touch the rest of the vertices in the set.  
+<6> **Maximum Independent Set**: the independent set with maximum number of vertices.  
 
 #### Property
 (1) The capacity of all edges is 1  
 (2) If there is a matching of k edges, there is a flow f of value k (vice versa)  
 (3) Create source node and sink node artificially that connect two partitions which contain all nodes  
+(4) For every graph, Maximum Independent Set complements Minimum Vertex Cover.  
 
 #### Algorithm
 ##### (1) Gale-Shapley algorithm / Deferred Acceptance algorithm (for Stable Matching/Marriage)  
@@ -596,10 +601,11 @@ function stableMatching {
 ```
 
 #### Thoughts
-(1) **2-SAT Problem** is Bipartite Maximum Matching Problem: Bipartite Maximum Matching Problem specifies edges (which pair of nodes can be connected); while 2-SAT Problem specifies constraints (which pair of nodes can NOT be connected)  
+(1) **2-SAT Problem** is a restricted Bipartite Maximum Matching Problem: Bipartite Maximum Matching Problem specifies edges (which pair of nodes can be connected); while 2-SAT Problem specifies constraints (which pair of nodes can NOT be connected). Add 2-SAT Problem only allows matches between two sets (not inside).  
 (2) **Stable Matching Problem** (e.g. stable marriage) is a variant of Bipartite Maximum Matching Problem: Stable Matching Problem has edges with weights whose values are not restricted to 1, and was given all nodes can be matched.  
 (3) **Baseball Elimination Problem** is another variant of Bipartite Maximum Matching Problem: Baseball Elimination Problem focuses on saturating all edges from start node (note that it is different from matching all nodes), instead of merely maximizing the total flow.  
-(4) All of these problems can be reduced to [Maximum Flow Problem](#MaximumFlowProblem).
+(4) All of these problems can be reduced to [Maximum Flow Problem](#MaximumFlowProblem).  
+(5) The relationship between Maximum Independent Set and Minimum Vertex Cover is similar to the relationship between Maximum Flow and Minimum Cut.  
 
 ***
 
