@@ -571,9 +571,31 @@ Bipartite Maximum Matching Problem is a special case of [Maximum Flow Problem](#
 (2) If there is a matching of k edges, there is a flow f of value k (vice versa)  
 (3) Create source node and sink node artificially that connect two partitions which contain all nodes  
 
-***
+#### Algorithm
+(1) Stable Marriage Problem  
+* **Pseudocode (from Wikipedia)**  
+```
+function stableMatching {
+    Initialize all m ∈ M and w ∈ W to free
+    while ∃ free man m who still has a woman w to propose to {
+       w = first woman on m’s list to whom m has not yet proposed
+       if w is free
+         (m, w) become engaged
+       else some pair (m', w) already exists
+         if w prefers m to m'
+            m' becomes free
+           (m, w) become engaged 
+         else
+           (m', w) remain engaged
+    }
+}
+```
 
-### 4. 2-SAT Problem
+#### Thoughts
+(1) **2-SAT Problem** is Bipartite Maximum Matching Problem: Bipartite Maximum Matching Problem specifies edges (which pair of nodes can be connected); while 2-SAT Problem specifies constraints (which pair of nodes can NOT be connected)  
+(2) **Stable Matching Problem** (e.g. stable marriage) is a variant of Bipartite Maximum Matching Problem: Stable Matching Problem has edges with weights whose values are not restricted to 1, and was given all nodes can be matched.  
+(3) **Baseball Elimination Problem** is another variant of Bipartite Maximum Matching Problem: Baseball Elimination Problem focuses on saturating all edges from start node (note that it is different from matching all nodes), instead of merely maximizing the total flow.  
+(4) All of these problems can be reduced to **Maximum Flow Problem**.
 
 ***
 
@@ -584,4 +606,5 @@ https://en.wikipedia.org/wiki/Minimum-cost_flow_problem
 https://en.wikipedia.org/wiki/Stable_marriage_problem  
 http://www.cs.princeton.edu/courses/archive/spr03/cs226/assignments/baseball.html  
 http://www.cs.princeton.edu/courses/archive/spr04/cos226/lectures/maxflow.4up.pdf  
-https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/matching.pdf
+https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/matching.pdf  
+https://en.wikipedia.org/wiki/Stable_marriage_problem#Solution  
