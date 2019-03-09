@@ -10,7 +10,7 @@
 * [Minimum Spanning Tree (MST) algorithms](#MST)
 * [Eulerian Path, Cycle/Circuit, Graph](#Eulerian)
 * [Travelling Salesperson Problem (TSP)](#TSP)
-* [Widest Path Problem (Maximum Flow, Minimum Cut, Bipartite Maximum Matching, 2-SAT)](#WidestPath)
+* [Widest Path Problem (Maximum Flow, Minimum Cut, Bipartite Maximum Matching)](#WidestPath)
 
 ***
 
@@ -489,7 +489,7 @@ https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 ***
 
 <a name="WidestPath"></a>
-## Widest Path Problem (Maximum Flow, Minimum Cut, Bipartite Maximum Matching, 2-SAT)
+## Widest Path Problem (Maximum Flow, Minimum Cut, Bipartite Maximum Matching)
 
 * **Definition**  
 <1> Widest Path Problem is the problem of finding a path between two designated vertices in a weighted graph, maximizing the weight of the minimum-weight edge in the path.  
@@ -514,6 +514,7 @@ https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 ***Max-flow min-cut theorem:*** In a flow network, the maximum amount of flow passing from the source to the sink is equal to the total weight of the edges in the minimum cut.  
 
 #### Algorithm
+
 ##### (1) Ford–Fulkerson algorithm (also called Augmenting Path algorithm)
 
 * **Time Complexity: O(Ef) (where f is the maximum flow)**  
@@ -575,8 +576,12 @@ When change Depth-first Search to Breadth-first Search, Ford–Fulkerson algorit
 (2) If there is a matching of k edges, there is a flow f of value k (vice versa)  
 (3) Create source node and sink node artificially that connect two partitions which contain all nodes  
 (4) For every graph, Maximum Independent Set complements Minimum Vertex Cover.  
+    e.g.#(Vertices in maximum matching) = N - #(Vertices in minimum vertex cover)  
+(5) In bipartite graphs, #(Vertices in maximum matching) = #(Vertices in minimum vertex cover)  
+(6) #(Edges in maximum match) <= #(Vertices in minimum vertex cover) <= 2 * #(Edges in maximum match)  
 
 #### Algorithm
+
 ##### (1) Gale-Shapley algorithm / Deferred Acceptance algorithm (for Stable Matching/Marriage)  
 
 * **Time Complexity: O(N^2)**  
