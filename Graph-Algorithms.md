@@ -572,7 +572,11 @@ Bipartite Maximum Matching Problem is a special case of [Maximum Flow Problem](#
 (3) Create source node and sink node artificially that connect two partitions which contain all nodes  
 
 #### Algorithm
-(1) Stable Marriage Problem  
+##### (1) Gale-Shapley algorithm / Deferred Acceptance algorithm (for Stable Matching/Marriage)  
+
+* **Time Complexity: O(N^2)**  
+Explanation: Gale-Shapley algorithm continuously selects a free man and makes him send match requests to woman one by one in the order of his preference until his being accepted. From the perspective of a woman, she accepts a request only if she is currently free or she prefers the man who sends the request to her current match. For every pair of man and woman, there is at most one request sent between them, thus the time complexity is equal to the maximum number of edges (fully connected), which is ```O(N^2)```.
+
 * **Pseudocode (from Wikipedia)**  
 ```
 function stableMatching {
