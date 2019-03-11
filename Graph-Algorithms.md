@@ -12,6 +12,7 @@
 * [Travelling Salesperson Problem (TSP)](#TSP)
 * [Widest Path Problem (Maximum Flow, Minimum Cut, Bipartite Maximum Matching)](#WidestPath)
 * [Stream Order (River Networks, Register Allocation, Hierarchical System)](#StreamOrder)
+* [Social Networks (Sparsity, Small World Property, Power Laws)](#SocialNetworks)
 
 ***
 
@@ -656,3 +657,31 @@ https://en.wikipedia.org/wiki/Stable_marriage_problem#Solution
 
 Credit to:  
 https://en.wikipedia.org/wiki/Stream_order  
+
+***
+
+<a name="SocialNetworks"></a>
+## Social Networks (Sparsity, Small World Property, Power Laws)
+
+* **Definition**
+
+***
+
+### 1. Observation from Social Networks
+
+#### Experiment
+
+#### Property
+
+### 2. Generation of Artificial Networks
+
+#### Property
+
+#### Algorithm
+
+#### Application
+
+***
+
+Credit to:  
+https://en.wikipedia.org/wiki/Social_network  
