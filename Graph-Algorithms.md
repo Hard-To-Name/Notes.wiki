@@ -11,7 +11,7 @@
 * [Eulerian Path, Cycle/Circuit, Graph](#Eulerian)
 * [Travelling Salesperson Problem (TSP)](#TSP)
 * [Widest Path Problem (Maximum Flow, Minimum Cut, Bipartite Maximum Matching)](#WidestPath)
-* [Stream Order (River Networks, Register Allocation, Hierarchical System)](#Strahler)
+* [Stream Order (River Networks, Register Allocation, Hierarchical System)](#StreamOrder)
 
 ***
 
