@@ -11,6 +11,7 @@
 * [Eulerian Path, Cycle/Circuit, Graph](#Eulerian)
 * [Travelling Salesperson Problem (TSP)](#TSP)
 * [Widest Path Problem (Maximum Flow, Minimum Cut, Bipartite Maximum Matching)](#WidestPath)
+* [Strahler Number (River Networks, Register Allocation, Hierarchical System)](#Strahler)
 
 ***
 
@@ -623,3 +624,35 @@ http://www.cs.princeton.edu/courses/archive/spr03/cs226/assignments/baseball.htm
 http://www.cs.princeton.edu/courses/archive/spr04/cos226/lectures/maxflow.4up.pdf  
 https://www.cs.cmu.edu/~ckingsf/bioinfo-lectures/matching.pdf  
 https://en.wikipedia.org/wiki/Stable_marriage_problem#Solution  
+
+***
+
+<a name="StreamOrder"></a>
+## Stream Order (River Networks, Register Allocation, Hierarchical System)
+
+* **Definition**  
+
+***
+
+### 1. Application
+
+#### River Networks
+
+#### Register Allocation
+
+#### Hierarchical System
+
+***
+
+### 2. Division
+
+#### Classic stream order
+
+#### Strahler stream order
+
+#### Shreve stream order
+
+***
+
+Credit to:  
+https://en.wikipedia.org/wiki/Stream_order  
