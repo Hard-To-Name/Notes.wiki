@@ -12,7 +12,7 @@
 * [Travelling Salesperson Problem (TSP)](#TSP)
 * [Widest Path Problem (Maximum Flow, Minimum Cut, Bipartite Maximum Matching)](#WidestPath)
 * [Stream Order (River Networks, Register Allocation, Hierarchical System)](#StreamOrder)
-* [Graph Coloring, Clique Problem, Maximum Independent Set Problem (Perfect Graph, Chordal Graph)](#GraphColoring)
+* [Graph Coloring, Clique Problem, Maximum Independent Set Problem (Perfect Graph, Chordal Graph, Interval Graph)](#GraphColoring)
 * [Social Networks (Sparsity, Small World Property, Power Laws)](#SocialNetworks)
 
 ***
@@ -662,7 +662,7 @@ https://en.wikipedia.org/wiki/Stream_order
 ***
 
 <a name="GraphColoring"></a>
-## Graph Coloring, Clique Problem, Maximum Independent Set Problem (Perfect Graph, Chordal Graph)
+## Graph Coloring, Clique Problem, Maximum Independent Set Problem (Perfect Graph, Chordal Graph, Interval Graph)
 
 ***
 
@@ -671,7 +671,7 @@ https://en.wikipedia.org/wiki/Stream_order
 #### Graph Coloring
 
 * **Definition**  
-**Graph Coloring** is the computational problem of finding a way of coloring the vertices of a graph such that no two adjacent vertices are of the same color.
+***Graph Coloring*** is the computational problem of finding a way of coloring the vertices of a graph such that no two adjacent vertices are of the same color.
 
 #### Clique Problem
 
@@ -690,12 +690,32 @@ https://en.wikipedia.org/wiki/Stream_order
 #### Perfect Graph
 
 * **Definition**  
-***Perfect Graph*** is a graph in which the chromatic number of every induced subgraph equals the size of the largest clique of that subgraph.
+***Perfect Graph*** is a graph in which the chromatic number of every induced subgraph equals the size of the largest clique of that subgraph.  
+***Clique*** is a subset of vertices, all adjacent to each other, also called complete subgraph.  
+***Induced Path*** is a sequence of vertices in a graph such that  
+(1) each two adjacent vertices in the sequence are connected by an edge in the graph  
+(2) each two nonadjacent vertices in the sequence are NOT connected by any edge in the graph  
+***Induced Cycle*** is a cycle that is an induced subgraph, also called chordless cycles.
+  
+* **Property**  
+(1) Neither the perfect graph nor its complement contains an induced cycle of odd length 5 or more  
 
 #### Chordal Graph
 
 * **Definition**  
-***Chordal Graph*** is a graph in which all cycles of four or more vertices have a chord, which is an edge that is not part of the cycle but connects two vertices of the cycle.
+***Chordal Graph*** is a graph in which all cycles of four or more vertices have a chord.  
+***Chord*** is an edge that is not part of the cycle but connects two vertices of the cycle.  
+  
+* **Property**  
+(1) Chordal Graph is a subset of Perfect Graph  
+
+#### Interval Graph
+
+* **Definition**  
+***Interval Graph*** is the intersection graph of a family of intervals on the real line. It has one vertex for each interval in the family, and an edge between vertices whose intervals intersect.  
+  
+* **Property**  
+(1) Interval Graph is a subset of Chordal Graph  
 
 ### 3. Algorithm
 
@@ -707,6 +727,8 @@ https://en.wikipedia.org/wiki/Clique_problem
 https://en.wikipedia.org/wiki/Independent_set_(graph_theory)  
 https://en.wikipedia.org/wiki/Perfect_graph  
 https://en.wikipedia.org/wiki/Chordal_graph  
+https://en.wikipedia.org/wiki/Interval_graph  
+https://en.wikipedia.org/wiki/Induced_path  
 
 ***
 
