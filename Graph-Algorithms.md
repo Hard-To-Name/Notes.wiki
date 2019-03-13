@@ -676,26 +676,26 @@ https://en.wikipedia.org/wiki/Stream_order
 #### Clique Problem
 
 * **Definition**  
-**Clique Problem** is the computational problem of finding cliques (subsets of vertices, all adjacent to each other, also called complete subgraphs) in a graph.  
-**Maximal Clique Problem** aims to find cliques that cannot be enlarged.  
-**Maximum Clique Problem** aims to find a clique with the largest possible number of vertices.  
+***Clique Problem*** is the computational problem of finding cliques (subsets of vertices, all adjacent to each other, also called complete subgraphs) in a graph.  
+***Maximal Clique Problem*** aims to find cliques that cannot be enlarged.  
+***Maximum Clique Problem*** aims to find a clique with the largest possible number of vertices.  
 
 #### Maximum Independent Set Problem
 
 * **Definition**  
-**Maximum Independent Set Problem** is the computational problem of finding an independent set of largest possible size in a graph.
+***Maximum Independent Set Problem*** is the computational problem of finding an independent set of largest possible size in a graph.
 
 ### 2. Relevant Concepts
 
 #### Perfect Graph
 
 * **Definition**  
-**Perfect Graph** is a graph in which the chromatic number of every induced subgraph equals the size of the largest clique of that subgraph.
+***Perfect Graph*** is a graph in which the chromatic number of every induced subgraph equals the size of the largest clique of that subgraph.
 
 #### Chordal Graph
 
 * **Definition**  
-**chordal graph** is a graph in which all cycles of four or more vertices have a chord, which is an edge that is not part of the cycle but connects two vertices of the cycle.
+***Chordal Graph*** is a graph in which all cycles of four or more vertices have a chord, which is an edge that is not part of the cycle but connects two vertices of the cycle.
 
 ### 3. Algorithm
 
