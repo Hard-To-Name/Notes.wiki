@@ -12,6 +12,7 @@
 * [Travelling Salesperson Problem (TSP)](#TSP)
 * [Widest Path Problem (Maximum Flow, Minimum Cut, Bipartite Maximum Matching)](#WidestPath)
 * [Stream Order (River Networks, Register Allocation, Hierarchical System)](#StreamOrder)
+* [Graph Coloring, Clique Problem, Maximum Independent Set Problem (Perfect Graph, Chordal Graph)](#GraphColoring)
 * [Social Networks (Sparsity, Small World Property, Power Laws)](#SocialNetworks)
 
 ***
@@ -660,6 +661,52 @@ https://en.wikipedia.org/wiki/Stream_order
 
 ***
 
+<a name="GraphColoring"></a>
+## Graph Coloring, Clique Problem, Maximum Independent Set Problem (Perfect Graph, Chordal Graph)
+
+***
+
+### 1. Problem
+
+#### Graph Coloring
+
+* **Definition**
+**Graph Coloring** is the computational problem of finding a way of coloring the vertices of a graph such that no two adjacent vertices are of the same color.
+
+#### Clique Problem
+
+* **Definition**
+**Clique Problem** is the computational problem of finding cliques (subsets of vertices, all adjacent to each other, also called complete subgraphs) in a graph.  
+**Maximal Clique Problem** aims to find cliques that cannot be enlarged.  
+**Maximum Clique Problem** aims to find a clique with the largest possible number of vertices.  
+
+#### Maximum Independent Set Problem
+
+* **Definition**
+**Maximum Independent Set Problem** is the computational problem of finding an independent set of largest possible size in a graph.
+
+### 2. Relevant Concepts
+
+#### Perfect Graph
+
+* **Definition**
+
+
+#### Chordal Graph
+
+### 3. Algorithm
+
+***
+
+Credit to:  
+https://en.wikipedia.org/wiki/Graph_coloring  
+https://en.wikipedia.org/wiki/Clique_problem  
+https://en.wikipedia.org/wiki/Independent_set_(graph_theory)  
+https://en.wikipedia.org/wiki/Perfect_graph  
+https://en.wikipedia.org/wiki/Chordal_graph  
+
+***
+
 <a name="SocialNetworks"></a>
 ## Social Networks (Sparsity, Small World Property, Power Laws)
 
@@ -716,3 +763,5 @@ https://en.wikipedia.org/wiki/Small-world_network
 https://en.wikipedia.org/wiki/Scale-free_network  
 https://en.wikipedia.org/wiki/Power_law  
 https://en.wikipedia.org/wiki/Small-world_experiment  
+https://en.wikipedia.org/wiki/Triadic_closure  
+https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model  
