@@ -685,6 +685,8 @@ https://en.wikipedia.org/wiki/Stream_order
 * **Definition**  
 ***Maximum Independent Set Problem*** is the computational problem of finding an independent set of largest possible size in a graph.
 
+***
+
 ### 2. Relevant Concepts
 
 #### Perfect Graph
@@ -717,7 +719,26 @@ https://en.wikipedia.org/wiki/Stream_order
 * **Property**  
 (1) Interval Graph is a subset of Chordal Graph  
 
+***
+
 ### 3. Algorithm
+
+#### Bron–Kerbosch algorithm (for finding Maximal Cliques)
+
+* **Time Complexity: O(3^(n/3))**  
+Explanation: TBC  
+  
+* **Pseudocode (from Wikipedia)**
+```
+BronKerbosch2(R,P,X):
+    if P and X are both empty:
+        report R as a maximal clique
+    choose a pivot vertex u in P ⋃ X
+    for each vertex v in P \ N(u):
+        BronKerbosch2(R ⋃ {v}, P ⋂ N(v), X ⋂ N(v))
+        P := P \ {v}
+        X := X ⋃ {v}
+```
 
 ***
 
@@ -729,6 +750,7 @@ https://en.wikipedia.org/wiki/Perfect_graph
 https://en.wikipedia.org/wiki/Chordal_graph  
 https://en.wikipedia.org/wiki/Interval_graph  
 https://en.wikipedia.org/wiki/Induced_path  
+https://en.wikipedia.org/wiki/Bron%E2%80%93Kerbosch_algorithm
 
 ***
 
