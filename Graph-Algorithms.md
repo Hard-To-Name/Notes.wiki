@@ -679,7 +679,7 @@ https://en.wikipedia.org/wiki/Stream_order
 ##### Small World Network
 A graph in which  
 (1) most nodes are not neighbors of one another  
-(2) the neighbors of any given node are likely to be neighbors of each other  
+(2) the neighbors of any given node are likely to be neighbors of each other (["Triadic Closure"](https://en.wikipedia.org/wiki/Triadic_closure))  
 (3) most nodes can be reached from every other node by a small number of steps  
 
 ##### Scale-Free Network  
@@ -692,11 +692,21 @@ A graph whose **degree distribution** follows a **power law**, at least asymptot
 
 ### 2. Generation of Artificial Networks
 
-#### Property
-
 #### Algorithm
 
+##### Random Graphs
+
+##### Exponential Random Graphs
+
+##### Random Graphs with Fixed Degree Distribution
+
+##### Preferential Attachment (["Barabási–Albert Model"](https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model))
+
 #### Application
+
+##### PageRanking
+
+##### Computer Networks
 
 ***
 
