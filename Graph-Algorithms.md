@@ -671,7 +671,24 @@ https://en.wikipedia.org/wiki/Stream_order
 
 #### Experiment
 
+##### Small-World Experiment by Stanley Milgram in 1960s
+[Basic Procedure](https://en.wikipedia.org/wiki/Small-world_experiment#Basic_procedure)
+
 #### Property
+
+##### Small World Network
+A graph in which  
+(1) most nodes are not neighbors of one another  
+(2) the neighbors of any given node are likely to be neighbors of each other  
+(3) most nodes can be reached from every other node by a small number of steps  
+
+##### Scale-Free Network  
+A graph whose **degree distribution** follows a **power law**, at least asymptotically (e.g. most people has only a few connections; whereas a few people has the most connections)  
+(1) Degree (of a vertex): the number of edges connected to the vertex  
+(2) Degree Distribution: the distribution of degrees of all vertices in the graph  
+(3) Power Law: A functional relationship between two quantities, where a relative change in one quantity results in a proportional relative change in the other quantity, independent of the initial size of those quantities (e.g. given a relation ```f(x) = ax^(-k)```, scaling by a constant c simply multiplies the original power-law relation by the constant c^(-k)  
+  
+**[number of vertices of degree d] ≈ [total number of vertices] / (d^c)** for some constant c
 
 ### 2. Generation of Artificial Networks
 
@@ -685,3 +702,7 @@ https://en.wikipedia.org/wiki/Stream_order
 
 Credit to:  
 https://en.wikipedia.org/wiki/Social_network  
+https://en.wikipedia.org/wiki/Small-world_network  
+https://en.wikipedia.org/wiki/Scale-free_network  
+https://en.wikipedia.org/wiki/Power_law  
+https://en.wikipedia.org/wiki/Small-world_experiment  
