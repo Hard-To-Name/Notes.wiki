@@ -784,6 +784,8 @@ A graph whose **degree distribution** follows a **power law**, at least asymptot
   
 **[number of vertices of degree d] ≈ [total number of vertices] / (d^c)** for some constant c
 
+***
+
 ### 2. Generation of Artificial Networks
 
 #### Relevant Concepts
