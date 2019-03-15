@@ -811,11 +811,11 @@ A graph whose **degree distribution** follows a **power law**, at least asymptot
 
 #### (4) Preferential Attachment (["Barabási–Albert Model"](https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model))
 
-#### Application
+#### **Application**
 
-##### PageRanking
+#### (1) PageRanking
 
-##### Computer Networks
+#### (2) Computer Networks
 
 ***
 
