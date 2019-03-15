@@ -786,15 +786,28 @@ A graph whose **degree distribution** follows a **power law**, at least asymptot
 
 ### 2. Generation of Artificial Networks
 
+#### Relevant Concepts
+
+##### (1) K-Degenerate Graph (also called K-Inductive Graph)
+***K-Degenerate Graph*** is an undirected graph in which every subgraph has a vertex of degree at most K.  
+
+##### (2) K Cores and Degeneracy
+***K Cores*** are the connected components that are left after all vertices of degree less than k have been removed.  
+***Degeneracy*** is the smallest value of K for which it is K-degenerate.  
+
+##### (3) Degeneracy Ordering vs. Elimination Ordering
+***Degeneracy Ordering*** is the ordering obtained by repeatedly deleting a vertex of minimum degree.  
+***Elimination Ordering*** is the ordering in which every vertex and its later neighbors form a clique.  
+
 #### Algorithm
 
-##### Random Graphs
+##### (1) Random Graphs
 
-##### Exponential Random Graphs
+##### (2) Exponential Random Graphs
 
-##### Random Graphs with Fixed Degree Distribution
+##### (3) Random Graphs with Fixed Degree Distribution
 
-##### Preferential Attachment (["Barabási–Albert Model"](https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model))
+##### (4) Preferential Attachment (["Barabási–Albert Model"](https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model))
 
 #### Application
 
@@ -812,3 +825,4 @@ https://en.wikipedia.org/wiki/Power_law
 https://en.wikipedia.org/wiki/Small-world_experiment  
 https://en.wikipedia.org/wiki/Triadic_closure  
 https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model  
+https://en.wikipedia.org/wiki/Degeneracy_(graph_theory)  
