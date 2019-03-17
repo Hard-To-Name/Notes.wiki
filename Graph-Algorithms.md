@@ -746,7 +746,7 @@ According to the fourth property of Turán graph, there are at most ```3^a2^b```
 BronKerbosch(R,P,X):
     if P and X are both empty:
         return R as a maximal clique
-    for each vertex v in P:
+    for each vertex v in P ⋃ X:
         BronKerbosch(R ⋃ {v}, P ⋂ neighbors(v), X ⋂ neighbors(v))
         remove v from P
         add v to X
