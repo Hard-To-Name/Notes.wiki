@@ -723,10 +723,12 @@ https://en.wikipedia.org/wiki/Stream_order
 #### Turán Graph (also called Moon–Moser Graph)
 
 * **Definition**  
-***Turán Graph*** is a complete multipartite graph formed by partitioning a set of n vertices into r subsets, with sizes as equal as possible, and connecting two vertices by an edge if and only if they belong to different subsets.  
+***Turán Graph*** is a complete multipartite graph formed by partitioning a set of ```n``` vertices into ```r``` subsets, with sizes as equal as possible, and connecting two vertices by an edge if and only if they belong to different subsets.  
   
 * **Property**  
-(1) Turán Graph 
+(1) Turán Graph has the maximum possible number of edges among all ```(r + 1)```-clique-free graphs with ```n``` vertices.  
+(2) Turán graph is also the only ```(r + 1)```-clique-free graph of order ```n``` in which every subset of αn vertices spans at least ```[(r-1)/2r] * (2α - 1)n^2``` edges.  
+(3) The Erdős–Stone theorem extends Turán's theorem by bounding the number of edges in a graph that does not have a fixed Turán graph as a subgraph.  
 
 ***
 
