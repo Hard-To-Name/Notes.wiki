@@ -894,4 +894,4 @@ Dual Graph is drawn from its original graph. Suppose the original graph is plana
 Suppose a planar graph has ```n``` vertices, ```m``` edges, and ```f``` faces:  
 (1) ```n - m + f = 2```  
 (2) in a simple graph (with neither loops nor parallel edges), ```[Number of edge-face adjacencies] = 2m ≥ 3f```, thus ```m ≤ 3n - 6```  
-(3) in a bipartite simple planar graph, [Number of edge-face adjacencies] = 2m ≥ 4f```
+(3) in a bipartite simple planar graph, ```[Number of edge-face adjacencies] = 2m ≥ 4f```
