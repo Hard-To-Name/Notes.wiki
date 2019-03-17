@@ -815,8 +815,14 @@ A graph whose **degree distribution** follows a **power law**, at least asymptot
 ***Degeneracy*** is the smallest value of K for which it is K-degenerate.  
 
 #### (3) Degeneracy Ordering vs. Elimination Ordering
-***Degeneracy Ordering*** is the ordering obtained by repeatedly deleting a vertex of minimum degree.  
+***Degeneracy Ordering*** is the ordering obtained by repeatedly deleting a vertex v of minimum degree.  
+
+* Degeneracy Ordering is found by repeatedly removing vertex with the minimum degree.  
+* If we color the graph using the greedy algorithm in reverse degeneracy ordering, then ```Number of colors needed ≤ Maximum degree + 1```.  
+
 ***Elimination Ordering*** is the ordering in which every vertex and its later neighbors form a clique.  
+
+* Elimination Ordering is found by repeatedly removing simplicial vertex v. (```Simplicial```: all neighbors of v form a clique)  
 
 #### **Algorithm**
 
