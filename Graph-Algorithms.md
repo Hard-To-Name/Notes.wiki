@@ -729,6 +729,7 @@ https://en.wikipedia.org/wiki/Stream_order
 (1) Turán Graph has the maximum possible number of edges among all ```(r + 1)```-clique-free graphs with ```n``` vertices.  
 (2) Turán graph is also the only ```(r + 1)```-clique-free graph of order ```n``` in which every subset of αn vertices spans at least ```[(r-1)/2r] * (2α - 1)n^2``` edges.  
 (3) The Erdős–Stone theorem extends Turán's theorem by bounding the number of edges in a graph that does not have a fixed Turán graph as a subgraph.  
+(4) The Turán graph ```T(n, ceiling(n/3))``` has ```3^a2^b``` maximal cliques, where ```3a + 2b = n``` and ```b ≤ 2``` (each maximal clique is formed by choosing one vertex from each partition subset), which is the largest number of maximal cliques possible among all ```n```-vertex graphs.  
 
 ***
 
@@ -737,19 +738,23 @@ https://en.wikipedia.org/wiki/Stream_order
 #### Bron–Kerbosch algorithm (for finding Maximal Cliques)
 
 * **Time Complexity: O(3^(n/3))**  
-Explanation: TBC  
+Explanation: ```R``` maintains founded vertices of the current clique so far (initially empty); ```P``` maintains unvisited vertices that could possibly be added to make R bigger (initially all vertices); ```X``` maintains visited vertices that could not be added to R, so no need to visit them again (initially empty).  
+According to the fourth property of Turán graph, there are at most ```3^a2^b``` maximal cliques. Therefore the maximum number of outputs is equal to the worst time complexity ```O(3^(n/3))```, given ```3a``` is infinitely close to ```n``` when ```n``` is close to infinity.
   
 * **Pseudocode (from Wikipedia)**
 ```
-BronKerbosch2(R,P,X):
+BronKerbosch(R,P,X):
     if P and X are both empty:
-        report R as a maximal clique
-    choose a pivot vertex u in P ⋃ X
-    for each vertex v in P \ N(u):
-        BronKerbosch2(R ⋃ {v}, P ⋂ N(v), X ⋂ N(v))
-        P := P \ {v}
-        X := X ⋃ {v}
+        return R as a maximal clique
+    for each vertex v in P:
+        BronKerbosch(R ⋃ {v}, P ⋂ neighbors(v), X ⋂ neighbors(v))
+        remove v from P
+        add v to X
 ```
+  
+* **Variants**  
+(1) [With pivoting](https://en.wikipedia.org/wiki/Bron%E2%80%93Kerbosch_algorithm#With_pivoting)  
+(2) [With vertex ordering](https://en.wikipedia.org/wiki/Bron%E2%80%93Kerbosch_algorithm#With_vertex_ordering)  
 
 ***
 
