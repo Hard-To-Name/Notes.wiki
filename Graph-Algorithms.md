@@ -14,6 +14,7 @@
 * [Stream Order (River Networks, Register Allocation, Hierarchical System)](#StreamOrder)
 * [Graph Coloring, Clique Problem, Maximum Independent Set Problem (Perfect Graph, Chordal Graph, Interval Graph)](#GraphColoring)
 * [Social Networks (Sparsity, Small World Property, Power Laws)](#SocialNetworks)
+* [Planar Graph (Duality, Bipartiteness, Planarity Testing)](#Planar)
 
 ***
 
@@ -703,7 +704,7 @@ https://en.wikipedia.org/wiki/Stream_order
 * **Property**  
 (1) Neither the perfect graph nor its complement contains an induced cycle of odd length 5 or more  
 
-#### Chordal Graph
+#### Chordal Graph (also called Rigid Circuit Graph or Triangulated Graph)
 
 * **Definition**  
 ***Chordal Graph*** is a graph in which all cycles of four or more vertices have a chord.  
@@ -720,6 +721,7 @@ https://en.wikipedia.org/wiki/Stream_order
 * **Property**  
 (1) Interval Graph is a subset of Chordal Graph  
 
+<a name="Turan"></a>
 #### Turán Graph (also called Moon–Moser Graph)
 
 * **Definition**  
@@ -823,7 +825,7 @@ A graph whose **degree distribution** follows a **power law**, at least asymptot
 ***Elimination Ordering*** is the ordering in which every vertex and its later neighbors form a clique.  
 
 * Elimination Ordering is found by repeatedly removing simplicial vertex v. (```Simplicial```: all neighbors of v form a clique)  
-
+  
 #### **Algorithm**
 
 #### (1) Random Graphs
@@ -833,7 +835,7 @@ A graph whose **degree distribution** follows a **power law**, at least asymptot
 #### (3) Random Graphs with Fixed Degree Distribution
 
 #### (4) Preferential Attachment (["Barabási–Albert Model"](https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model))
-
+  
 #### **Application**
 
 #### (1) PageRanking
@@ -851,3 +853,34 @@ https://en.wikipedia.org/wiki/Small-world_experiment
 https://en.wikipedia.org/wiki/Triadic_closure  
 https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model  
 https://en.wikipedia.org/wiki/Degeneracy_(graph_theory)  
+
+***
+
+<a name="Planar"></a>
+## Planar Graph (Duality, Bipartiteness, Planarity Testing)
+
+* **Definition**
+<1> Planar Graph is a graph that can be embedded in the plane (i.e. it can be drawn in such a way that no edges cross each other).  
+<2> Most road maps with planarity can find the shortest path in linear time.  
+<3> planarity of grid graphs can be used for maze generation and invasion percolation.  
+<4> Every planar graph needs no more than 4 colors to color (Four-Color theorem).  
+
+***
+
+### 1. Relevant Concepts
+
+#### **Several Cases of [Turán Graph](#Turan)**
+  
+#### (1) [Butterfly Graph](https://en.wikipedia.org/wiki/Butterfly_graph) -- Planar
+#### (2) Complete Graph (fully connected graph) K_{4} -- Planar
+#### (3) Complete Graph (fully connected graph) K_{5} -- Non-planar
+#### (4) Utility Graph (complete bipartite graph) K_{3,3} -- Non-planar
+
+***
+  
+### 2. Property
+
+#### Every planar graph with n vertices has:
+(1) at most ```3n - 6``` edges  
+(2) at least one vertex that has no more than 5 edges  
+(3) degeneracy no more than 5
