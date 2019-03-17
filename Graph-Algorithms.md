@@ -693,6 +693,7 @@ https://en.wikipedia.org/wiki/Stream_order
 
 * **Definition**  
 ***Perfect Graph*** is a graph in which the chromatic number of every induced subgraph equals the size of the largest clique of that subgraph.  
+***Chromatic Number*** is the smallest number of colors needed to color the vertices of so that no two adjacent vertices share the same color.  
 ***Clique*** is a subset of vertices, all adjacent to each other, also called complete subgraph.  
 ***Induced Path*** is a sequence of vertices in a graph such that  
 (1) each two adjacent vertices in the sequence are connected by an edge in the graph  
@@ -718,6 +719,14 @@ https://en.wikipedia.org/wiki/Stream_order
   
 * **Property**  
 (1) Interval Graph is a subset of Chordal Graph  
+
+#### Turán Graph (also called Moon–Moser Graph)
+
+* **Definition**  
+***Turán Graph*** is a complete multipartite graph formed by partitioning a set of n vertices into r subsets, with sizes as equal as possible, and connecting two vertices by an edge if and only if they belong to different subsets.  
+  
+* **Property**  
+(1) Turán Graph 
 
 ***
 
@@ -750,7 +759,8 @@ https://en.wikipedia.org/wiki/Perfect_graph
 https://en.wikipedia.org/wiki/Chordal_graph  
 https://en.wikipedia.org/wiki/Interval_graph  
 https://en.wikipedia.org/wiki/Induced_path  
-https://en.wikipedia.org/wiki/Bron%E2%80%93Kerbosch_algorithm
+https://en.wikipedia.org/wiki/Bron%E2%80%93Kerbosch_algorithm  
+https://en.wikipedia.org/wiki/Turán_graph  
 
 ***
 
