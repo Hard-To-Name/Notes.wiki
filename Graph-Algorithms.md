@@ -828,13 +828,10 @@ A graph whose **degree distribution** follows a **power law**, at least asymptot
   
 #### **Algorithm**
 
-#### (1) Random Graphs
-
-#### (2) Exponential Random Graphs
-
-#### (3) Random Graphs with Fixed Degree Distribution
-
-#### (4) Preferential Attachment (["Barabási–Albert Model"](https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model))
+(1) Random Graphs  
+(2) Exponential Random Graphs  
+(3) Random Graphs with Fixed Degree Distribution  
+(4) Preferential Attachment (["Barabási–Albert Model"](https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model))  
   
 #### **Application**
 
@@ -859,7 +856,7 @@ https://en.wikipedia.org/wiki/Degeneracy_(graph_theory)
 <a name="Planar"></a>
 ## Planar Graph (Duality, Bipartiteness, Planarity Testing)
 
-* **Definition**
+* **Definition**  
 <1> Planar Graph is a graph that can be embedded in the plane (i.e. it can be drawn in such a way that no edges cross each other).  
 <2> Most road maps with planarity can find the shortest path in linear time.  
 <3> planarity of grid graphs can be used for maze generation and invasion percolation.  
@@ -871,10 +868,16 @@ https://en.wikipedia.org/wiki/Degeneracy_(graph_theory)
 
 #### **Several Cases of [Turán Graph](#Turan)**
   
-#### (1) [Butterfly Graph](https://en.wikipedia.org/wiki/Butterfly_graph) -- Planar
-#### (2) Complete Graph (fully connected graph) K_{4} -- Planar
-#### (3) Complete Graph (fully connected graph) K_{5} -- Non-planar
-#### (4) Utility Graph (complete bipartite graph) K_{3,3} -- Non-planar
+(1) [Butterfly Graph](https://en.wikipedia.org/wiki/Butterfly_graph) -- Planar  
+(2) Complete Graph (fully connected graph) K_{4} -- Planar  
+(3) Complete Graph (fully connected graph) K_{5} -- Non-planar  
+(4) Utility Graph (complete bipartite graph) K_{3,3} -- Non-planar  
+  
+#### **Dual Graph**
+Dual Graph is drawn from its original graph. Suppose the original graph is planar.  
+(1) Vertices in Dual Graph are the faces of the original graph  
+(2) Edges in Dual Graph are between pairs of faces that touch each other  
+(3) Dual Graph may have parallel edges and self-loops  
 
 ***
   
@@ -883,4 +886,12 @@ https://en.wikipedia.org/wiki/Degeneracy_(graph_theory)
 #### Every planar graph with n vertices has:
 (1) at most ```3n - 6``` edges  
 (2) at least one vertex that has no more than 5 edges  
-(3) degeneracy no more than 5
+(3) degeneracy no more than 5  
+
+#### Every bipartite planar graph has at most ```2n - 4``` edges
+
+#### Euler's formula
+Suppose a planar graph has ```n``` vertices, ```m``` edges, and ```f``` faces:  
+(1) ```n - m + f = 2```  
+(2) in a simple graph (with neither loops nor parallel edges), ```[Number of edge-face adjacencies] = 2m ≥ 3f```, thus ```m ≤ 3n - 6```  
+(3) in a bipartite simple planar graph, [Number of edge-face adjacencies] = 2m ≥ 4f```
