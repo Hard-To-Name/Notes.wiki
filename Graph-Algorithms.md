@@ -908,8 +908,11 @@ Any simple planar graph can be drawn without crossings so that its edges are str
 (2) If there is a vertex of degree 1 or there is 1 edge whose removal will disconnect the graph in the Planar Graph, then there is a self loop in the same area in the Dual Graph.  
 (3) If the Planar Graph is Eularian, then the Dual Graph is a bipartite graph.  
 (4) If a subgraph in the Planar Graph is acyclic, then the uncrossed edges in the Dual Graph form a connected spanning subgraph.  
+(5) Spanning tree in the Planar Graph complements spanning tree in the Dual Graph: ```(n - 1) + (f - 1) = m``` (corresponds to Euler's Formula).  
 
 ***
 
 Credit to:  
+https://en.wikipedia.org/wiki/Planar_graph  
+https://en.wikipedia.org/wiki/Dual_graph  
 https://en.wikipedia.org/wiki/F%C3%A1ry%27s_theorem  
