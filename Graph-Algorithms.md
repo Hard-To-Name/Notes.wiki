@@ -385,7 +385,42 @@ https://en.wikipedia.org/wiki/Prim%27s_algorithm
 
 ***
 
-### 1. Fleury's algorithm
+### 1. Problem
+
+#### Euler Tour
+
+* **Definition**  
+Find a cycle that uses each edge exactly once.  
+
+* **Problem Type**: Polynomial, Easy  
+
+
+#### Chinese Postman Tour
+
+* **Definition**  
+Find the shortest cycle that visits every edge of an (connected) undirected graph.  
+
+* **Problem Type**: Polynomial, More Complicated  
+
+#### Hamiltonian Cycle
+
+* **Definition**  
+Find a cycle in an undirected or directed graph that visits each vertex exactly once.  
+
+* **Problem Type**: NP Complete  
+
+#### Traveling Salesperson Tour
+
+* **Definition**  
+Find the shortest cycle in an undirected or directed graph that visits each vertex exactly once.  
+
+* **Problem Type**: NP Complete  
+
+***
+
+### 2. Algorithm
+
+#### Fleury's algorithm
 
 * **Time Complexity: O(|E|^2)**  
 Explanation: Fleury's algorithm first picks an arbitrary vertex as current node (vertices of odd degree are of prior choice). Until every edge is selected, it repeatedly selects an edge that will not disconnect the graph, then moves current node forward. Determining if the removal of edge disconnects the graph normally takes ```O(|E|)```.  
@@ -395,7 +430,7 @@ No restriction but significantly slower than Hierholzer's algorithm.
 
 ***
 
-### 2. Hierholzer's algorithm
+#### Hierholzer's algorithm
 
 * **Time Complexity: O(|E|)**  
 Explanation: Hierholzer's algorithm first picks an arbitrary vertex as current node. Until an Euler Cycle is formed (e.g. every edge is visited), it repeatedly expands an unvisited edge and moves current node forward.  
@@ -408,6 +443,7 @@ Explanation: Hierholzer's algorithm first picks an arbitrary vertex as current n
 
 Credit to:  
 https://en.wikipedia.org/wiki/Eulerian_path  
+https://en.wikipedia.org/wiki/Hamiltonian_path  
 
 ***
 
@@ -417,8 +453,8 @@ https://en.wikipedia.org/wiki/Eulerian_path
 ## Travelling Salesperson Problem (TSP)
 
 * **Definition**  
-<1> Travelling Salesman Problem aims to find the shortest route that visits every node in the graph.  
-<2> Travelling Salesman Problem is the same as finding the shortest Hamiltonian cycle.  
+<1> Travelling Salesperson Problem aims to find the shortest route that visits every node in the graph.  
+<2> Travelling Salesperson Problem is the same as finding the shortest Hamiltonian cycle.  
 
 ***
 
