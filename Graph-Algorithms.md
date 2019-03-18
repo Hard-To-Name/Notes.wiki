@@ -392,7 +392,8 @@ https://en.wikipedia.org/wiki/Prim%27s_algorithm
 * **Definition**  
 Find a cycle that uses each edge exactly once.  
 
-* **Problem Type**: Polynomial, Easy  
+* **Problem Type**  
+Polynomial, Easy  
 
 
 #### Chinese Postman Tour
@@ -400,21 +401,24 @@ Find a cycle that uses each edge exactly once.
 * **Definition**  
 Find the shortest cycle that visits every edge of an (connected) undirected graph.  
 
-* **Problem Type**: Polynomial, More Complicated  
+* **Problem Type**  
+Polynomial, More Complicated  
 
 #### Hamiltonian Cycle
 
 * **Definition**  
 Find a cycle in an undirected or directed graph that visits each vertex exactly once.  
 
-* **Problem Type**: NP Complete  
+* **Problem Type**  
+NP Complete  
 
 #### Traveling Salesperson Tour
 
 * **Definition**  
 Find the shortest cycle in an undirected or directed graph that visits each vertex exactly once.  
 
-* **Problem Type**: NP Complete  
+* **Problem Type**  
+NP Complete  
 
 ***
 
@@ -427,8 +431,6 @@ Explanation: Fleury's algorithm first picks an arbitrary vertex as current node 
 
 * **Restriction**  
 No restriction but significantly slower than Hierholzer's algorithm.  
-
-***
 
 #### Hierholzer's algorithm
 
