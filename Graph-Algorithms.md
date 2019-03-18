@@ -517,9 +517,9 @@ https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 ***Integral flow theorem:*** If each edge in a flow network has integral capacity, then there exists an integral maximal flow.  
 ***Max-flow min-cut theorem:*** In a flow network, the maximum amount of flow passing from the source to the sink is equal to the total weight of the edges in the minimum cut.  
 
-#### Algorithm
+#### **Algorithm**
 
-##### (1) Ford–Fulkerson algorithm (also called Augmenting Path algorithm)
+#### (1) Ford–Fulkerson algorithm (also called Augmenting Path algorithm)
 
 * **Time Complexity: O(Ef) (where f is the maximum flow)**  
     Explanation: Ford-Fulkerson algorithm implements [Depth-first Search](#DFS). While there is a path from s to t with the remaining capacity of all nodes along the path greater than 0, it updates the flow at each node by adding the minimum capacity along the path. In the worst case the flow at t increases 1 by each update (```O(f)```), which has the time complexity of ```O(E)```.  
@@ -880,6 +880,11 @@ Dual Graph is drawn from its original graph. Suppose the original graph is plana
 (2) Edges in Dual Graph are between pairs of faces that touch each other  
 (3) Dual Graph may have parallel edges and self-loops  
 
+#### **Flap (also called Bridge)**
+Given any cycle C in any graph, Flap is a maximal subgraph that connect to C through paths which do not include edges on C.  
+Two flaps are compatible if there are not 4 vertices a, b, c, d in order around C, with one flap touching a, c, the other flap touching b, d.  
+***Incompatibility Graph*** is a graph in which vertices are flaps, and edges exist between every pair of incompatible flaps.  
+
 ***
   
 ### 2. Property
@@ -901,7 +906,7 @@ Suppose a planar graph has ```n``` vertices, ```m``` edges, and ```f``` faces:
 (3) in a bipartite simple planar graph, ```[Number of edge-face adjacencies] = 2m ≥ 4f```  
 
 #### Fary's theorem
-Any simple planar graph can be drawn without crossings so that its edges are straight line segments.  
+Any simple planar graph can be drawn without crossings so that its edges are straight line segments. (Algorithm: first find the topological sorting, then straighten it)  
 
 #### Relationship between Planar Graph and its Dual Graph
 (1) If there is a vertex of degree 2 or there are 2 edges whose removal will disconnect the graph in the Planar Graph, then there are 2 parallel edges in the same area in the Dual Graph.  
@@ -909,6 +914,28 @@ Any simple planar graph can be drawn without crossings so that its edges are str
 (3) If the Planar Graph is Eularian, then the Dual Graph is a bipartite graph.  
 (4) If a subgraph in the Planar Graph is acyclic, then the uncrossed edges in the Dual Graph form a connected spanning subgraph.  
 (5) Spanning tree in the Planar Graph complements spanning tree in the Dual Graph: ```(n - 1) + (f - 1) = m``` (corresponds to Euler's Formula).  
+
+#### Graph with a given cycle C is planar if and only if:
+(1) for every flap ```F```, ```C + F``` is planar.  
+(2) incompatibility graph of flaps is bipartite.  
+
+***
+
+### 3. Algorithm
+
+#### **Cycle-Based Algorithms**
+
+#### (1) Auslander-Parter algorithm
+
+#### (2) Hopcroft-Tarjan algorithm
+
+#### (3) de Fraysseix-Ossona de Mendez-Rosenstiehl algorithm
+
+#### **Vertex Addition Algorithms**
+
+#### (1) Lempel-Even-Cederbaum algorithm
+
+#### (2) Boyer-Myrvold algorithm
 
 ***
 
