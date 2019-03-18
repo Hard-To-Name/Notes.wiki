@@ -862,6 +862,7 @@ https://en.wikipedia.org/wiki/Degeneracy_(graph_theory)
 <2> Most road maps with planarity can find the shortest path in linear time.  
 <3> planarity of grid graphs can be used for maze generation and invasion percolation.  
 <4> Every planar graph needs no more than 4 colors to color (Four-Color theorem).  
+[A Comprehensive and Detailed Article about Planarity](http://cs.brown.edu/people/rtamassi/gdhandbook/chapters/planarity.pdf)
 
 ***
 
@@ -904,6 +905,7 @@ Suppose a planar graph has ```n``` vertices, ```m``` edges, and ```f``` faces:
 (1) ```n - m + f = 2```  
 (2) in a simple graph (with neither loops nor parallel edges), ```[Number of edge-face adjacencies] = 2m ≥ 3f```, thus ```m ≤ 3n - 6``` (See the first property)  
 (3) in a bipartite simple planar graph, ```[Number of edge-face adjacencies] = 2m ≥ 4f```  
+[Very Nice Proofs](https://www.ics.uci.edu/~eppstein/junkyard/euler/)
 
 #### Fary's theorem
 Any simple planar graph can be drawn without crossings so that its edges are straight line segments. (Algorithm: first find the topological sorting, then straighten it)  
@@ -943,3 +945,5 @@ Credit to:
 https://en.wikipedia.org/wiki/Planar_graph  
 https://en.wikipedia.org/wiki/Dual_graph  
 https://en.wikipedia.org/wiki/F%C3%A1ry%27s_theorem  
+https://www.ics.uci.edu/~eppstein/junkyard/euler/  
+http://cs.brown.edu/people/rtamassi/gdhandbook/chapters/planarity.pdf  
