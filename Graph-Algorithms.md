@@ -693,7 +693,8 @@ https://en.wikipedia.org/wiki/Stream_order
 #### Perfect Graph
 
 * **Definition**  
-***Perfect Graph*** is a graph in which the chromatic number of every induced subgraph equals the size of the largest clique of that subgraph.  
+***Perfect Graph*** is a graph such that neither itself nor its complement contains an induced cycle of odd length 5 or more.  
+ the chromatic number of every induced subgraph equals the size of the largest clique of that subgraph.  
 ***Chromatic Number*** is the smallest number of colors needed to color the vertices of so that no two adjacent vertices share the same color.  
 ***Clique*** is a subset of vertices, all adjacent to each other, also called complete subgraph.  
 ***Induced Path*** is a sequence of vertices in a graph such that  
@@ -702,7 +703,7 @@ https://en.wikipedia.org/wiki/Stream_order
 ***Induced Cycle*** is a cycle that is an induced subgraph, also called chordless cycles.
   
 * **Property**  
-(1) Neither the perfect graph nor its complement contains an induced cycle of odd length 5 or more  
+(1) For interval graphs, bipartite graphs, and complements of bipartite graphs, a graph is perfect if and only if the chromatic number is equal to the size of the maximum clique.  
 
 #### Chordal Graph (also called Rigid Circuit Graph or Triangulated Graph)
 
@@ -890,8 +891,25 @@ Dual Graph is drawn from its original graph. Suppose the original graph is plana
 
 #### Every bipartite planar graph has at most ```2n - 4``` edges
 
-#### Euler's formula
+#### Kuratowski’s Theorem
+A finite graph is planar if and only if it does not contain a subgraph that is a subdivision of the complete graph K_{5} or the complete bipartite graph K_{3, 3}.  
+
+#### Euler's Formula
 Suppose a planar graph has ```n``` vertices, ```m``` edges, and ```f``` faces:  
 (1) ```n - m + f = 2```  
-(2) in a simple graph (with neither loops nor parallel edges), ```[Number of edge-face adjacencies] = 2m ≥ 3f```, thus ```m ≤ 3n - 6```  
-(3) in a bipartite simple planar graph, ```[Number of edge-face adjacencies] = 2m ≥ 4f```
+(2) in a simple graph (with neither loops nor parallel edges), ```[Number of edge-face adjacencies] = 2m ≥ 3f```, thus ```m ≤ 3n - 6``` (See the first property)  
+(3) in a bipartite simple planar graph, ```[Number of edge-face adjacencies] = 2m ≥ 4f```  
+
+#### Fary's theorem
+Any simple planar graph can be drawn without crossings so that its edges are straight line segments.  
+
+#### Relationship between Planar Graph and its Dual Graph
+(1) If there is a vertex of degree 2 or there are 2 edges whose removal will disconnect the graph in the Planar Graph, then there are 2 parallel edges in the same area in the Dual Graph.  
+(2) If there is a vertex of degree 1 or there is 1 edge whose removal will disconnect the graph in the Planar Graph, then there is a self loop in the same area in the Dual Graph.  
+(3) If the Planar Graph is Eularian, then the Dual Graph is a bipartite graph.  
+(4) If a subgraph in the Planar Graph is acyclic, then the uncrossed edges in the Dual Graph form a connected spanning subgraph.  
+
+***
+
+Credit to:  
+https://en.wikipedia.org/wiki/F%C3%A1ry%27s_theorem  
