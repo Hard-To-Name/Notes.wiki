@@ -23,6 +23,7 @@
 
 ***
 
+<a name="BFS"></a>
 ### 1. Breadth-first search (BFS)
 
 * **Time Complexity: O(|V| + |E|)**  
@@ -555,7 +556,7 @@ https://pubsonline.informs.org/doi/pdf/10.1287/moor.24.1.262
 ***Integral flow theorem:*** If each edge in a flow network has integral capacity, then there exists an integral maximal flow.  
 ***Max-flow min-cut theorem:*** In a flow network, the maximum amount of flow passing from the source to the sink is equal to the total weight of the edges in the minimum cut.  
 
-#### **Algorithm**
+#### Algorithm
 
 #### (1) Ford–Fulkerson algorithm (also called Augmenting Path algorithm)
 
@@ -606,12 +607,14 @@ When change Depth-first Search to Breadth-first Search, Ford–Fulkerson algorit
 ### 3. Bipartite Maximum Matching Problem
 
 #### Definition
-<1> Bipartite Maximum Matching Problem is the problem of maximizing the number of edges selected in a graph such that no two edges share the same node.  
-<2> Bipartite Maximum Matching Problem is a special case of [Maximum Flow Problem](#MaximumFlowProblem) in which the capacity of all edges is set to 1. The goal is to find a maximum matching that contains as many edges as possible.  
-<3> **Vertex Cover**: set of vertices that touches all edges.  
-<4> **Minimum Vertex Cover**: the vertex cover with minimum number of vertices.  
-<5> **Independent Set**: set of vertices in which each vertex does not touch the rest of the vertices in the set.  
-<6> **Maximum Independent Set**: the independent set with maximum number of vertices.  
+<1> Bipartite Maximum Matching Problem includes Maximum Cardinality Matching Problem and Stable Matching Problem.  
+<2> Maximum Cardinality Matching Problem is the problem of maximizing the number of edges selected in a graph such that no two edges share the same node.  
+<3> Stable Matching Problem is the problem of finding a stable matching between two equally sized sets of elements given an ordering of preferences for each element. (stable: there does not exist any match (A, B) by which both A and B would be individually better off than they are with the element to which they are currently matched)  
+<4> Bipartite Maximum Matching Problem is a special case of [Maximum Flow Problem](#MaximumFlowProblem) in which the capacity of all edges is set to 1. The goal is to find a maximum matching that contains as many edges as possible.  
+<5> **Vertex Cover**: set of vertices that touches all edges.  
+<6> **Minimum Vertex Cover**: the vertex cover with minimum number of vertices.  
+<7> **Independent Set**: set of vertices in which each vertex does not touch the rest of the vertices in the set.  
+<8> **Maximum Independent Set**: the independent set with maximum number of vertices.  
 
 #### Property
 (1) The capacity of all edges is 1  
@@ -624,7 +627,24 @@ When change Depth-first Search to Breadth-first Search, Ford–Fulkerson algorit
 
 #### Algorithm
 
-##### (1) Gale-Shapley algorithm / Deferred Acceptance algorithm (for Stable Matching/Marriage)  
+#### (1) Hopcroft–Karp algorithm (for Maximum Cardinality Matching)
+
+* **Time Complexity: O(M * sqrt(N))**  
+Explanation: Suppose the bipartite graph is composed of set ```U``` and set ```V```. Until there is no augmenting paths regarding current matchings: Hopcroft–Karp algorithm first iterates through every node in set ```U``` and pick a choice for each of them (skip if there is no choice), then it grows trees rooted at every unmatched node in set ```U``` by [breadth-first search](#BFS) until the trees reaches all unmatched nodes in set ```V```, finally it uses [depth-first search](#DFS) to find paths from the roots (free nodes in set ```U```) to free nodes in set ```V``` (leaf nodes) and for each founded path replace original matchings existing along the path by all matchings along the path starting from the root.  
+
+* **Pseudocode (from Wikipedia)**  
+```
+Input: Bipartite graph G(U ∪ V, E)
+Output: Set of matchings M ⊆ E
+Set M to empty
+repeat
+    // P is an augmenting path regarding M
+    Set P to maximal set of vertex-disjoint shortest augmenting paths
+    Set M to the symmetric difference of M and P
+until P is empty
+```
+
+#### (2) Gale-Shapley algorithm / Deferred Acceptance algorithm (for Stable Matching/Marriage)  
 
 * **Time Complexity: O(N^2)**  
 Explanation: Gale-Shapley algorithm continuously selects a free man and makes him send match requests to woman one by one in the order of his preference until his being accepted. From the perspective of a woman, she accepts a request only if she is currently free or she prefers the man who sends the request to her current match. For every pair of man and woman, there is at most one request sent between them, thus the worst time complexity is equal to the maximum number of edges (fully connected), which is ```O(N^2)```.
@@ -649,7 +669,7 @@ function stableMatching {
 
 #### Thoughts
 (1) **2-SAT Problem** is a restricted Bipartite Maximum Matching Problem: Bipartite Maximum Matching Problem specifies edges (which pair of nodes can be connected); while 2-SAT Problem specifies constraints (which pair of nodes can NOT be connected). Add 2-SAT Problem only allows matches between two sets (not inside).  
-(2) **Stable Matching Problem** (e.g. stable marriage) is a variant of Bipartite Maximum Matching Problem: Stable Matching Problem has edges with weights whose values are not restricted to 1, and was given all nodes can be matched.  
+(2) **Stable Matching Problem** (e.g. stable marriage) is a kind of Bipartite Maximum Matching Problem: Stable Matching Problem has edges with weights whose values are not restricted to 1, and was given all nodes can be matched.  
 (3) **Baseball Elimination Problem** is another variant of Bipartite Maximum Matching Problem: Baseball Elimination Problem focuses on saturating all edges from start node (note that it is different from matching all nodes), instead of merely maximizing the total flow.  
 (4) All of these problems can be reduced to [Maximum Flow Problem](#MaximumFlowProblem).  
 (5) The relationship between Maximum Independent Set and Minimum Vertex Cover is similar to the relationship between Maximum Flow and Minimum Cut.  
@@ -846,7 +866,7 @@ A graph whose **degree distribution** follows a **power law**, at least asymptot
 
 ### 2. Generation of Artificial Networks
 
-#### **Relevant Concepts**
+#### Relevant Concepts
 
 #### (1) K-Degenerate Graph (also called K-Inductive Graph)
 ***K-Degenerate Graph*** is an undirected graph in which every subgraph has a vertex of degree at most K.  
@@ -865,14 +885,14 @@ A graph whose **degree distribution** follows a **power law**, at least asymptot
 
 * Elimination Ordering is found by repeatedly removing simplicial vertex v. (```Simplicial```: all neighbors of v form a clique)  
   
-#### **Algorithm**
+#### Algorithm
 
 (1) Random Graphs  
 (2) Exponential Random Graphs  
 (3) Random Graphs with Fixed Degree Distribution  
 (4) Preferential Attachment (["Barabási–Albert Model"](https://en.wikipedia.org/wiki/Barab%C3%A1si%E2%80%93Albert_model))  
   
-#### **Application**
+#### Application
 
 #### (1) PageRanking
 
@@ -906,20 +926,20 @@ https://en.wikipedia.org/wiki/Degeneracy_(graph_theory)
 
 ### 1. Relevant Concepts
 
-#### **Several Cases of [Turán Graph](#Turan)**
+#### Several Cases of [Turán Graph](#Turan)
   
 (1) [Butterfly Graph](https://en.wikipedia.org/wiki/Butterfly_graph) -- Planar  
 (2) Complete Graph (fully connected graph) K_{4} -- Planar  
 (3) Complete Graph (fully connected graph) K_{5} -- Non-planar  
 (4) Utility Graph (complete bipartite graph) K_{3,3} -- Non-planar  
   
-#### **Dual Graph**
+#### Dual Graph
 Dual Graph is drawn from its original graph. Suppose the original graph is planar.  
 (1) Vertices in Dual Graph are the faces of the original graph  
 (2) Edges in Dual Graph are between pairs of faces that touch each other  
 (3) Dual Graph may have parallel edges and self-loops  
 
-#### **Flap (also called Bridge)**
+#### Flap (also called Bridge)
 Given any cycle C in any graph, Flap is a maximal subgraph that connect to C through paths which do not include edges on C.  
 Two flaps are compatible if there are not 4 vertices a, b, c, d in order around C, with one flap touching a, c, the other flap touching b, d.  
 ***Incompatibility Graph*** is a graph in which vertices are flaps, and edges exist between every pair of incompatible flaps.  
@@ -963,7 +983,7 @@ Any simple planar graph can be drawn without crossings so that its edges are str
 
 ### 3. Algorithm
 
-#### **Cycle-Based Algorithms**
+#### Cycle-Based Algorithms
 
 #### (1) Auslander-Parter algorithm
 
@@ -971,7 +991,7 @@ Any simple planar graph can be drawn without crossings so that its edges are str
 
 #### (3) de Fraysseix-Ossona de Mendez-Rosenstiehl algorithm
 
-#### **Vertex Addition Algorithms**
+#### Vertex Addition Algorithms
 
 #### (1) Lempel-Even-Cederbaum algorithm
 
