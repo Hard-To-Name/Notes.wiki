@@ -609,7 +609,7 @@ When change Depth-first Search to Breadth-first Search, Ford–Fulkerson algorit
 #### Definition
 <1> Bipartite Maximum Matching Problem includes Maximum Cardinality Matching Problem and Stable Matching Problem.  
 <2> Maximum Cardinality Matching Problem is the problem of maximizing the number of edges selected in a graph such that no two edges share the same node.  
-<3> Stable Matching Problem is the problem of finding a stable matching between two equally sized sets of elements given an ordering of preferences for each element. (stable: there does not exist any match (A, B) by which both A and B would be individually better off than they are with the element to which they are currently matched)  
+<3> Stable Matching Problem is the problem of finding a stable matching between two equally sized sets of elements given an ordering of preferences for each element. (stable: there does not exist any match (A, B) and (C, D) such that A prefers C more and C also prefers A more).  
 <4> Bipartite Maximum Matching Problem is a special case of [Maximum Flow Problem](#MaximumFlowProblem) in which the capacity of all edges is set to 1. The goal is to find a maximum matching that contains as many edges as possible.  
 <5> **Vertex Cover**: set of vertices that touches all edges.  
 <6> **Minimum Vertex Cover**: the vertex cover with minimum number of vertices.  
@@ -743,6 +743,9 @@ https://en.wikipedia.org/wiki/Stream_order
 
 * **Definition**  
 ***Maximum Independent Set Problem*** is the computational problem of finding an independent set of largest possible size in a graph.
+
+* **Thoughts**  
+(1) Finding the maximum independent set in the original graph is the same as finding the maximum clique in the complementary graph, which is NP-Complete in normal graph, polynomial in perfect graph, and linear in chordal graph.  
 
 ***
 
