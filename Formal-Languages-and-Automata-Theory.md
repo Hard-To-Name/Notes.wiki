@@ -26,7 +26,7 @@ Proof: TBC
 #### Intersection ```L ∩ M```
 Proof: TBC
 
-#### Complement ```L^c$``` or ```M^c```
+#### Complement ```L^c``` or ```M^c```
 Proof: TBC
 
 #### Difference ```L - M```
@@ -45,3 +45,10 @@ Proof: TBC
 Proof: TBC
 
 #### Inverse Homomorphism
+
+***
+
+Credit to:
+
+http://www.cs.ucr.edu/~jiang/cs150/slides4week4_Properties+MinDFA.pdf  
+https://en.wikipedia.org/wiki/Union_of_two_regular_languages
