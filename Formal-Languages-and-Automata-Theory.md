@@ -1,16 +1,82 @@
 # Introduction
-**This note is written by Hard-To-Name (Email: leuchteintraum@gmail.com) and references to several online sources which are mentioned below.**
+**This note is written by Hard-To-Name (Email: leuchteintraum@gmail.com) and references to several online sources which are mentioned below. Inspired by *Introduction to the Theory of Computation***
 
 ***
 
 # Table of Contents
+* [Basic Concepts](#Basics)
 * [Finite Automata (DFA, NFA, NFA-ε)](#FiniteAutomata)
 * [Regular Expression and Languages](#Regex)
+
+***
+<a name="Basics"></a>
+## Basic Concepts
+
+### Sets, Sequences, and Tuples
+
+#### Set
+A group of objects represented as a unit. The objects in a set are called its **elements** or **members**. Denoted by {}.
+
+#### Subset
+A is a subset of B if Every member of A also is a member of B. Denoted by A ⊆ B.
+
+#### Proper Subset
+A is a proper subset of B if A is a subset of B and not equal to B.
+
+#### Sequence
+A list of objects in some order. Denoted by ().
+
+#### Tuple
+A finite sequence. A sequence with k elements is a k-tuple.
+
+#### Power Set
+The power set of A is the set of all subsets of A (e.g. if A is the set {0, 1}, the power set of A is the set { ∅, {0}, {1}, {0, 1}}).
+
+#### Cartesian Product (also called cross product)
+The set of all ordered pairs wherein the first element is a member of A and the second element is a member of B. Denoted by A × B.
+
+### Functions and Relations
+
+#### Function (also called mapping)
+An object that sets up an input-output relationship.
+
+#### Domain
+The set of possible inputs to the function is called its domain.
+
+#### Range
+The outputs of the function come from a set that is called its range.
+
+#### Onto
+A function that does use all the elements of the range is said to be **onto** the range.
+
+#### Arguments
+When the domain of a function f is A1 × ... × Ak for some sets A1, ..., Ak, the input to f is a k-tuple (a1, a2, ..., ak) and we call the ai the **arguments** to f. A function with k arguments is called a **k-ary function**, and k is called the **arity** of the function. If k is 1, f has a single argument and f is called a **unary function**. If k is 2, f is a **binary function**. Certain familiar binary functions are written in a special **infix notation**, with the symbol for the function placed between its two arguments, rather than in **prefix notation**, with the symbol preceding. (Page 8, Introduction to the Theory of Computation, Third Edition)
+
+#### Predicate / Property
+A function whose range is {TRUE, FALSE}, usually called **relation**.
+
+### Equivalence Relation
+A special type of binary relation that captures the notion of two objects being equal in some feature. An equivalence relation R satisfies the three conditions below.
+
+#### Reflexive
+If for every x, then xRx.
+
+#### Symmetric
+If for every x and y, then xRy implies yRx.
+
+#### Transitive
+For every x, y, z, if xRy and yRz, then xRz.
+
+### Operations
+
+Operations include negation, conjunction, disjunction, exclusive or, equality, implication.
 
 ***
 
 <a name="FiniteAutomata"></a>
 ## Finite Automata (DFA, NFA, NFA-ε)
+
+
 
 ***
 
