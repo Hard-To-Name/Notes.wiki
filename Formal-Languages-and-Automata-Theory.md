@@ -108,6 +108,30 @@ A deterministic finite automation consists of:
 * a initial or start state q0 ∈ Q
 * a set of final states F ⊆ Q
 
+#### Non-deterministic Finite Automation (NFA)
+NFA and DFA are the same except that in a non-deterministic machine, several choices may exist for the next state at any point (e.g. the transition function of a particular state and a particular input character may leads to 0 or more states. When a transition function that leads to 0 states is taken, the input will be rejected).
+
+#### Non-deterministic Finite Automation with empty string (NFA-ε)
+NFA and NFA-ε are  the same except that NFA-ε can take an empty string ε as input character (e.g. when a transition function takes ε as parameter, the current state and the next state mapped by the transition function are interchangeable).
+
+### Relation
+
+In respect to the freedom of expression, NFA-ε > NFA > DFA; however, all of them are interchangeable and recognize [regular languages](#Regex).
+
+#### DFA and NFA are interchangeable
+
+1. Proof  
+  
+2. Method to convert NFA to DFA  
+
+#### NFA and NFA-ε are interchageable
+
+1. Proof  
+  
+2. Method to convert NFA-ε to NFA  
+
+### Application
+
 ***
 
 Credit to:  
