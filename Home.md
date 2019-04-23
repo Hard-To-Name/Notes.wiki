@@ -1,1 +1,1 @@
-Welcome to the Notes wiki!
+Welcome to the Notes wiki! This wiki will include any subject that I find interesting mostly relevant to algorithms and machine learning. Currently I'm planning to include data structures, algorithms, machine learning, statistics, and collection of interesting papers. Any advice will be appreciated!
