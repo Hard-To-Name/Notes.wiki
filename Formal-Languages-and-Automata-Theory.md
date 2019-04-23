@@ -80,14 +80,39 @@ Many theorems state that a particular type of object exists. Proof by constructi
 Proof by contradiction assumes that the theorem is false and then show that this assumption leads to an obviously false consequence.
 
 #### Proof by Induction
-Proof by induction usually shows that all elements of an infinite set have a specified property, by first verifying a base case, then expanding the verified range step by step. (Thoughts: similar to loop invariant)
+Proof by induction usually shows that all elements of an infinite set have a specified property, by first verifying a base case, then expanding the verified range step by step. (Thought: similar to loop invariant)
 
 ***
 
 <a name="FiniteAutomata"></a>
 ## Finite Automata (DFA, NFA, NFA-ε)
 
+### Definition
 
+#### Finite Automation (FA)
+A simple idealized machine used to recognize patterns within input taken from some character set (or alphabet) C. The job of an FA is to accept or reject an input depending on whether the pattern defined by the FA occurs in the input.  
+  
+A finite automation consists of:  
+* A finite set of states
+* a unique start state
+* a set of final states (also called accepting states)
+* a set of transitions from one state to another, taking the current state and the current input character as parameters
+
+#### Deterministic Finite Automation (DFA)
+A finite automation that accepts or rejects strings of symbols and only produces a unique computation of the automation for each input string (e.g. the transition function of a particular state and a particular input character leads to exactly one state).  
+  
+A deterministic finite automation consists of:  
+* a finite set of states Q
+* a finite set of input symbols called the alphabet Σ
+* a transition function δ: Q × Σ -> Q
+* a initial or start state q0 ∈ Q
+* a set of final states F ⊆ Q
+
+***
+
+Credit to:  
+https://www.cs.rochester.edu/u/nelson/courses/csc_173/fa/fa.html  
+https://en.wikipedia.org/wiki/Deterministic_finite_automaton  
 
 ***
 
