@@ -71,6 +71,17 @@ For every x, y, z, if xRy and yRz, then xRz.
 
 Operations include negation, conjunction, disjunction, exclusive or, equality, implication.
 
+### 5. Types of Proofs
+
+#### Proof by Construction
+Many theorems state that a particular type of object exists. Proof by construction is to prove such kind of theorem by demonstrating how to construct the object.
+
+#### Proof by Contradiction
+Proof by contradiction assumes that the theorem is false and then show that this assumption leads to an obviously false consequence.
+
+#### Proof by Induction
+Proof by induction usually shows that all elements of an infinite set have a specified property, by first verifying a base case, then expanding the verified range step by step. (Thoughts: similar to loop invariant)
+
 ***
 
 <a name="FiniteAutomata"></a>
