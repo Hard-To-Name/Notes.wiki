@@ -87,7 +87,7 @@ Proof by induction usually shows that all elements of an infinite set have a spe
 <a name="FiniteAutomata"></a>
 ## Finite Automata (DFA, NFA, NFA-ε)
 
-### Definition
+### 1. Definition
 
 #### Finite Automation (FA)
 A simple idealized machine used to recognize patterns within input taken from some character set (or alphabet) C. The job of an FA is to accept or reject an input depending on whether the pattern defined by the FA occurs in the input.  
@@ -114,23 +114,23 @@ NFA and DFA are the same except that in a non-deterministic machine, several cho
 #### Non-deterministic Finite Automation with empty string (NFA-ε)
 NFA and NFA-ε are  the same except that NFA-ε can take an empty string ε as input character (e.g. when a transition function takes ε as parameter, the current state and the next state mapped by the transition function are interchangeable).
 
-### Relation
+### 2. Relation
 
 In respect to the freedom of expression, NFA-ε > NFA > DFA; however, all of them are interchangeable and recognize [regular languages](#Regex).
 
 #### DFA and NFA are interchangeable
 
-1. Proof  
+(1) Proof  
   
-2. Method to convert NFA to DFA  
+(2) Method to convert NFA to DFA  
 
 #### NFA and NFA-ε are interchageable
 
-1. Proof  
+(1) Proof  
   
-2. Method to convert NFA-ε to NFA  
+(2) Method to convert NFA-ε to NFA  
 
-### Application
+### 3. Application
 
 ***
 
