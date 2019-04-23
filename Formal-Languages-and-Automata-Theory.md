@@ -12,7 +12,7 @@
 <a name="Basics"></a>
 ## Basic Concepts
 
-### Sets, Sequences, and Tuples
+### 1. Sets, Sequences, and Tuples
 
 #### Set
 A group of objects represented as a unit. The objects in a set are called its **elements** or **members**. Denoted by {}.
@@ -35,7 +35,7 @@ The power set of A is the set of all subsets of A (e.g. if A is the set {0, 1}, 
 #### Cartesian Product (also called cross product)
 The set of all ordered pairs wherein the first element is a member of A and the second element is a member of B. Denoted by A × B.
 
-### Functions and Relations
+### 2. Functions and Relations
 
 #### Function (also called mapping)
 An object that sets up an input-output relationship.
@@ -55,7 +55,7 @@ When the domain of a function f is A1 × ... × Ak for some sets A1, ..., Ak, th
 #### Predicate / Property
 A function whose range is {TRUE, FALSE}, usually called **relation**.
 
-### Equivalence Relation
+### 3. Equivalence Relation
 A special type of binary relation that captures the notion of two objects being equal in some feature. An equivalence relation R satisfies the three conditions below.
 
 #### Reflexive
@@ -67,7 +67,7 @@ If for every x and y, then xRy implies yRx.
 #### Transitive
 For every x, y, z, if xRy and yRz, then xRz.
 
-### Operations
+### 4. Operations
 
 Operations include negation, conjunction, disjunction, exclusive or, equality, implication.
 
