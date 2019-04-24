@@ -136,7 +136,15 @@ Every NFA is an NFA-ε with no null transitions; And every NFA-ε can be convert
 First, mark all the states that can reach any final state as final states; Second, for every null transition from one state to another (e.g. p to q), add all incoming transitions that has p as target to q; Third remove the null transition in the second step.  
 [A Nice Visualization](https://youtu.be/WSGcmaHNBFM)
 
-### 3. Application
+### 3. Other Construction Methods
+
+#### Complement
+
+#### Cross Product
+
+#### State Minimization
+
+### 4. Application
 
 ***
 
