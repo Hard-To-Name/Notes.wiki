@@ -133,7 +133,7 @@ Suppose we already have an NFA table describing the set of target states that ea
 Every NFA is an NFA-ε with no null transitions; And every NFA-ε can be converted to NFA by the method mentioned below.  
   
 (2) Method to convert NFA-ε to NFA  
-First, mark all the states that can reach any final state as final states; Second, for every null transition from one state to another (e.g. p to q), add all incoming transitions that has p as target to q; Third remove the null transition in the second step.
+First, mark all the states that can reach any final state as final states; Second, for every null transition from one state to another (e.g. p to q), add all incoming transitions that has p as target to q; Third remove the null transition in the second step.  
 [A Nice Visualization](https://youtu.be/WSGcmaHNBFM)
 
 ### 3. Application
@@ -153,7 +153,25 @@ https://www.quora.com/How-is-e-NFA-converted-into-NFA-in-automata
 <a name="Regex"></a>
 ## Regular Expression and Languages
 
-### Closure Properties
+### Definition
+**Regular expressions** are an algebraic way to describe languages, and describe exactly the **regular languages**. If ```E``` is a regular expression, then ```L(E)``` is the language it defines.  
+DFA, NFA, NFA-ε accept exactly the **regular languages**.  
+
+### Decision Property
+A decision property for a class of languages is an algorithm that takes a formal description of a language (e.g. DFA) and tells whether or not some property holds.  
+  
+Let L and M be regular languages.
+
+#### Equivalence
+We prove the equivalence of L and M by constructing the product DFA from DFA's for L and M (e.g. DFA_L, DFA_M). Suppose DFA_L has a set of states Q; DFA_M has a set of states R. Then the product DFA has a set of states Q × R (i.e. pairs[q, r] with q in Q, r in R. Construction methods mentioned in the [previous section](#FiniteAutomata)).  
+We make the final states of the product DFA be those states [q, r] such that exactly one of q and r is a final state of its own DFA. Thus the product accepts an input if and only if it is in exactly one of L and M (if there is an input that is only accepted by one of L and M, then L and M are not equivalent). One acceptation means NOT equivalence.
+
+#### Containment
+We prove that M contains L in similar way to the proof of equivalence, we make the final states of the product DFA be those states [q, r] such that q is a final state but r is not. One acceptation means NOT Containment.
+
+### Closure Property
+A closure property for a class of languages says that given languages in the class, an operator (e.g. Union) produces another language in the same class.  
+  
 Let L and M be regular languages. Then the following languages are all regular.
 
 #### Union ```L ∪ M```
@@ -181,6 +199,7 @@ Proof: TBC
 Proof: TBC
 
 #### Inverse Homomorphism
+Proof: TBC
 
 ***
 
