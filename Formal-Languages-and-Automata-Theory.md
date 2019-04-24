@@ -121,14 +121,20 @@ In respect to the freedom of expression, NFA-ε > NFA > DFA; however, all of the
 #### DFA and NFA are interchangeable
 
 (1) Proof  
+We prove the equivalence of DNA and NFA by subset construction, which is the same process as the method mentioned below. The number of states of the corresponding DFA can be exponential in the number of states of the NFA.  
   
 (2) Method to convert NFA to DFA  
+Suppose we already have an NFA table describing the set of target states that each state can transit to, given the input character. Then we make all sets of target states as additional states (each set as a state), and connect both existing and additional states following the NFA table.  
+[A Nice Visualization](https://youtu.be/--CSVsFIDng)
 
-#### NFA and NFA-ε are interchageable
+#### NFA and NFA-ε are interchangeable
 
 (1) Proof  
+Every NFA is an NFA-ε with no null transitions; And every NFA-ε can be converted to NFA by the method mentioned below.  
   
 (2) Method to convert NFA-ε to NFA  
+First, mark all the states that can reach any final state as final states; Second, for every null transition from one state to another (e.g. p to q), add all incoming transitions that has p as target to q; Third remove the null transition in the second step.
+[A Nice Visualization](https://youtu.be/WSGcmaHNBFM)
 
 ### 3. Application
 
@@ -137,6 +143,10 @@ In respect to the freedom of expression, NFA-ε > NFA > DFA; however, all of the
 Credit to:  
 https://www.cs.rochester.edu/u/nelson/courses/csc_173/fa/fa.html  
 https://en.wikipedia.org/wiki/Deterministic_finite_automaton  
+https://www.quora.com/How-is-e-NFA-converted-into-NFA-in-automata  
+https://youtu.be/--CSVsFIDng  
+https://youtu.be/WSGcmaHNBFM  
+https://www.quora.com/How-is-e-NFA-converted-into-NFA-in-automata  
 
 ***
 
@@ -158,7 +168,7 @@ Proof: TBC
 #### Difference ```L - M```
 Proof: TBC
 
-#### Reversal ```L^R = {w^R : w ∈ L}
+#### Reversal ```L^R = {w^R : w ∈ L}```
 Proof: TBC
 
 #### Closure ```L*```
