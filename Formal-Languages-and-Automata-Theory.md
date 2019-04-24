@@ -7,6 +7,7 @@
 * [Basic Concepts](#Basics)
 * [Finite Automata (DFA, NFA, NFA-ε)](#FiniteAutomata)
 * [Regular Expression and Languages](#Regex)
+* [Context Free Languages and Parse Trees](#CFL)
 
 ***
 <a name="Basics"></a>
@@ -161,11 +162,11 @@ https://www.quora.com/How-is-e-NFA-converted-into-NFA-in-automata
 <a name="Regex"></a>
 ## Regular Expression and Languages
 
-### Definition
+### 1. Definition
 **Regular expressions** are an algebraic way to describe languages, and describe exactly the **regular languages**. If ```E``` is a regular expression, then ```L(E)``` is the language it defines.  
 DFA, NFA, NFA-ε accept exactly the **regular languages**.  
 
-### Decision Property
+### 2. Decision Property
 A decision property for a class of languages is an algorithm that takes a formal description of a language (e.g. DFA) and tells whether or not some property holds.  
   
 Let L and M be regular languages.
@@ -177,7 +178,7 @@ We make the final states of the product DFA be those states [q, r] such that exa
 #### Containment
 We prove that M contains L in similar way to the proof of equivalence, we make the final states of the product DFA be those states [q, r] such that q is a final state but r is not. One acceptation means NOT Containment.
 
-### Closure Property
+### 3. Closure Property
 A closure property for a class of languages says that given languages in the class, an operator (e.g. Union) produces another language in the same class.  
   
 Let L and M be regular languages. Then the following languages are all regular.
@@ -209,9 +210,32 @@ Proof: TBC
 #### Inverse Homomorphism
 Proof: TBC
 
+### Non-Regular Languages
+
+#### Infiniteness Test
+
+#### The Pumping Lemma
+
+#### Myhill–Nerode theorem
+
 ***
 
 Credit to:
 
 http://www.cs.ucr.edu/~jiang/cs150/slides4week4_Properties+MinDFA.pdf  
 https://en.wikipedia.org/wiki/Union_of_two_regular_languages
+
+***
+
+<a name="CFL"></a>
+## Context Free Languages and Parse Trees
+
+### 1. Definition
+
+### 2. Derivations
+
+### 3. Relation
+
+### 4. Ambiguity
+
+***
