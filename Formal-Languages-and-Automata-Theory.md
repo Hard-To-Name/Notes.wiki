@@ -7,7 +7,7 @@
 * [Basic Concepts](#Basics)
 * [Finite Automata (DFA, NFA, NFA-ε)](#FiniteAutomata)
 * [Regular Expression and Languages](#Regex)
-* [Context Free Languages and Parse Trees](#CFL)
+* [Context Free Languages, Parse Trees, and Pushdown Automaton](#CFL)
 
 ***
 <a name="Basics"></a>
@@ -228,7 +228,7 @@ https://en.wikipedia.org/wiki/Union_of_two_regular_languages
 ***
 
 <a name="CFL"></a>
-## Context Free Languages and Parse Trees
+## Context Free Languages, Parse Trees, and Pushdown Automaton
 
 ### 1. Definition
 
@@ -246,6 +246,8 @@ Parse trees are trees labeled by symbols of a particular CFG, with:
 (1) Leaves labeled by a terminal or ε;  
 (2) Interior nodes labeled by a variable;  
 (3) Root labeled by the start symbol.
+
+#### Pushdown Automaton
 
 ### 2. Derivations
 
@@ -281,6 +283,8 @@ An **LL(k) parser** uses k tokens of lookahead when parsing a sentence.
 (3) The set of LL(k) languages is properly contained in that of LL(k+1) languages, for each k≥0.  
   
 (4) LL(1) languages are never ambiguous.  
+
+(5) The LL(k) parser is a **deterministic pushdown automaton** with the ability to peek on the next k input symbols without reading.
 
 ***
 
