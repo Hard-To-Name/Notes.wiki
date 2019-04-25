@@ -234,8 +234,22 @@ https://en.wikipedia.org/wiki/Union_of_two_regular_languages
 
 ### 2. Derivations
 
+#### Leftmost Derivation
+Example: In the language of balanced parentheses ```S -> SS | (S) | ()```. One possible leftmost derivation is ```S =>lm SS =>lm (S)S =>lm (())S =>lm (())()```.
+
+#### Rightmost Derivation
+Example: In the language of balanced parentheses ```S -> SS | (S) | ()```. One possible rightmost derivation is ```S =>rm SS =>rm S() =>rm (S)() =>rm (())()```.
+
 ### 3. Relation
 
 ### 4. Ambiguity
+
+#### Definition
+A string w is derived **ambiguously** in context-free grammar G if it has two or more different leftmost derivations.  
+Grammar G is **ambiguous** if it generates some string ambiguously.  
+Languages that can be generated only by ambiguous grammars are called **inherently ambiguous**.
+
+#### Proof
+
 
 ***
