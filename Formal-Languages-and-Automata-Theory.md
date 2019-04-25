@@ -1,5 +1,5 @@
 # Introduction
-**This note is written by Hard-To-Name (Email: leuchteintraum@gmail.com) and references to several online sources which are mentioned below. Inspired by *Introduction to the Theory of Computation***
+**This note is written by Hard-To-Name (Email: leuchteintraum@gmail.com) and references to several online sources which are mentioned below. Inspired by the book *Introduction to the Theory of Computation.***
 
 ***
 
@@ -277,8 +277,13 @@ An **LL(k) parser** uses k tokens of lookahead when parsing a sentence.
 (1) For every parse tree, there is a unique leftmost derivation and a unique rightmost derivation.  
   
 (2) A CFG is ambiguous if there is a string in the language that is the yield of two or more parse trees.  
+  
+(3) The set of LL(k) languages is properly contained in that of LL(k+1) languages, for each k≥0.  
+  
+(4) LL(1) languages are never ambiguous.  
 
 ***
 
 Credit to:  
 https://en.wikipedia.org/wiki/LL_grammar  
+https://en.wikipedia.org/wiki/LL_parser  
