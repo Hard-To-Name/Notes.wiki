@@ -272,7 +272,7 @@ Languages that can be generated only by ambiguous grammars are called **inherent
 
 An **LL grammar** is a context-free grammar that can be parsed by an LL parser, which parses the input from ```left to right```, and constructs a ```leftmost derivation``` of the sentence (hence LL, compared with LR parser that constructs a rightmost derivation).  
   
-An **LL(k) parser** uses k tokens of lookahead when parsing a sentence.
+An **LL(k) parser** uses k tokens of lookahead when parsing a sentence (e.g. the parser knows which production rule to apply by looking at the next k input symbols).
 
 ### 5. Relation
 
