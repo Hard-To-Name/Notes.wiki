@@ -51,7 +51,7 @@ The outputs of the function come from a set that is called its range.
 A function that does use all the elements of the range is said to be **onto** the range.
 
 #### Arguments
-When the domain of a function f is A1 × ... × Ak for some sets A1, ..., Ak, the input to f is a k-tuple (a1, a2, ..., ak) and we call the ai the **arguments** to f. A function with k arguments is called a **k-ary function**, and k is called the **arity** of the function. If k is 1, f has a single argument and f is called a **unary function**. If k is 2, f is a **binary function**. Certain familiar binary functions are written in a special **infix notation**, with the symbol for the function placed between its two arguments, rather than in **prefix notation**, with the symbol preceding. (Page 8, Introduction to the Theory of Computation, Third Edition)
+When the domain of a function f is A1 × ... × Ak for some sets A1, ..., Ak, the input to f is a k-tuple (a1, a2, ..., ak) and we call the ai the **arguments** to f. A function with k arguments is called a **k-ary function**, and k is called the **arity** of the function. If k is 1, f has a single argument and f is called a **unary function**. If k is 2, f is a **binary function**. Certain familiar binary functions are written in a special **infix notation**, with the symbol for the function placed between its two arguments, rather than in **prefix notation**, with the symbol preceding. [Page 8, Introduction to the Theory of Computation, Third Edition]
 
 #### Predicate / Property
 A function whose range is {TRUE, FALSE}, usually called **relation**.
@@ -232,6 +232,21 @@ https://en.wikipedia.org/wiki/Union_of_two_regular_languages
 
 ### 1. Definition
 
+#### Context Free Grammar (CFG)
+A grammar consists of a collection of **substitution rules**, also called **productions**. Each rule appears as a line in the grammar, comprising a symbol and a string separated by an arrow. The symbol is called a **variable**. The string consists of variables and other symbols called **terminals**. [Page 102, Introduction to the Theory of Computation, Third Edition]  
+  
+A context-free grammar is a 4-tuple (V, Σ, R, S), where:  
+(1) V is a finite set called the variables;  
+(2) Σ is a finite set, disjoint from V , called the terminals;  
+(3) R is a finite set of rules, with each rule being a variable and a string of variables and terminals;  
+(4) S ∈ V is the start variable.
+
+#### Parse Tree
+Parse trees are trees labeled by symbols of a particular CFG, with:  
+(1) Leaves labeled by a terminal or ε;  
+(2) Interior nodes labeled by a variable;  
+(3) Root labeled by the start symbol.
+
 ### 2. Derivations
 
 #### Leftmost Derivation
@@ -240,9 +255,7 @@ Example: In the language of balanced parentheses ```S -> SS | (S) | ()```. One p
 #### Rightmost Derivation
 Example: In the language of balanced parentheses ```S -> SS | (S) | ()```. One possible rightmost derivation is ```S =>rm SS =>rm S() =>rm (S)() =>rm (())()```.
 
-### 3. Relation
-
-### 4. Ambiguity
+### 3. Ambiguity
 
 #### Definition
 A string w is derived **ambiguously** in context-free grammar G if it has two or more different leftmost derivations.  
@@ -251,5 +264,21 @@ Languages that can be generated only by ambiguous grammars are called **inherent
 
 #### Proof
 
+### 4. LL Grammar
+
+#### Definition
+
+An **LL grammar** is a context-free grammar that can be parsed by an LL parser, which parses the input from ```left to right```, and constructs a ```leftmost derivation``` of the sentence (hence LL, compared with LR parser that constructs a rightmost derivation).  
+  
+An **LL(k) parser** uses k tokens of lookahead when parsing a sentence.
+
+### 5. Relation
+
+(1) For every parse tree, there is a unique leftmost derivation and a unique rightmost derivation.  
+  
+(2) A CFG is ambiguous if there is a string in the language that is the yield of two or more parse trees.  
 
 ***
+
+Credit to:  
+https://en.wikipedia.org/wiki/LL_grammar  
