@@ -314,16 +314,16 @@ Computability is the ability to solve a problem in an effective manner, closely 
 A Turing machine is a mathematical model of computation that defines an abstract machine, which manipulates symbols on a strip of tape according to a table of rules. Despite the model's simplicity, given any computer algorithm, a Turing machine capable of simulating that algorithm's logic can be constructed.  
 
 A TM is described by:
-1. A finite set of states (Q, typically).
-2. An input alphabet (Σ, typically).
-3. A tape alphabet (Γ, typically; contains Σ).
-4. A transition function (δ, typically).
-5. A start state (q0, in Q, typically).
-6. A blank symbol (B, in Γ-Σ, typically).
-7. A set of final states (F ⊆ Q, typically).
+* A finite set of states (Q, typically).
+* An input alphabet (Σ, typically).
+* A tape alphabet (Γ, typically; contains Σ).
+* A transition function (δ, typically).
+* A start state (q0, in Q, typically).
+* A blank symbol (B, in Γ-Σ, typically).
+* A set of final states (F ⊆ Q, typically).
 **All tape except for the input is blank initially.**
   
-* An **algorithm** (also called **total Turing machine**) is a TM that is guaranteed to halt whether or not it accepts.
+An **algorithm** (also called **total Turing machine**) is a TM that is guaranteed to halt whether or not it accepts.
 
 #### Recursive Language (also called decidable language)
 A language is recursive if it is a recursive subset of the set of all possible finite sequences over the alphabet of the language. If there exists an **algorithm** that, when given a finite sequence of symbols as input, accepts it if it belongs to the language and rejects it otherwise, then the language is **recursive**.
