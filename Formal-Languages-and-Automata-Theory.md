@@ -8,6 +8,7 @@
 * [Finite Automata (DFA, NFA, NFA-ε)](#FiniteAutomata)
 * [Regular Expression and Languages](#Regex)
 * [Context Free Languages, Parse Trees, and Pushdown Automaton](#CFL)
+* [Turing Machines](#TM)
 
 ***
 <a name="Basics"></a>
@@ -291,3 +292,49 @@ An **LL(k) parser** uses k tokens of lookahead when parsing a sentence (e.g. the
 Credit to:  
 https://en.wikipedia.org/wiki/LL_grammar  
 https://en.wikipedia.org/wiki/LL_parser  
+
+***
+
+<a name="TM"></a>
+## Turing Machines
+
+### 1. Definition
+
+#### Countability
+A countable set is a set with the same cardinality (number of elements) as some subset of the set of natural numbers.  
+  
+* Any set X with cardinality less than that of the natural numbers, or | X | < | N |, is said to be a finite set.
+* Any set X that has the same cardinality as the set of the natural numbers, or | X | = | N |, is said to be a countably infinite set.
+* Any set X with cardinality greater than that of the natural numbers, or | X | > | N |, is said to be uncountable.
+
+#### Computability
+Computability is the ability to solve a problem in an effective manner, closely linked to the existence of an algorithm to solve the problem.
+
+#### Turing Machine
+A Turing machine is a mathematical model of computation that defines an abstract machine, which manipulates symbols on a strip of tape according to a table of rules. Despite the model's simplicity, given any computer algorithm, a Turing machine capable of simulating that algorithm's logic can be constructed.  
+
+A TM is described by:
+1. A finite set of states (Q, typically).
+2. An input alphabet (Σ, typically).
+3. A tape alphabet (Γ, typically; contains Σ).
+4. A transition function (δ, typically).
+5. A start state (q0, in Q, typically).
+6. A blank symbol (B, in Γ-Σ, typically).
+7. A set of final states (F ⊆ Q, typically).
+**All tape except for the input is blank initially.**
+  
+* An **algorithm** (also called **total Turing machine**) is a TM that is guaranteed to halt whether or not it accepts.
+
+#### Recursive Language (also called decidable language)
+A language is recursive if it is a recursive subset of the set of all possible finite sequences over the alphabet of the language. If there exists an **algorithm** that, when given a finite sequence of symbols as input, accepts it if it belongs to the language and rejects it otherwise, then the language is **recursive**.
+
+### 2. Cantor's Diagonal Argument
+
+***
+
+Credit to:  
+https://en.wikipedia.org/wiki/Countable_set  
+https://en.wikipedia.org/wiki/Cardinality  
+https://en.wikipedia.org/wiki/Cantor%27s_diagonal_argument  
+https://en.wikipedia.org/wiki/Computability  
+https://en.wikipedia.org/wiki/Turing_machine  
