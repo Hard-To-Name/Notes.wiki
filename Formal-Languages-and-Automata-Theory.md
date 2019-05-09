@@ -303,9 +303,9 @@ https://en.wikipedia.org/wiki/LL_parser
 #### Countability
 A countable set is a set with the same cardinality (number of elements) as some subset of the set of natural numbers.  
   
-* Any set X with cardinality less than that of the natural numbers, or | X | < | N |, is said to be a finite set.
-* Any set X that has the same cardinality as the set of the natural numbers, or | X | = | N |, is said to be a countably infinite set.
-* Any set X with cardinality greater than that of the natural numbers, or | X | > | N |, is said to be uncountable.
+* Any set X with cardinality less than that of the natural numbers, or | X | < | N |, is said to be a **finite set**.
+* Any set X that has the same cardinality as the set of the natural numbers, or | X | = | N |, is said to be a **countably infinite set**.
+* Any set X with cardinality greater than that of the natural numbers, or | X | > | N |, is said to be **uncountable**.
 
 #### Computability
 Computability is the ability to solve a problem in an effective manner, closely linked to the existence of an algorithm to solve the problem.
@@ -330,11 +330,26 @@ A language is recursive if it is a recursive subset of the set of all possible f
 
 ### 2. Cantor's Diagonal Argument
 
+#### Purpose
+Cantor's Diagonal Argument mathematical proves that there are uncountable sets which cannot be put into one-to-one correspondence with the infinite set of natural numbers.  
+
+### 3. Entscheidungsproblem
+
+#### Content
+The problem asks for an algorithm that takes as input a statement of a first-order logic (possibly with a finite number of axioms beyond the usual axioms of first-order logic) and answers "Yes" or "No" according to whether the statement is universally valid, i.e., valid in every structure satisfying the axioms.
+
+### 4. Church–Turing Thesis
+
+#### Purpose
+Church–Turing Thesis states that a function on the natural numbers is computable by a human being following an algorithm, ignoring resource limitations, if and only if it is computable by a Turing machine.
+
 ***
 
 Credit to:  
 https://en.wikipedia.org/wiki/Countable_set  
 https://en.wikipedia.org/wiki/Cardinality  
 https://en.wikipedia.org/wiki/Cantor%27s_diagonal_argument  
+https://en.wikipedia.org/wiki/Entscheidungsproblem  
+https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis  
 https://en.wikipedia.org/wiki/Computability  
 https://en.wikipedia.org/wiki/Turing_machine  
