@@ -321,6 +321,7 @@ A TM is described by:
 * A start state (q0, in Q, typically).
 * A blank symbol (B, in Γ-Σ, typically).
 * A set of final states (F ⊆ Q, typically).
+  
 **All tape except for the input is blank initially.**
   
 An **algorithm** (also called **total Turing machine**) is a TM that is guaranteed to halt whether or not it accepts.
