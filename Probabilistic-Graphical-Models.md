@@ -26,5 +26,5 @@
 
 ***
 
-<name="BNtoMN"></a>
+<a name="BNtoMN"></a>
 ## Bayesian Networks to Markov Networks
