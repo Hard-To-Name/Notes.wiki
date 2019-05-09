@@ -8,7 +8,7 @@
 * [Finite Automata (DFA, NFA, NFA-ε)](#FiniteAutomata)
 * [Regular Expression and Languages](#Regex)
 * [Context Free Languages, Parse Trees, and Pushdown Automaton](#CFL)
-* [Turing Machines](#TM)
+* [Turing Machines (Countability, Computability, Recursive Languages)](#TM)
 
 ***
 <a name="Basics"></a>
@@ -296,7 +296,7 @@ https://en.wikipedia.org/wiki/LL_parser
 ***
 
 <a name="TM"></a>
-## Turing Machines
+## Turing Machines (Countability, Computability, Recursive Languages)
 
 ### 1. Definition
 
