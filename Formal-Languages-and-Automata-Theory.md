@@ -338,22 +338,33 @@ A language is **recursive** if it is a recursive subset of the set of all possib
 A language is **recursively enumerable** if it is a recursively enumerable subset in the set of all possible words over the alphabet of the language, i.e., if there exists a Turing machine which will enumerate all valid strings of the language.
 
 ### 2. Types of Turing Machine
+* All types of Turing machines are equivalent and have the same computational power.
 
 #### Multi-Tape Turing Machine
+A multi-tape Turing machine is like an ordinary Turing machine with several tapes. Each tape has its own head for reading and writing. Initially the input appears on tape 1, and the others start out blank. The transition function is changed to allow for reading, writing, and moving the heads on some or all of the tapes simultaneously. [Page 176, Introduction to the Theory of Computation, Third Edition]  
+  
+Formally, it is δ : Q × Γ^k -> Q × Γ^k × {L, R, S}^k  
+where k is the number of tapes.
 
 #### Non-Deterministic Turing Machine
+At any point in a computation, the non-deterministic Turing machine may proceed according to several possibilities. Its transition function has the form δ : Q × Γ -> P(Q × Γ × {L, R})
 
 #### Semi-Infinite Tape Turing Machine
+A Turing Machine with a semi-infinite tape has includes a left end but doesn't include a right end. It is the simplest representation of Turing machines.
 
 #### Universal Turing Machine
+A universal Turing machine is a Turing machine that can simulate an arbitrary Turing machine on arbitrary input.
 
 ### 3. Relation
 
 #### Rice's Theorem
+All non-trivial, semantic properties of programs are undecidable. A property is non-trivial if it is neither true for every computable function, nor false for every computable function.
 
 #### The Halting Problem
+The Halting problem is to determine, from a description of an arbitrary computer program and an input, whether the program will finish running (i.e., halt) or continue to run forever.
 
 #### UTM Theorem
+UTM theorem affirms the existence of a computable universal function, which is capable of calculating any other computable function. (The universal function is an abstract version of the universal Turing machine)
 
 #### Cantor's Diagonal Argument
 Cantor's Diagonal Argument mathematical proves that there are uncountable sets which cannot be put into one-to-one correspondence with the infinite set of natural numbers.  
@@ -377,3 +388,5 @@ https://en.wikipedia.org/wiki/Entscheidungsproblem
 https://en.wikipedia.org/wiki/Church%E2%80%93Turing_thesis  
 https://en.wikipedia.org/wiki/Computability  
 https://en.wikipedia.org/wiki/Turing_machine  
+https://en.wikipedia.org/wiki/Rice%27s_theorem  
+https://en.wikipedia.org/wiki/Halting_problem  
