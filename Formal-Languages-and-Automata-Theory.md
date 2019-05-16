@@ -310,6 +310,11 @@ A countable set is a set with the same cardinality (number of elements) as some 
 #### Computability
 Computability is the ability to solve a problem in an effective manner, closely linked to the existence of an algorithm to solve the problem.
 
+#### Decidable vs. Recognizable
+A language is **decidable** if there exists a method - any method at all - to determine whether a given word belongs to that language or not.  
+  
+A language is **recognizable** if there is a Turing Machine which will halt and accept only the strings in that language and for strings not in the language, the TM either rejects, or does not halt at all.
+
 #### Turing Machine
 A Turing machine is a mathematical model of computation that defines an abstract machine, which manipulates symbols on a strip of tape according to a table of rules. Despite the model's simplicity, given any computer algorithm, a Turing machine capable of simulating that algorithm's logic can be constructed.  
 
@@ -327,27 +332,45 @@ All tape except for the input is blank initially.
 An **algorithm** (also called **total Turing machine**) is a TM that is guaranteed to halt whether or not it accepts.
 
 #### Recursive Language (also called decidable language)
-A language is recursive if it is a recursive subset of the set of all possible finite sequences over the alphabet of the language. If there exists an **algorithm** that, when given a finite sequence of symbols as input, accepts it if it belongs to the language and rejects it otherwise, then the language is **recursive**.
+A language is **recursive** if it is a recursive subset of the set of all possible finite sequences over the alphabet of the language. If there exists an **algorithm** that, when given a finite sequence of symbols as input, accepts it if it belongs to the language and rejects it otherwise, then the language is recursive.
 
-### 2. Cantor's Diagonal Argument
+#### Recursively Enumerable Language (also called recognizable language)
+A language is **recursively enumerable** if it is a recursively enumerable subset in the set of all possible words over the alphabet of the language, i.e., if there exists a Turing machine which will enumerate all valid strings of the language.
 
-#### Purpose
+### 2. Types of Turing Machine
+
+#### Multi-Tape Turing Machine
+
+#### Non-Deterministic Turing Machine
+
+#### Semi-Infinite Tape Turing Machine
+
+#### Universal Turing Machine
+
+### 3. Relation
+
+#### Rice's Theorem
+
+#### The Halting Problem
+
+#### UTM Theorem
+
+#### Cantor's Diagonal Argument
 Cantor's Diagonal Argument mathematical proves that there are uncountable sets which cannot be put into one-to-one correspondence with the infinite set of natural numbers.  
 
-### 3. Entscheidungsproblem
-
-#### Content
+#### Entscheidungsproblem
 The problem asks for an algorithm that takes as input a statement of a first-order logic (possibly with a finite number of axioms beyond the usual axioms of first-order logic) and answers "Yes" or "No" according to whether the statement is universally valid, i.e., valid in every structure satisfying the axioms.
 
-### 4. Church–Turing Thesis
-
-#### Purpose
+#### Church–Turing Thesis
 Church–Turing Thesis states that a function on the natural numbers is computable by a human being following an algorithm, ignoring resource limitations, if and only if it is computable by a Turing machine.
 
 ***
 
 Credit to:  
 https://en.wikipedia.org/wiki/Countable_set  
+https://math.stackexchange.com/questions/25802/recognizable-vs-decidable  
+http://kilby.stanford.edu/~rvg/154/handouts/decidability.html  
+https://en.wikipedia.org/wiki/Recursively_enumerable_language  
 https://en.wikipedia.org/wiki/Cardinality  
 https://en.wikipedia.org/wiki/Cantor%27s_diagonal_argument  
 https://en.wikipedia.org/wiki/Entscheidungsproblem  
