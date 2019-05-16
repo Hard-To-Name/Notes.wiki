@@ -211,11 +211,16 @@ Proof: TBC
 #### Inverse Homomorphism
 Proof: TBC
 
-### Non-Regular Languages
+### 4. Non-Regular Languages
 
 #### Infiniteness Test
 
-#### The Pumping Lemma
+#### Pumping Lemma
+If A is a regular language, then there is a number p (the pumping length) where if s is any string in A of length at least p, then s may be divided into three pieces, s = xyz, satisfying the following conditions:  
+  
+1. for each i ≥ 0, xy^iz ∈ A  
+2. |y| > 0  
+3. |xy| ≤ p  
 
 #### Myhill–Nerode theorem
 
@@ -275,7 +280,16 @@ An **LL grammar** is a context-free grammar that can be parsed by an LL parser, 
   
 An **LL(k) parser** uses k tokens of lookahead when parsing a sentence (e.g. the parser knows which production rule to apply by looking at the next k input symbols).
 
-### 5. Relation
+### 5. Non-Context-Free Languages
+
+#### Pumping Lemma
+If A is a context-free language, then there is a number p (the pumping length) where, if s is any string in A of length at least p, then s may be divided into five pieces s = uvxyz satisfying the conditions:  
+  
+1. for each i ≥ 0, uv^ixy^iz ∈ A  
+2. |vy| > 0  
+3. |vxy| ≤ p  
+
+### 6. Relation
 
 (1) For every parse tree, there is a unique leftmost derivation and a unique rightmost derivation.  
   
