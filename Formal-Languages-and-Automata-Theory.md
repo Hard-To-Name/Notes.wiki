@@ -373,7 +373,7 @@ Cantor's Diagonal Argument mathematical proves that there are uncountable sets w
 The problem asks for an algorithm that takes as input a statement of a first-order logic (possibly with a finite number of axioms beyond the usual axioms of first-order logic) and answers "Yes" or "No" according to whether the statement is universally valid, i.e., valid in every structure satisfying the axioms.
 
 #### Church–Turing Thesis
-Church–Turing Thesis states that a function on the natural numbers is computable by a human being following an algorithm, ignoring resource limitations, if and only if it is computable by a Turing machine.
+Church–Turing Thesis states that a function on the natural numbers is computable by a human being following an algorithm, ignoring resource limitations, if and only if it is computable by a Turing machine. (Also not every language has an algorithm. That is, not every language can be effectively computed)
 
 ***
 
