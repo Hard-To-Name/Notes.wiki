@@ -300,21 +300,6 @@ https://en.wikipedia.org/wiki/LL_parser
 
 ### 1. Definition
 
-#### Countability
-A countable set is a set with the same cardinality (number of elements) as some subset of the set of natural numbers.  
-  
-* Any set X with cardinality less than that of the natural numbers, or | X | < | N |, is said to be a **finite set**.
-* Any set X that has the same cardinality as the set of the natural numbers, or | X | = | N |, is said to be a **countably infinite set**.
-* Any set X with cardinality greater than that of the natural numbers, or | X | > | N |, is said to be **uncountable**.
-
-#### Computability
-Computability is the ability to solve a problem in an effective manner, closely linked to the existence of an algorithm to solve the problem.
-
-#### Decidable vs. Recognizable
-A language is **decidable** if there exists a method - any method at all - to determine whether a given word belongs to that language or not.  
-  
-A language is **recognizable** if there is a Turing Machine which will halt and accept only the strings in that language and for strings not in the language, the TM either rejects, or does not halt at all.
-
 #### Turing Machine
 A Turing machine is a mathematical model of computation that defines an abstract machine, which manipulates symbols on a strip of tape according to a table of rules. Despite the model's simplicity, given any computer algorithm, a Turing machine capable of simulating that algorithm's logic can be constructed.  
 
@@ -330,6 +315,21 @@ A TM is described by:
 All tape except for the input is blank initially.  
   
 An **algorithm** (also called **total Turing machine**) is a TM that is guaranteed to halt whether or not it accepts.
+
+#### Countability
+A countable set is a set with the same cardinality (number of elements) as some subset of the set of natural numbers.  
+  
+* Any set X with cardinality less than that of the natural numbers, or | X | < | N |, is said to be a **finite set**.
+* Any set X that has the same cardinality as the set of the natural numbers, or | X | = | N |, is said to be a **countably infinite set**.
+* Any set X with cardinality greater than that of the natural numbers, or | X | > | N |, is said to be **uncountable**.
+
+#### Computability
+Computability is the ability to solve a problem in an effective manner, closely linked to the existence of an algorithm to solve the problem.
+
+#### Decidable vs. Recognizable
+A language is **decidable** if there exists a method - any method at all - to determine whether a given word belongs to that language or not.  
+  
+A language is **recognizable** if there is a Turing Machine which will halt and accept only the strings in that language and for strings not in the language, the TM either rejects, or does not halt at all.
 
 #### Recursive Language (also called decidable language)
 A language is **recursive** if it is a recursive subset of the set of all possible finite sequences over the alphabet of the language. If there exists an **algorithm** that, when given a finite sequence of symbols as input, accepts it if it belongs to the language and rejects it otherwise, then the language is recursive.
