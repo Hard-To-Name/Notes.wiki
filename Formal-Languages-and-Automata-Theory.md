@@ -357,6 +357,8 @@ A universal Turing machine is a Turing machine that can simulate an arbitrary Tu
 
 ### 3. Relation
 
+* Regular Languages ⊂ Context-Free Languages ⊂ Decidable Languages ⊂ Recognizable Languages
+
 #### Rice's Theorem
 All non-trivial, semantic properties of programs are undecidable. A property is non-trivial if it is neither true for every computable function, nor false for every computable function.
 
