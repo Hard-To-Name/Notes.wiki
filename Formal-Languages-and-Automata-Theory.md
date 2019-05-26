@@ -9,6 +9,7 @@
 * [Regular Expression and Languages](#Regex)
 * [Context Free Languages, Parse Trees, and Pushdown Automaton](#CFL)
 * [Turing Machines (Countability, Computability, Recursive Languages)](#TM)
+* [P versus NP (P, NP, NP-Complete, NP-Hard)](#PNP)
 
 ***
 <a name="Basics"></a>
@@ -405,10 +406,10 @@ function of A when run with oracle B.
 A of X, having the value 1 for all elements of A and the value 0 for all elements of X not in A)  
   
 (2) Turing Equivalence  
-Set A and set B are Turing equivalent if both A can be reduced to B and B can be reduced to A.  
+Set A and set B are **Turing equivalent** if both A can be reduced to B and B can be reduced to A.  
   
 (3) Turing Degree  
-The Turing degree of a set of natural numbers measures the level of algorithmic unsolvability of the set. 
+The **Turing degree** of a set of natural numbers measures the level of algorithmic unsolvability of the set. 
 Two sets are Turing equivalent if they have the same level of unsolvability.  
   
 (4) Turing Hard / Turing Complete  
@@ -432,3 +433,19 @@ https://en.wikipedia.org/wiki/Rice%27s_theorem
 https://en.wikipedia.org/wiki/Halting_problem  
 https://en.wikipedia.org/wiki/Turing_reduction  
 https://courses.engr.illinois.edu/cs373/fa2013/Lectures/lec23.pdf  
+
+***
+
+<a name="PNP"></a>
+## P versus NP (P, NP, NP-Complete, NP-Hard)
+
+### 1. Definition
+
+#### P (Polynomial)
+A problem is polynomial if it can be solved by a deterministic Turing machine in polynomial time (measured by the number of steps).
+
+#### NP (Non-deterministic Polynomial)
+A problem is non-deterministic polynomial if it can be solved by a non-deterministic Turing machine in polynomial time.
+
+* NP-Complete: A problem is NP-complete if the problem belongs to NP and every problem in NP can be reduced to it.
+* NP-Hard: A problem is NP-hard if every problem in NP can be reduced to it (but not proved to be in NP).
