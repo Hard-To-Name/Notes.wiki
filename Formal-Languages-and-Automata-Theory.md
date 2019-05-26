@@ -404,14 +404,14 @@ function of A when run with oracle B.
 (Characteristic Function: a function of A defined on a set X that indicates membership of an element in a subset 
 A of X, having the value 1 for all elements of A and the value 0 for all elements of X not in A)  
   
-(2) Turing Equivalence
+(2) Turing Equivalence  
 Set A and set B are Turing equivalent if both A can be reduced to B and B can be reduced to A.  
   
-(3) Turing Degree
+(3) Turing Degree  
 The Turing degree of a set of natural numbers measures the level of algorithmic unsolvability of the set. 
 Two sets are Turing equivalent if they have the same level of unsolvability.  
   
-(4) Turing Hard / Turing Complete
+(4) Turing Hard / Turing Complete  
 Given a set X ⊆ P(N), a set A ⊆ N is called **Turing hard** for X if all elements in X can be reduced to A. If 
 additionally A ⊆ X, A is **Turing complete**.
 
