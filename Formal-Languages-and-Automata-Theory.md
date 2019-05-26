@@ -391,6 +391,30 @@ The problem asks for an algorithm that takes as input a statement of a first-ord
 #### Church–Turing Thesis
 Church–Turing Thesis states that a function on the natural numbers is computable by a human being following an algorithm, ignoring resource limitations, if and only if it is computable by a Turing machine. (Also not every language has an algorithm. That is, not every language can be effectively computed)
 
+### 4. Turing Reduction
+
+#### Definition
+(1) Turing Reduction  
+A way of converting one problem into another problem such that a solution to the
+second problem can be used to solve the first problem. We say the first problem **reduces** to the
+second problem.  
+Formally, A is **Turing reducible** to B if there is an oracle machine that computes the characteristic 
+function of A when run with oracle B.  
+(Oracle Machine: a Turing machine connected to an oracle, which is an entity capable of solving some problem)  
+(Characteristic Function: a function of A defined on a set X that indicates membership of an element in a subset 
+A of X, having the value 1 for all elements of A and the value 0 for all elements of X not in A)  
+  
+(2) Turing Equivalence
+Set A and set B are Turing equivalent if both A can be reduced to B and B can be reduced to A.  
+  
+(3) Turing Degree
+The Turing degree of a set of natural numbers measures the level of algorithmic unsolvability of the set. 
+Two sets are Turing equivalent if they have the same level of unsolvability.  
+  
+(4) Turing Hard / Turing Complete
+Given a set X ⊆ P(N), a set A ⊆ N is called **Turing hard** for X if all elements in X can be reduced to A. If 
+additionally A ⊆ X, A is **Turing complete**.
+
 ***
 
 Credit to:  
@@ -406,3 +430,5 @@ https://en.wikipedia.org/wiki/Computability
 https://en.wikipedia.org/wiki/Turing_machine  
 https://en.wikipedia.org/wiki/Rice%27s_theorem  
 https://en.wikipedia.org/wiki/Halting_problem  
+https://en.wikipedia.org/wiki/Turing_reduction  
+https://courses.engr.illinois.edu/cs373/fa2013/Lectures/lec23.pdf  
