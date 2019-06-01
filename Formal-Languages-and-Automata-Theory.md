@@ -396,9 +396,7 @@ Church–Turing Thesis states that a function on the natural numbers is computab
 
 #### Definition
 (1) Turing Reduction  
-A way of converting one problem into another problem such that a solution to the
-second problem can be used to solve the first problem. We say the first problem **reduces** to the
-second problem.  
+A way of converting one problem into another problem such that a solution to the second problem can be used to solve the first problem. We say the first problem **reduces** to the second problem.  
 Formally, A is **Turing reducible** to B if there is an oracle machine that computes the characteristic 
 function of A when run with oracle B.  
 (Oracle Machine: a Turing machine connected to an oracle, which is an entity capable of solving some problem)  
@@ -441,11 +439,49 @@ https://courses.engr.illinois.edu/cs373/fa2013/Lectures/lec23.pdf
 
 ### 1. Definition
 
+#### Big-O Notation (also called Asymptotic Notation)
+Say that f(n) = O(g(n)) if positive integers c and n0 exist such that for every integer n ≥ n0, f(n) ≤ c * g(n). g(n) is an **asymptotic upper bound** for f(n).
+
 #### P (Polynomial)
-A problem is polynomial if it can be solved by a deterministic Turing machine in polynomial time (measured by the number of steps).
+A problem is polynomial if it can be solved by a deterministic single-tape Turing machine in polynomial time (measured by the number of steps).
+
+* All reasonable deterministic computational models are polynomially equivalent.
+* Exponential time algorithms typically arise from brute-force search.
+* P roughly corresponds to the class of problems that are realistically solvable on a computer.
+  
+Sample languages in P: pairs of numbers that are relatively prime, context free language
 
 #### NP (Non-deterministic Polynomial)
-A problem is non-deterministic polynomial if it can be solved by a non-deterministic Turing machine in polynomial time.
+A problem is non-deterministic polynomial if it can be solved by a non-deterministic Turing machine in polynomial time. NP is the class of languages that have polynomial time verifiers.
 
-* NP-Complete: A problem is NP-complete if the problem belongs to NP and every problem in NP can be reduced to it.
-* NP-Hard: A problem is NP-hard if every problem in NP can be reduced to it (but not proved to be in NP).
+* **NP-Complete**: A problem is NP-complete if the problem belongs to NP and every problem in NP can be reduced to it.
+* **NP-Hard**: A problem is NP-hard if every problem in NP can be reduced to it (but not proved to be in NP).
+* Polynomial Verifiability: verifying the existence of element(s) in the language.
+  
+Sample languages in NP: Hamiltonian path, composites, SAT problems
+
+### 2. Proofs of P, NP, NP-Complete
+
+#### Prove {<x, y> | x and y are relatively prime} ∈ P
+There exists a polynomial time algorithm called the Euclidean algorithm that solves the problem: 
+``` 
+E = "On input <x, y>, where x and y are natural numbers in binary:
+     1. Repeat until y = 0:
+     2.     Assign x <- x mod y
+     3.     Exchange x and y
+     4. Output x."
+
+R = "On input <x, y>, where x and y are natural numbers in binary:
+     1. Run E on <x, y>
+     2. If the result is 1, accept. Otherwise, reject."
+```
+Algorithm R solves the language using E as a subroutine. The worst case execution times of step 2 & 3 of E is 2log(x), which is O(n) regarding to binary representations of x and y. Thus R is also polynomial.
+
+#### Prove {<G, k> | G is an undirected graph with a k-clique} ∈ NP
+
+(1) Prove the language has a polynomial time verifier:
+
+
+(2) Prove the language is decided by a non-deterministic polynomial time Turing machine:
+
+***
