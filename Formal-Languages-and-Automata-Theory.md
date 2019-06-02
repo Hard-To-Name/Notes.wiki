@@ -480,8 +480,24 @@ Algorithm R solves the language using E as a subroutine. The worst case executio
 #### Prove {<G, k> | G is an undirected graph with a k-clique} ∈ NP
 
 (1) Prove the language has a polynomial time verifier:
-
+```
+V = "On input <<G, k>, c>:
+     1. Test whether c is a subgraph with k nodes in G
+     2. Test whether G contains all edges connecting nodes in c
+     3. If both pass, accept; otherwise, reject."
+```
 
 (2) Prove the language is decided by a non-deterministic polynomial time Turing machine:
+```
+N = "On input <G, k>, where G is a graph:
+     1. Nondeterministically select a subset c of k nodes of G
+     2. Test whether G contains all edges connecting nodes in c
+     3. If yes, accept; otherwise, reject."
+```
+
+#### Prove Hamiltonian path ∈ NP-Complete
+First, Hamiltonian path can be found by checking each permutation of vertices and is thus NP-Complete. Then we can reduce known NP-Complete language 3CNF-SAT to Hamiltonian path to show that Hamiltonian path is also NP-Complete. The reduction is shown [here](https://opendsa-server.cs.vt.edu/ODSA/Books/Everything/html/threeSAT_to_hamiltonianCycle.html)
 
 ***
+Credit to:  
+https://opendsa-server.cs.vt.edu/ODSA/Books/Everything/html/threeSAT_to_hamiltonianCycle.html  
