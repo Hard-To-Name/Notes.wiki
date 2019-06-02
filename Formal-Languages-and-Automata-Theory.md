@@ -496,7 +496,7 @@ N = "On input <G, k>, where G is a graph:
 ```
 
 #### Prove Hamiltonian path ∈ NP-Complete
-First, Hamiltonian path can be found by checking each permutation of vertices and is thus NP-Complete. Then we can reduce known NP-Complete language 3CNF-SAT to Hamiltonian path to show that Hamiltonian path is also NP-Complete. The reduction is shown [here](https://opendsa-server.cs.vt.edu/ODSA/Books/Everything/html/threeSAT_to_hamiltonianCycle.html)
+First, Hamiltonian path can be found by checking each permutation of vertices and is thus NP-Complete. Then we can reduce known NP-Complete language 3CNF-SAT to Hamiltonian path to show that Hamiltonian path is also NP-Complete. The reduction is shown [here](https://opendsa-server.cs.vt.edu/ODSA/Books/Everything/html/threeSAT_to_hamiltonianCycle.html).
 
 ***
 Credit to:  
