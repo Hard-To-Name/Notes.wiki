@@ -260,6 +260,19 @@ Parse trees are trees labeled by symbols of a particular CFG, with:
 (2) Interior nodes labeled by a variable;  
 (3) Root labeled by the start symbol.
 
+#### Chomsky Normal Form
+A CFG G is said to be in Chomsky normal form if all of its production rules are of the form:
+* A -> BC
+* A -> a
+* S -> ε
+where A, B, and C are non-terminal symbols, a is a terminal symbol, S is the start symbol, and ε denotes the empty string.  
+  
+**Steps to convert CFG to CNF:**  
+(1) Add new start variable  
+(2) Remove ε-rules  
+(3) Remove unit rules  
+(4) Add extra variables to obtain the proper form
+
 #### Pushdown Automaton
 
 ### 2. Derivations
