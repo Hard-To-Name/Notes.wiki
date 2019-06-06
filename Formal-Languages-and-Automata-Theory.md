@@ -267,7 +267,7 @@ A CFG G is said to be in Chomsky normal form if all of its production rules are 
 * S -> ε
 where A, B, and C are non-terminal symbols, a is a terminal symbol, S is the start symbol, and ε denotes the empty string.  
   
-**Steps to convert CFG to CNF:**  
+***Steps to convert CFG to CNF:***  
 (1) Add new start variable  
 (2) Remove ε-rules  
 (3) Remove unit rules  
