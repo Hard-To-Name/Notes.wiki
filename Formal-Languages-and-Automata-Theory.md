@@ -167,6 +167,12 @@ https://www.quora.com/How-is-e-NFA-converted-into-NFA-in-automata
 ### 1. Definition
 **Regular expressions** are an algebraic way to describe languages, and describe exactly the **regular languages**. If ```E``` is a regular expression, then ```L(E)``` is the language it defines.  
 DFA, NFA, NFA-ε accept exactly the **regular languages**.  
+  
+Regular expressions over alphabet Σ are formally defined by:  
+* Ф is a regular expression that denotes the empty set
+* ε is a regular expression that denotes the set only containing the empty string
+* If c ∈ Σ, then c is a regular expression
+* If p and q are regular expressions denoting sets L(p) and L(q), then their unions, concatenations, Kleene stars are also regular expressions
 
 ### 2. Decision Property
 A decision property for a class of languages is an algorithm that takes a formal description of a language (e.g. DFA) and tells whether or not some property holds.  
