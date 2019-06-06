@@ -344,7 +344,9 @@ Computability is the ability to solve a problem in an effective manner, closely 
 #### Decidable vs. Recognizable
 A language is **decidable** if there exists a method - any method at all - to determine whether a given word belongs to that language or not.  
   
-A language is **recognizable** if there is a Turing Machine which will halt and accept only the strings in that language and for strings not in the language, the TM either rejects, or does not halt at all.
+A language is **recognizable** if there is a Turing Machine which will halt and accept only the strings in that language and for strings not in the language, the TM either rejects, or does not halt at all.  
+  
+If L is **recognizable**, then the complement of L is **recognizable** if and only if L is also **decidable**.
 
 #### Recursive Language (also called decidable language)
 A language is **recursive** if it is a recursive subset of the set of all possible finite sequences over the alphabet of the language. If there exists an **algorithm** that, when given a finite sequence of symbols as input, accepts it if it belongs to the language and rejects it otherwise, then the language is recursive.
